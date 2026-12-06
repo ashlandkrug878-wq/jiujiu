@@ -13,9 +13,9 @@
       "line": "好吃的、想吃的店，都可以记在这里。"
     },
     "movie": {
-      "name": "小岛影院",
+      "name": "晚风剧场",
       "who": "阿影",
-      "line": "看完记个片名，顺手打个分。"
+      "line": "读的书、看的片、听的歌和播客，都记在这里。"
     },
     "book": {
       "name": "小岛书屋",
@@ -65,7 +65,7 @@
     "fun": {
       "name": "温泉汤屋",
       "who": "小卡",
-      "line": "看展、唱歌、出去玩，回来记两句。"
+      "line": "出远门旅行，或是在附近逛逛，回来记两句。"
     },
     "health": {
       "name": "晨露小站",
@@ -445,7 +445,7 @@
       "master": "board/originals/movie-pure.png"
     },
     {
-      "title": "小岛影院的第一封信",
+      "title": "晚风剧场的第一封信",
       "src": "board/art/movie-welcome.webp",
       "source": "zidan/assets/ui/1b8382647d988759.webp",
       "use": "信箱与明信片册 · movie-welcome",
@@ -27687,7 +27687,7 @@
     },
     "index.html": {
       "bytes": 990903,
-      "sha256": "c65e41ba292944ef76ff9aa28c51e685e5b0df380978f45d49e1e7c73f170285",
+      "sha256": "487cef5077b0203acdeed77d860eb337938e52a0ee007189148a00f2689e9c43",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
