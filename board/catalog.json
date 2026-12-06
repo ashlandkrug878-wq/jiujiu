@@ -371,8 +371,8 @@
       "line": "",
       "width": 320,
       "height": 320,
-      "bytes": 21330,
-      "sha256": "1b8382647d988759d27c771eb6de03e9051a121064666b433adea06834b4d0e7",
+      "bytes": 28774,
+      "sha256": "f40fab4754dbd106c135d1c080a0b2d372a9076e30ad4d385e8dc9506ad6ae53",
       "format": "WEBP",
       "master": "board/originals/movie-combo.png"
     },
@@ -384,10 +384,10 @@
       "line": "",
       "width": 176,
       "height": 169,
-      "bytes": 10620,
-      "sha256": "99590152542fce53e3d684c697c848637b66cd57e4518516d43fa4563471e9a9",
+      "bytes": 10676,
+      "sha256": "880db83ea09007dab6d5f24c1342c8c20d7014c9d6753f5f9bbcce63ff87a0f7",
       "format": "WEBP",
-      "master": "assets/places/cinema.webp"
+      "master": "board/originals/movie-pure.png"
     },
     {
       "title": "岛民头像",
@@ -425,8 +425,8 @@
       "width": 1254,
       "height": 1254,
       "preview": "board/art/movie-combo-proof.webp",
-      "bytes": 1905739,
-      "sha256": "1d295741e11d845679d74d506f1e59b4504618da259f95b3aefd78cee5fbb2b8",
+      "bytes": 2091471,
+      "sha256": "e8b1f377a68c9ae7fbecdbb59760d308bb41fe89015f9b25c1a4f55d888b392f",
       "format": "PNG",
       "master": "board/originals/movie-combo.png"
     },
@@ -439,8 +439,8 @@
       "width": 1254,
       "height": 1254,
       "preview": "board/art/movie-pure-proof.webp",
-      "bytes": 2378329,
-      "sha256": "912bccbba97f1e52928bced744a7bafafeee3efeeb9fcc3a97b85d126ece9cea",
+      "bytes": 1886850,
+      "sha256": "a87d7f73ff7c23ab8d32ec7644ad99e26b5b455acf7b2e2da3717dbeeeec9de0",
       "format": "PNG",
       "master": "board/originals/movie-pure.png"
     },
@@ -453,8 +453,8 @@
       "width": 320,
       "height": 320,
       "thumbnail": "assets/ui/1b8382647d988759.webp",
-      "bytes": 21330,
-      "sha256": "1b8382647d988759d27c771eb6de03e9051a121064666b433adea06834b4d0e7",
+      "bytes": 28774,
+      "sha256": "f40fab4754dbd106c135d1c080a0b2d372a9076e30ad4d385e8dc9506ad6ae53",
       "format": "WEBP",
       "master": "board/originals/movie-combo.png"
     },
@@ -1932,8 +1932,8 @@
       "line": "",
       "width": 320,
       "height": 320,
-      "bytes": 22456,
-      "sha256": "f935a812eb5ce5dc12b5c7e1765c0fef51014eb4eae16807d955ad21efecaa56",
+      "bytes": 34638,
+      "sha256": "6c4e565baf44a0bef3c70c1b59863ee22c23580baaddb6285adbbf5ae10b0c54",
       "format": "WEBP",
       "master": "board/originals/fun-combo.png"
     },
@@ -1945,10 +1945,10 @@
       "line": "",
       "width": 176,
       "height": 162,
-      "bytes": 13740,
-      "sha256": "a133d5aa4bc8d6bd5c5fbb5a421b479e827165a89b3c08f6be0e9dfbedad6ee3",
+      "bytes": 13776,
+      "sha256": "d5b6f8a8e3771d8742d404d40506588735996fd5e4677e04be4984475b825e55",
       "format": "WEBP",
-      "master": "assets/places/bath.webp"
+      "master": "board/originals/fun-pure.png"
     },
     {
       "title": "岛民头像",
@@ -1986,8 +1986,8 @@
       "width": 1254,
       "height": 1254,
       "preview": "board/art/fun-combo-proof.webp",
-      "bytes": 1915580,
-      "sha256": "38de1c9a0b532ef43a1cf9ef59e490f4e47034daae4999f9f664e2c3e3a43b66",
+      "bytes": 2562432,
+      "sha256": "21fa5f6cd0d23633b16f19a97ceac4f459993ba9c55763d0388e987c86861e46",
       "format": "PNG",
       "master": "board/originals/fun-combo.png"
     },
@@ -2000,8 +2000,8 @@
       "width": 1254,
       "height": 1254,
       "preview": "board/art/fun-pure-proof.webp",
-      "bytes": 2423848,
-      "sha256": "bbeabb2b56b3682ff32442da95f7a8515c15543590b330e8244e99ff3b5bef20",
+      "bytes": 2348824,
+      "sha256": "3fc277965ed20f48863b39e0c432d6e1abc41e00e7572fac3d82babcada7fd25",
       "format": "PNG",
       "master": "board/originals/fun-pure.png"
     },
@@ -2014,8 +2014,8 @@
       "width": 320,
       "height": 320,
       "thumbnail": "assets/ui/f935a812eb5ce5dc.webp",
-      "bytes": 22456,
-      "sha256": "f935a812eb5ce5dc12b5c7e1765c0fef51014eb4eae16807d955ad21efecaa56",
+      "bytes": 34638,
+      "sha256": "6c4e565baf44a0bef3c70c1b59863ee22c23580baaddb6285adbbf5ae10b0c54",
       "format": "WEBP",
       "master": "board/originals/fun-combo.png"
     },
@@ -5330,6 +5330,47 @@
       "sha256": "b771b238742df877b0b3386e417caaf07f86d14d78720f097af1a7b1c528a06c",
       "format": "WEBP",
       "master": "assets/postcards/workshop.webp"
+    },
+    {
+      "src": "board/originals/全家福十一位.png",
+      "source": "tools/asset-board/originals/全家福十一位.png",
+      "title": "十一位全家福 · 素材库留存",
+      "use": "十一位全家福 · 素材库留存",
+      "line": "",
+      "master": "board/originals/全家福十一位.png",
+      "preview": "board/art/全家福十一位-proof.webp",
+      "bytes": 2678755,
+      "sha256": "5c7201261c121a2c88ee51ebdb3927253df211233a61a5c4109c5d91e23c27d8",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "src": "board/originals/onboard-post-jj.png",
+      "source": "tools/asset-board/originals/onboard-post-jj.png",
+      "title": "上岛首屏 · 啾啾在信风邮局门口",
+      "use": "上岛首屏 · 啾啾在信风邮局门口",
+      "line": "",
+      "master": "board/originals/onboard-post-jj.png",
+      "preview": "board/art/onboard-post-jj-proof.webp",
+      "bytes": 3109551,
+      "sha256": "ba967be0a8a1acd3aec6eadd6ce02854807534b7d56b8c9a91065e834ad421ba",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "src": "board/art/onboard-post-jj.webp",
+      "source": "zidan/assets/ui/onboard-post-jj.webp",
+      "title": "上岛首屏 · 运行图",
+      "use": "上岛首屏 · 运行图",
+      "line": "",
+      "master": "board/originals/onboard-post-jj.png",
+      "bytes": 163966,
+      "sha256": "c04a303ce255fa4d8044952ffe0e452ba167c1076b8db528a729713401522d60",
+      "format": "WEBP",
+      "width": 959,
+      "height": 540
     }
   ],
   "screens": [
@@ -24955,8 +24996,8 @@
       "use": "看板预览"
     },
     "board/art/fun-combo-proof.webp": {
-      "bytes": 47014,
-      "sha256": "34b2b90c86b705c890382695a5487c2c8c0b2704bdf94c177ce4ec9feebfa043",
+      "bytes": 58362,
+      "sha256": "18350154cf2230d15e836b107fd2854ec385a1ec6c6e0dbb330c8f906a1800dd",
       "format": "WEBP",
       "width": 420,
       "height": 420,
@@ -24965,22 +25006,24 @@
       "use": "看板预览"
     },
     "board/art/fun-header.webp": {
-      "bytes": 22456,
-      "sha256": "f935a812eb5ce5dc12b5c7e1765c0fef51014eb4eae16807d955ad21efecaa56",
+      "bytes": 34638,
+      "sha256": "6c4e565baf44a0bef3c70c1b59863ee22c23580baaddb6285adbbf5ae10b0c54",
       "format": "WEBP",
       "width": 320,
-      "height": 320
+      "height": 320,
+      "master": "board/originals/fun-combo.png"
     },
     "board/art/fun-icon.webp": {
-      "bytes": 13740,
-      "sha256": "a133d5aa4bc8d6bd5c5fbb5a421b479e827165a89b3c08f6be0e9dfbedad6ee3",
+      "bytes": 13776,
+      "sha256": "d5b6f8a8e3771d8742d404d40506588735996fd5e4677e04be4984475b825e55",
       "format": "WEBP",
       "width": 176,
-      "height": 162
+      "height": 162,
+      "master": "board/originals/fun-pure.png"
     },
     "board/art/fun-pure-proof.webp": {
-      "bytes": 36030,
-      "sha256": "6817140f85cacac04ae544db7a8852962a6612d6911fd10aa09d380ae477c754",
+      "bytes": 55028,
+      "sha256": "6d10f32f91d6e6ddf1691aedc5a6005231f533324ba529e5a0eec948b59329c9",
       "format": "WEBP",
       "width": 420,
       "height": 420,
@@ -24989,11 +25032,12 @@
       "use": "看板预览"
     },
     "board/art/fun-welcome.webp": {
-      "bytes": 22456,
-      "sha256": "f935a812eb5ce5dc12b5c7e1765c0fef51014eb4eae16807d955ad21efecaa56",
+      "bytes": 34638,
+      "sha256": "6c4e565baf44a0bef3c70c1b59863ee22c23580baaddb6285adbbf5ae10b0c54",
       "format": "WEBP",
       "width": 320,
-      "height": 320
+      "height": 320,
+      "master": "board/originals/fun-combo.png"
     },
     "board/art/happy.webp": {
       "bytes": 4138,
@@ -25391,8 +25435,8 @@
       "use": "看板预览"
     },
     "board/art/movie-combo-proof.webp": {
-      "bytes": 43398,
-      "sha256": "d821847d126b7d4600b0f3844d464ef47660a3edb06808c392d5c9fb2ac8898b",
+      "bytes": 45404,
+      "sha256": "559e192af28328bf14049c56833548faad30b287e5d2332cb85ea08f0099ba39",
       "format": "WEBP",
       "width": 420,
       "height": 420,
@@ -25401,22 +25445,24 @@
       "use": "看板预览"
     },
     "board/art/movie-header.webp": {
-      "bytes": 21330,
-      "sha256": "1b8382647d988759d27c771eb6de03e9051a121064666b433adea06834b4d0e7",
+      "bytes": 28774,
+      "sha256": "f40fab4754dbd106c135d1c080a0b2d372a9076e30ad4d385e8dc9506ad6ae53",
       "format": "WEBP",
       "width": 320,
-      "height": 320
+      "height": 320,
+      "master": "board/originals/movie-combo.png"
     },
     "board/art/movie-icon.webp": {
-      "bytes": 10620,
-      "sha256": "99590152542fce53e3d684c697c848637b66cd57e4518516d43fa4563471e9a9",
+      "bytes": 10676,
+      "sha256": "880db83ea09007dab6d5f24c1342c8c20d7014c9d6753f5f9bbcce63ff87a0f7",
       "format": "WEBP",
       "width": 176,
-      "height": 169
+      "height": 169,
+      "master": "board/originals/movie-pure.png"
     },
     "board/art/movie-pure-proof.webp": {
-      "bytes": 32446,
-      "sha256": "adda4853a297fea1780b35572ee72e14d0896e6b8d6af646fc1a8dac9c54d49e",
+      "bytes": 42884,
+      "sha256": "81dfd142634e6c09cbf1c1df6282b71ffd78ec807f7ad7c44c42d2f9396ef5c5",
       "format": "WEBP",
       "width": 420,
       "height": 420,
@@ -25425,11 +25471,12 @@
       "use": "看板预览"
     },
     "board/art/movie-welcome.webp": {
-      "bytes": 21330,
-      "sha256": "1b8382647d988759d27c771eb6de03e9051a121064666b433adea06834b4d0e7",
+      "bytes": 28774,
+      "sha256": "f40fab4754dbd106c135d1c080a0b2d372a9076e30ad4d385e8dc9506ad6ae53",
       "format": "WEBP",
       "width": 320,
-      "height": 320
+      "height": 320,
+      "master": "board/originals/movie-combo.png"
     },
     "board/art/nap.webp": {
       "bytes": 8952,
@@ -27175,18 +27222,20 @@
       "height": 1254
     },
     "board/originals/fun-combo.png": {
-      "bytes": 1915580,
-      "sha256": "38de1c9a0b532ef43a1cf9ef59e490f4e47034daae4999f9f664e2c3e3a43b66",
+      "bytes": 2562432,
+      "sha256": "21fa5f6cd0d23633b16f19a97ceac4f459993ba9c55763d0388e987c86861e46",
       "format": "PNG",
       "width": 1254,
-      "height": 1254
+      "height": 1254,
+      "master": "board/originals/fun-combo.png"
     },
     "board/originals/fun-pure.png": {
-      "bytes": 2423848,
-      "sha256": "bbeabb2b56b3682ff32442da95f7a8515c15543590b330e8244e99ff3b5bef20",
+      "bytes": 2348824,
+      "sha256": "3fc277965ed20f48863b39e0c432d6e1abc41e00e7572fac3d82babcada7fd25",
       "format": "PNG",
       "width": 1254,
-      "height": 1254
+      "height": 1254,
+      "master": "board/originals/fun-pure.png"
     },
     "board/originals/health-1.png": {
       "bytes": 3647703,
@@ -27273,18 +27322,20 @@
       "height": 1254
     },
     "board/originals/movie-combo.png": {
-      "bytes": 1905739,
-      "sha256": "1d295741e11d845679d74d506f1e59b4504618da259f95b3aefd78cee5fbb2b8",
+      "bytes": 2091471,
+      "sha256": "e8b1f377a68c9ae7fbecdbb59760d308bb41fe89015f9b25c1a4f55d888b392f",
       "format": "PNG",
       "width": 1254,
-      "height": 1254
+      "height": 1254,
+      "master": "board/originals/movie-combo.png"
     },
     "board/originals/movie-pure.png": {
-      "bytes": 2378329,
-      "sha256": "912bccbba97f1e52928bced744a7bafafeee3efeeb9fcc3a97b85d126ece9cea",
+      "bytes": 1886850,
+      "sha256": "a87d7f73ff7c23ab8d32ec7644ad99e26b5b455acf7b2e2da3717dbeeeec9de0",
       "format": "PNG",
       "width": 1254,
-      "height": 1254
+      "height": 1254,
+      "master": "board/originals/movie-pure.png"
     },
     "board/originals/notes-char.png": {
       "bytes": 1893209,
@@ -27635,8 +27686,8 @@
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 989383,
-      "sha256": "30476857bebc651ad3d4d827457543cd58d44510173200b182d6bb161c59f1fe",
+      "bytes": 990903,
+      "sha256": "c65e41ba292944ef76ff9aa28c51e685e5b0df380978f45d49e1e7c73f170285",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -30592,6 +30643,50 @@
       "format": "PNG",
       "width": 440,
       "height": 956
+    },
+    "board/originals/全家福十一位.png": {
+      "bytes": 2678755,
+      "sha256": "5c7201261c121a2c88ee51ebdb3927253df211233a61a5c4109c5d91e23c27d8",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "master": "board/originals/全家福十一位.png"
+    },
+    "board/art/全家福十一位-proof.webp": {
+      "bytes": 31690,
+      "sha256": "3c90cdbc0693e6d52e474f27e5384dee5ff8c51aee65c937356d56fccd05e1af",
+      "format": "WEBP",
+      "width": 420,
+      "height": 236,
+      "master": "board/originals/全家福十一位.png",
+      "derivedFrom": "board/originals/全家福十一位.png",
+      "use": "看板预览"
+    },
+    "board/originals/onboard-post-jj.png": {
+      "bytes": 3109551,
+      "sha256": "ba967be0a8a1acd3aec6eadd6ce02854807534b7d56b8c9a91065e834ad421ba",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "master": "board/originals/onboard-post-jj.png"
+    },
+    "board/art/onboard-post-jj-proof.webp": {
+      "bytes": 38188,
+      "sha256": "79d3851ebe52aaa412e62c4b859994f27fcd914fcc40f3378e3cbb8474bf0ce6",
+      "format": "WEBP",
+      "width": 420,
+      "height": 236,
+      "master": "board/originals/onboard-post-jj.png",
+      "derivedFrom": "board/originals/onboard-post-jj.png",
+      "use": "看板预览"
+    },
+    "board/art/onboard-post-jj.webp": {
+      "bytes": 163966,
+      "sha256": "c04a303ce255fa4d8044952ffe0e452ba167c1076b8db528a729713401522d60",
+      "format": "WEBP",
+      "width": 959,
+      "height": 540,
+      "master": "board/originals/onboard-post-jj.png"
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217"
