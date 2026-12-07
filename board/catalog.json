@@ -5373,8 +5373,8 @@
       "height": 540
     },
     {
-      "bytes": 2280085,
-      "sha256": "11995e47b447e5d17af5110e641c71c9663b5ab97f922c4830773a8e5cb44882",
+      "bytes": 2140322,
+      "sha256": "450b249772e8a3f901679c1c8e894ce26ada18cd0a9555b73e7c5c95044c2945",
       "format": "PNG",
       "width": 1448,
       "height": 1086,
@@ -30854,16 +30854,16 @@
       "master": "board/originals/onboard-post-jj.png"
     },
     "board/originals/post-card.png": {
-      "bytes": 2280085,
-      "sha256": "11995e47b447e5d17af5110e641c71c9663b5ab97f922c4830773a8e5cb44882",
+      "bytes": 2140322,
+      "sha256": "450b249772e8a3f901679c1c8e894ce26ada18cd0a9555b73e7c5c95044c2945",
       "format": "PNG",
       "width": 1448,
       "height": 1086,
       "master": "board/originals/post-card.png"
     },
     "board/art/post-card-proof.webp": {
-      "bytes": 27230,
-      "sha256": "201e737744234fe302a6b3a56cec9437d3cea41bb0e10e1ad373de86c6be2f0f",
+      "bytes": 25222,
+      "sha256": "b05adf566e5ad37e8cff6620e1ea294dbfd6c3ab84e1cf33514a69300e75abf8",
       "format": "WEBP",
       "width": 420,
       "height": 315,
