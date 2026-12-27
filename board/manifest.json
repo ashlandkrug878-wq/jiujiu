@@ -431,7 +431,7 @@
   "board/art/work-pure-proof.webp": "56077219aa5b036bccea9408d489220e3701cbb5a9526f4a24d1c39f3e157055",
   "board/art/work-welcome.webp": "df98b9eb5e0e5a46dce64eae053afb1a9b4362c726dca9d0ac60592e30160ce2",
   "board/board.js": "a08f75237b41e917cf65e70f0677715c8a8bd1f47c6231308d29c5efca1eace7",
-  "board/catalog.json": "65aec4648ffe579c8c4739261384029474ce48572e33f583f100c88b7b448705",
+  "board/catalog.json": "8a5ae9e87bd81000ba2b9abb32129542ac9c079974f966eadd8db47e65d53ed3",
   "board/originals/abu-2.png": "27773e0b3d6f483d4af37fe088f92df31ab66d133f0469e49970e9215107c38d",
   "board/originals/abu-3.png": "0287a8e9f3cd23069591fabd9f0ba9eda3e38a7c9400dabb9d4f9c1e80b0b360",
   "board/originals/abu-4.png": "894803a194be64342db2b7735707546f6e004d4ceb7ffe78484a1bdf89f1213f",
@@ -526,8 +526,8 @@
   "board/originals/work-char.png": "aac11063d83d5baa44e5c49f170430c821c3af29ea4636372ab4114903a44940",
   "board/originals/work-combo.png": "b35cbe304e0d32031fcf917d556bca34db002461710a0176e439c3596842dd27",
   "board/originals/work-pure.png": "36be23f326068e727d0b4ec1ca6c5af887d7b7e4e7b43c5eaebda84a6ee55702",
-  "board/style.css": "8770eac15b93d2e4d832acfdb11bfc9816757e226ee04ece0439d5c33c90326e",
-  "index.html": "f055d6bafd961ae681109a63d49424c19067b1467544f7e617e1cd034811ccdb",
+  "board/style.css": "febde720c9f35e5dc0fe9af2fbe804ff37743757038f251245d82bc5b53ebb7a",
+  "index.html": "6d62560180e9f26b2202408e84157cc566fbe1981f13b88c1e9e2f9b775303d9",
   "screens/agg-ask-390-0.png": "b4c64145f7295ca94ebe2df2d8ed3acd980768884df13376a8a34b8d78dfae4d",
   "screens/agg-ask-390-2.png": "5db53530a7a4aa62773904e16424793d0975a78cf80fbe53aa5feaaec411a6a6",
   "screens/agg-ask-390-24.png": "9f3fb451c0e78ac3e649f3198185901d265f8a76508913af0ad5b02413bdddcb",
@@ -1529,5 +1529,7 @@
   "品牌/规范/啾啾岛_02_色彩与背景适配.png": "0b9b992637f8a55dd69d644f2acfc7c442e14f913097d8bb9d62350e754e2d69",
   "board/art/brand/guide-02.webp": "051c623a0dc3f87ecdfa2bdfe950c0588e3aa9f4fa3f767099c274e173585bd7",
   "品牌/规范/啾啾岛_03_应用与使用禁忌.png": "7f78268abe60dc14c1c462e391684700e6869b32a954c7e04b5f809b042a32ec",
-  "board/art/brand/guide-03.webp": "427b8011c736369437a470528ba1d345c587bb472e5e11b41a307b6e9370f9ec"
+  "board/art/brand/guide-03.webp": "427b8011c736369437a470528ba1d345c587bb472e5e11b41a307b6e9370f9ec",
+  "品牌/规范/啾啾岛_04_品牌色彩使用规范.png": "5aec00c7f91fc52a42dc6e3c1dcae6ab2c55c1a7cd6485b97533faf2b05152f9",
+  "board/art/brand/guide-04.webp": "29badef612a982fc91f378c3a39401b625151628673fd6dbb670d5cc1ecdfa5c"
 }

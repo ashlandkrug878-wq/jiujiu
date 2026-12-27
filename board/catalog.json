@@ -1,5 +1,5 @@
 {
-  "version": "3.15",
+  "version": "3.15.1",
   "baselineEntries": 78,
   "houses": {
     "post": {
@@ -13235,7 +13235,7 @@
       "src": "品牌/规范/啾啾岛_01_标志组合与比例.png",
       "source": "品牌/规范/啾啾岛_01_标志组合与比例.png",
       "category": "品牌",
-      "group": "标志使用规范",
+      "group": "品牌使用规范",
       "use": "横竖组合、徽章、净空与小尺寸选版。",
       "line": "",
       "status": "定稿",
@@ -13252,7 +13252,7 @@
       "src": "品牌/规范/啾啾岛_02_色彩与背景适配.png",
       "source": "品牌/规范/啾啾岛_02_色彩与背景适配.png",
       "category": "品牌",
-      "group": "标志使用规范",
+      "group": "品牌使用规范",
       "use": "标准彩色、单色 B、深色脸反白 B 与数字端 D。",
       "line": "",
       "status": "定稿",
@@ -13269,7 +13269,7 @@
       "src": "品牌/规范/啾啾岛_03_应用与使用禁忌.png",
       "source": "品牌/规范/啾啾岛_03_应用与使用禁忌.png",
       "category": "品牌",
-      "group": "标志使用规范",
+      "group": "品牌使用规范",
       "use": "深色侧栏、手帐封面和印刷正误示例。",
       "line": "",
       "status": "定稿",
@@ -13280,6 +13280,23 @@
       "width": 3200,
       "height": 2680,
       "preview": "board/art/brand/guide-03.webp"
+    },
+    {
+      "title": "04 品牌色彩使用规范",
+      "src": "品牌/规范/啾啾岛_04_品牌色彩使用规范.png",
+      "source": "品牌/规范/啾啾岛_04_品牌色彩使用规范.png",
+      "category": "品牌",
+      "group": "品牌使用规范",
+      "use": "森林邮局暖纸版，含色值、应用搭配与标志固定色。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/规范/啾啾岛_04_品牌色彩使用规范.png",
+      "bytes": 3730492,
+      "sha256": "5aec00c7f91fc52a42dc6e3c1dcae6ab2c55c1a7cd6485b97533faf2b05152f9",
+      "format": "PNG",
+      "width": 4000,
+      "height": 3360,
+      "preview": "board/art/brand/guide-04.webp"
     }
   ],
   "screens": [
@@ -35596,13 +35613,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 13052,
-      "sha256": "8770eac15b93d2e4d832acfdb11bfc9816757e226ee04ece0439d5c33c90326e",
+      "bytes": 12975,
+      "sha256": "febde720c9f35e5dc0fe9af2fbe804ff37743757038f251245d82bc5b53ebb7a",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 1318223,
-      "sha256": "f055d6bafd961ae681109a63d49424c19067b1467544f7e617e1cd034811ccdb",
+      "bytes": 1319288,
+      "sha256": "6d62560180e9f26b2202408e84157cc566fbe1981f13b88c1e9e2f9b775303d9",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -42786,6 +42803,22 @@
       "height": 787,
       "master": "品牌/规范/啾啾岛_03_应用与使用禁忌.png",
       "derivedFrom": "品牌/规范/啾啾岛_03_应用与使用禁忌.png"
+    },
+    "品牌/规范/啾啾岛_04_品牌色彩使用规范.png": {
+      "bytes": 3730492,
+      "sha256": "5aec00c7f91fc52a42dc6e3c1dcae6ab2c55c1a7cd6485b97533faf2b05152f9",
+      "format": "PNG",
+      "width": 4000,
+      "height": 3360
+    },
+    "board/art/brand/guide-04.webp": {
+      "bytes": 122278,
+      "sha256": "29badef612a982fc91f378c3a39401b625151628673fd6dbb670d5cc1ecdfa5c",
+      "format": "WEBP",
+      "width": 937,
+      "height": 787,
+      "master": "品牌/规范/啾啾岛_04_品牌色彩使用规范.png",
+      "derivedFrom": "品牌/规范/啾啾岛_04_品牌色彩使用规范.png"
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217"
