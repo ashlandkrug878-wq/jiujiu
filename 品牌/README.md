@@ -1,0 +1,76 @@
+# 啾啾岛品牌素材
+
+[打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand)
+
+浅底首选 C1 执笔横标。单色与反白均用原版 B，反白时保留白色头羽和深色脸。数字端深色背景用 D，16 px 图形用 A。
+
+彩色组合的 SVG 内嵌水彩原图，字标已转为路径。单色、反白、纯字标和数字端图形可按矢量缩放。反白文件为透明底，请在深色背景上预览。
+
+## 主标志与竖版
+
+| 版本 | 文件 | 用途 |
+| --- | --- | --- |
+| C1 标准横排 | [PNG](./Logo/horizontal-c1.png) · [SVG](./Logo/horizontal-c1.svg) | 浅色界面与全彩印刷的主标志，屏幕上建议宽 160 px 以上。 |
+| A 标准竖版 | [PNG](./Logo/vertical-a.png) · [SVG](./Logo/vertical-a.svg) | 用于启动页、手帐封面等竖向空间。 |
+| B 窄幅直排 | [PNG](./Logo/narrow-b.png) · [SVG](./Logo/narrow-b.svg) | 用于书签、书脊和窄吊牌。 |
+| C 品牌徽章 | [PNG](./Logo/badge-c.png) · [SVG](./Logo/badge-c.svg) | 用于明信片、贴纸和封口签。 |
+
+## 图文组合
+
+| 版本 | 文件 | 用途 |
+| --- | --- | --- |
+| 彩色执笔啾啾 | [PNG](./Logo/bird-color.png) · [SVG](./Logo/bird-color.svg) | C1 横标中的独立图形，保留原版水彩羽色和执笔姿态。 |
+| 啾啾与中文 | [PNG](./Logo/bird-zh.png) · [SVG](./Logo/bird-zh.svg) | 执笔啾啾与「啾啾岛」中文字标横排。 |
+| 啾啾与英文 | [PNG](./Logo/bird-en.png) · [SVG](./Logo/bird-en.svg) | 执笔啾啾与 Jotbird 英文字标横排。 |
+| 啾啾与中英双语 | [PNG](./Logo/bird-bilingual.png) · [SVG](./Logo/bird-bilingual.svg) | 啾啾在左，右侧中文在上、英文在下。 |
+
+## 纯字标
+
+| 版本 | 文件 | 用途 |
+| --- | --- | --- |
+| 纯中文字标 | [PNG](./Logo/wordmark-zh.png) · [SVG](./Logo/wordmark-zh.svg) | 屏幕宽度约 96 px 时可选用纯中文。 |
+| 纯英文字标 | [PNG](./Logo/wordmark-en.png) · [SVG](./Logo/wordmark-en.svg) | 仅展示英文品牌名 Jotbird。 |
+| 中英横排字标 | [PNG](./Logo/wordmark-bilingual.png) · [SVG](./Logo/wordmark-bilingual.svg) | 中文在左、英文在右，屏幕宽度约 128 px 时可选用。 |
+| 中英上下排字标 | [PNG](./Logo/wordmark-stacked.png) · [SVG](./Logo/wordmark-stacked.svg) | 中文在上、英文在下，适合较窄的版面。 |
+
+## 单色 B
+
+| 版本 | 文件 | 用途 |
+| --- | --- | --- |
+| B 单色横排 | [PNG](./Logo/mono-horizontal.png) · [SVG](./Logo/mono-horizontal.svg) | 海青色单色印刷与印章。横向中英组合。 |
+| B 单色竖版 | [PNG](./Logo/mono-vertical.png) · [SVG](./Logo/mono-vertical.svg) | 海青色单色印刷与印章。采用标准竖版构图 A。 |
+| B 单色徽章 | [PNG](./Logo/mono-badge.png) · [SVG](./Logo/mono-badge.svg) | 海青色单色印刷与印章。采用品牌徽章构图 C。 |
+| B 单色独立图形 | [PNG](./Logo/mono-bird.png) · [SVG](./Logo/mono-bird.svg) | 海青色单色印刷与印章。仅保留执笔啾啾。 |
+
+## 反白 B
+
+| 版本 | 文件 | 用途 |
+| --- | --- | --- |
+| 原版 B 反白横排 | [PNG](./Logo/reverse-horizontal.png) · [SVG](./Logo/reverse-horizontal.svg) | 深色底透出脸部，白色头羽与眼睛。横向中英组合。 |
+| 原版 B 反白竖版 | [PNG](./Logo/reverse-vertical.png) · [SVG](./Logo/reverse-vertical.svg) | 深色底透出脸部，白色头羽与眼睛。采用标准竖版构图 A。 |
+| 原版 B 反白徽章 | [PNG](./Logo/reverse-badge.png) · [SVG](./Logo/reverse-badge.svg) | 深色底透出脸部，白色头羽与眼睛。采用品牌徽章构图 C。 |
+| 原版 B 反白独立图形 | [PNG](./Logo/reverse-bird.png) · [SVG](./Logo/reverse-bird.svg) | 深色底透出脸部，白色头羽与眼睛。仅保留执笔啾啾。 |
+
+## 数字端
+
+| 版本 | 文件 | 用途 |
+| --- | --- | --- |
+| D 深色界面横排 | [PNG](./Logo/digital-horizontal.png) · [SVG](./Logo/digital-horizontal.svg) | 适用于深色界面的中英横标，保留浅青羽色与白色字标。 |
+| D 深色界面独立图形 | [PNG](./Logo/digital-bird.png) · [SVG](./Logo/digital-bird.svg) | 适用于深色界面的独立鸟形，保留浅青羽色。 |
+| A 实心剪影 · 浅底海青 | [PNG](./Logo/micro-light.png) · [SVG](./Logo/micro-light.svg) | 16 px 专用独立图形。浅色背景使用海青剪影。 |
+| A 实心剪影 · 深底白色 | [PNG](./Logo/micro-dark.png) · [SVG](./Logo/micro-dark.svg) | 16 px 专用独立图形。深色背景使用白色剪影。 |
+
+## 图标与头像
+
+| 版本 | 文件 | 用途 |
+| --- | --- | --- |
+| App 图标 | [原图](./图标与头像/app-icon.png) · [1024 px](./图标与头像/app-icon-1024.png) | 执笔啾啾，保留桌面图标的四周留白。 |
+| P1 品牌头像 | [PNG](./图标与头像/avatar-p1.png) | 用于社交账号与圆形头像，下载文件为方图。 |
+
+## 标志使用规范
+
+| 版本 | 文件 | 用途 |
+| --- | --- | --- |
+| 01 标志组合与比例 | [PNG](./规范/啾啾岛_01_标志组合与比例.png) | 横竖组合、徽章、净空与小尺寸选版。 |
+| 02 色彩与背景适配 | [PNG](./规范/啾啾岛_02_色彩与背景适配.png) | 标准彩色、单色 B、深色脸反白 B 与数字端 D。 |
+| 03 应用与使用禁忌 | [PNG](./规范/啾啾岛_03_应用与使用禁忌.png) | 深色侧栏、手帐封面和印刷正误示例。 |

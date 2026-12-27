@@ -1,5 +1,7 @@
 # 啾啾岛
 
+[品牌素材与使用规范](./品牌/README.md) · [打开品牌看板](https://ashlandkrug878-wq.github.io/jiujiu/#brand)
+
 啾啾的角色介绍、小岛场景与插画档案。纯静态站点，可直接部署到 GitHub Pages。
 
 ## 内容

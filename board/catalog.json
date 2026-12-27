@@ -1,5 +1,5 @@
 {
-  "version": "3.13.1",
+  "version": "3.15",
   "baselineEntries": 78,
   "houses": {
     "post": {
@@ -4149,43 +4149,49 @@
       "master": "board/art/bg916.webp"
     },
     {
-      "title": "icon-dot.png",
+      "title": "浏览器兼容图标",
       "src": "board/art/icon-dot.png",
-      "source": "zidan/icon-dot.png",
-      "use": "App 图标",
+      "source": "品牌/Logo/micro-light.png",
+      "use": "浏览器标签 · favicon",
       "line": "",
       "width": 1024,
       "height": 1024,
-      "bytes": 458262,
-      "sha256": "127b45a61d6c40b09487d3d0adac581b8ae89422771c8975cd0fac8c308de4d8",
+      "bytes": 55413,
+      "sha256": "e0bd2532ab2875dd77123e4afe5600005c825aece194febe0c9587e84c0a1bf1",
       "format": "PNG",
-      "master": "board/art/icon-dot.png"
+      "master": "品牌/Logo/micro-light.png",
+      "status": "定稿",
+      "derivedFrom": "品牌/Logo/micro-light.png"
     },
     {
-      "title": "icon-jotbird.png",
+      "title": "主屏图标 · 180 px",
       "src": "board/art/icon-jotbird.png",
-      "source": "zidan/icon-jotbird.png",
-      "use": "App 图标",
+      "source": "品牌/图标与头像/app-icon.png",
+      "use": "iOS 主屏幕 · apple-touch-icon",
       "line": "",
       "width": 180,
       "height": 180,
-      "bytes": 31586,
-      "sha256": "9c12bf7488515f621d13929170470a344b5bb78084e81e529904d01e69a3980a",
+      "bytes": 54088,
+      "sha256": "f5b5fb35675f1b8dc70c2d5f1d918ad00876d4eea1cd9ad2f98acf1c2d65b42c",
       "format": "PNG",
-      "master": "assets/jiujiu-09.webp"
+      "master": "品牌/图标与头像/app-icon.png",
+      "status": "定稿",
+      "derivedFrom": "品牌/图标与头像/app-icon.png"
     },
     {
-      "title": "啾啾岛 Jotbird 字标",
+      "title": "中英横排字标 · 旧路径",
       "src": "board/art/wordmark.svg",
-      "source": "zidan/src/ui/illustrations.js · WM",
-      "use": "侧栏字标 · SVG 默认显示尺寸",
+      "source": "品牌/Logo/wordmark-bilingual.png",
+      "use": "侧栏字标",
       "width": 107,
       "height": 22,
       "line": "",
-      "bytes": 11882,
-      "sha256": "c8f85a178b8185aab1c948e712446a7b05a3306f3c9af91905dcee28d99c489f",
+      "bytes": 12406,
+      "sha256": "162786734b7dd7a811d93763f24a774900a1bd56aaf23cc7cd1e9744dd037d0e",
       "format": "SVG",
-      "master": "board/art/wordmark.svg"
+      "master": "品牌/Logo/wordmark-bilingual.png",
+      "status": "定稿",
+      "derivedFrom": "品牌/Logo/wordmark-bilingual.png"
     },
     {
       "title": "酥酥 · 记得你读到了哪一页",
@@ -12688,6 +12694,592 @@
       "sha256": "44bf495f721497798a6801c556a128c8ec76c10aad7a67b9e4a90c2d0e57c588",
       "format": "WEBP",
       "line": ""
+    },
+    {
+      "title": "C1 标准横排",
+      "src": "品牌/Logo/horizontal-c1.png",
+      "source": "品牌/Logo/horizontal-c1.png",
+      "category": "品牌",
+      "group": "主标志与竖版",
+      "use": "浅色界面与全彩印刷的主标志，屏幕上建议宽 160 px 以上。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/horizontal-c1.png",
+      "bytes": 385740,
+      "sha256": "b91186abd29a4a9781f696a80a386f4e01cc48e9e14d6e3a1b2665b24d4296a6",
+      "format": "PNG",
+      "width": 2020,
+      "height": 530,
+      "variants": [
+        "品牌/Logo/horizontal-c1.png",
+        "品牌/Logo/horizontal-c1.svg"
+      ],
+      "preview": "board/art/brand/horizontal-c1.webp"
+    },
+    {
+      "title": "A 标准竖版",
+      "src": "品牌/Logo/vertical-a.png",
+      "source": "品牌/Logo/vertical-a.png",
+      "category": "品牌",
+      "group": "主标志与竖版",
+      "use": "用于启动页、手帐封面等竖向空间。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/vertical-a.png",
+      "bytes": 963170,
+      "sha256": "039c29f4e96bb6c285df3fbde009dca19c6014434c4ebfe248c0fc7a543c3266",
+      "format": "PNG",
+      "width": 1272,
+      "height": 1620,
+      "variants": [
+        "品牌/Logo/vertical-a.png",
+        "品牌/Logo/vertical-a.svg"
+      ],
+      "preview": "board/art/brand/vertical-a.webp"
+    },
+    {
+      "title": "B 窄幅直排",
+      "src": "品牌/Logo/narrow-b.png",
+      "source": "品牌/Logo/narrow-b.png",
+      "category": "品牌",
+      "group": "主标志与竖版",
+      "use": "用于书签、书脊和窄吊牌。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/narrow-b.png",
+      "bytes": 452347,
+      "sha256": "3e25ab67c822abd06011bdd18f28d45287962dfbacadb4eab5e51e77710f8714",
+      "format": "PNG",
+      "width": 792,
+      "height": 1620,
+      "variants": [
+        "品牌/Logo/narrow-b.png",
+        "品牌/Logo/narrow-b.svg"
+      ],
+      "preview": "board/art/brand/narrow-b.webp"
+    },
+    {
+      "title": "C 品牌徽章",
+      "src": "品牌/Logo/badge-c.png",
+      "source": "品牌/Logo/badge-c.png",
+      "category": "品牌",
+      "group": "主标志与竖版",
+      "use": "用于明信片、贴纸和封口签。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/badge-c.png",
+      "bytes": 643626,
+      "sha256": "d9f6355409be9297f6828ef6ca68bfbada4eea755d6ea5b970daa49878ff0469",
+      "format": "PNG",
+      "width": 1362,
+      "height": 1596,
+      "variants": [
+        "品牌/Logo/badge-c.png",
+        "品牌/Logo/badge-c.svg"
+      ],
+      "preview": "board/art/brand/badge-c.webp"
+    },
+    {
+      "title": "彩色执笔啾啾",
+      "src": "品牌/Logo/bird-color.png",
+      "source": "品牌/Logo/bird-color.png",
+      "category": "品牌",
+      "group": "图文组合",
+      "use": "C1 横标中的独立图形，保留原版水彩羽色和执笔姿态。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/bird-color.png",
+      "bytes": 1455925,
+      "sha256": "5df5a32df513e18f0c99e8e0cc874371514a41ce33f8e60da701435ec235fa26",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "variants": [
+        "品牌/Logo/bird-color.png",
+        "品牌/Logo/bird-color.svg"
+      ],
+      "preview": "board/art/brand/bird-color.webp"
+    },
+    {
+      "title": "啾啾与中文",
+      "src": "品牌/Logo/bird-zh.png",
+      "source": "品牌/Logo/bird-zh.png",
+      "category": "品牌",
+      "group": "图文组合",
+      "use": "执笔啾啾与「啾啾岛」中文字标横排。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/bird-zh.png",
+      "bytes": 523315,
+      "sha256": "4982e19aaa9dfefcf3cc122a302399108aa1881fe6bc0dde12aa3f1de9a276c6",
+      "format": "PNG",
+      "width": 1760,
+      "height": 800,
+      "variants": [
+        "品牌/Logo/bird-zh.png",
+        "品牌/Logo/bird-zh.svg"
+      ],
+      "preview": "board/art/brand/bird-zh.webp"
+    },
+    {
+      "title": "啾啾与英文",
+      "src": "品牌/Logo/bird-en.png",
+      "source": "品牌/Logo/bird-en.png",
+      "category": "品牌",
+      "group": "图文组合",
+      "use": "执笔啾啾与 Jotbird 英文字标横排。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/bird-en.png",
+      "bytes": 498004,
+      "sha256": "31a2107b88c17706977f7908ca8cb1cc1d11580e683c3571d220444ecf580f94",
+      "format": "PNG",
+      "width": 1760,
+      "height": 800,
+      "variants": [
+        "品牌/Logo/bird-en.png",
+        "品牌/Logo/bird-en.svg"
+      ],
+      "preview": "board/art/brand/bird-en.webp"
+    },
+    {
+      "title": "啾啾与中英双语",
+      "src": "品牌/Logo/bird-bilingual.png",
+      "source": "品牌/Logo/bird-bilingual.png",
+      "category": "品牌",
+      "group": "图文组合",
+      "use": "啾啾在左，右侧中文在上、英文在下。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/bird-bilingual.png",
+      "bytes": 610404,
+      "sha256": "e91c4033ec21cce3e173518e248c48b5aa03b9e21f41b67669b3caa2bf9caec7",
+      "format": "PNG",
+      "width": 1760,
+      "height": 800,
+      "variants": [
+        "品牌/Logo/bird-bilingual.png",
+        "品牌/Logo/bird-bilingual.svg"
+      ],
+      "preview": "board/art/brand/bird-bilingual.webp"
+    },
+    {
+      "title": "纯中文字标",
+      "src": "品牌/Logo/wordmark-zh.png",
+      "source": "品牌/Logo/wordmark-zh.png",
+      "category": "品牌",
+      "group": "纯字标",
+      "use": "屏幕宽度约 96 px 时可选用纯中文。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/wordmark-zh.png",
+      "bytes": 66445,
+      "sha256": "b6526924d5b1c8710ec726d206f76770a9df23a1a777162e946484e442b02cbf",
+      "format": "PNG",
+      "width": 1764,
+      "height": 672,
+      "variants": [
+        "品牌/Logo/wordmark-zh.png",
+        "品牌/Logo/wordmark-zh.svg"
+      ]
+    },
+    {
+      "title": "纯英文字标",
+      "src": "品牌/Logo/wordmark-en.png",
+      "source": "品牌/Logo/wordmark-en.png",
+      "category": "品牌",
+      "group": "纯字标",
+      "use": "仅展示英文品牌名 Jotbird。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/wordmark-en.png",
+      "bytes": 32876,
+      "sha256": "e5c96de6341d5a95ea8c3ac181e0e59bf658078c5616db805f7fb49f28b0473c",
+      "format": "PNG",
+      "width": 1584,
+      "height": 492,
+      "variants": [
+        "品牌/Logo/wordmark-en.png",
+        "品牌/Logo/wordmark-en.svg"
+      ]
+    },
+    {
+      "title": "中英横排字标",
+      "src": "品牌/Logo/wordmark-bilingual.png",
+      "source": "品牌/Logo/wordmark-bilingual.png",
+      "category": "品牌",
+      "group": "纯字标",
+      "use": "中文在左、英文在右，屏幕宽度约 128 px 时可选用。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/wordmark-bilingual.png",
+      "bytes": 66129,
+      "sha256": "362dbe18de2216355f0bb1763abd0534032dcf15c6dd029a451a5d86374e83b9",
+      "format": "PNG",
+      "width": 2340,
+      "height": 528,
+      "variants": [
+        "品牌/Logo/wordmark-bilingual.png",
+        "品牌/Logo/wordmark-bilingual.svg"
+      ]
+    },
+    {
+      "title": "中英上下排字标",
+      "src": "品牌/Logo/wordmark-stacked.png",
+      "source": "品牌/Logo/wordmark-stacked.png",
+      "category": "品牌",
+      "group": "纯字标",
+      "use": "中文在上、英文在下，适合较窄的版面。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/wordmark-stacked.png",
+      "bytes": 81877,
+      "sha256": "76d0d50923c35b0da97096b4de63aea70793ff58aa208fcd43b5caea98fa9e43",
+      "format": "PNG",
+      "width": 1620,
+      "height": 1044,
+      "variants": [
+        "品牌/Logo/wordmark-stacked.png",
+        "品牌/Logo/wordmark-stacked.svg"
+      ]
+    },
+    {
+      "title": "B 单色横排",
+      "src": "品牌/Logo/mono-horizontal.png",
+      "source": "品牌/Logo/mono-horizontal.png",
+      "category": "品牌",
+      "group": "单色 B",
+      "use": "海青色单色印刷与印章。横向中英组合。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/mono-horizontal.png",
+      "bytes": 57002,
+      "sha256": "721c194d7978043d0a3420dadea938e0413a2c08fa7084a1fe05337640f7ba23",
+      "format": "PNG",
+      "width": 1960,
+      "height": 520,
+      "variants": [
+        "品牌/Logo/mono-horizontal.png",
+        "品牌/Logo/mono-horizontal.svg"
+      ]
+    },
+    {
+      "title": "B 单色竖版",
+      "src": "品牌/Logo/mono-vertical.png",
+      "source": "品牌/Logo/mono-vertical.png",
+      "category": "品牌",
+      "group": "单色 B",
+      "use": "海青色单色印刷与印章。采用标准竖版构图 A。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/mono-vertical.png",
+      "bytes": 99941,
+      "sha256": "b3edad60f24e4508951d179c3d69865517f2ae877b6742a07ed2d6d34673658d",
+      "format": "PNG",
+      "width": 1272,
+      "height": 1620,
+      "variants": [
+        "品牌/Logo/mono-vertical.png",
+        "品牌/Logo/mono-vertical.svg"
+      ]
+    },
+    {
+      "title": "B 单色徽章",
+      "src": "品牌/Logo/mono-badge.png",
+      "source": "品牌/Logo/mono-badge.png",
+      "category": "品牌",
+      "group": "单色 B",
+      "use": "海青色单色印刷与印章。采用品牌徽章构图 C。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/mono-badge.png",
+      "bytes": 138793,
+      "sha256": "8a3b295f6c6cafde2d0d1d5c53e853d2c5c9ac53a5c5d8a27b80b7730a355c64",
+      "format": "PNG",
+      "width": 1362,
+      "height": 1596,
+      "variants": [
+        "品牌/Logo/mono-badge.png",
+        "品牌/Logo/mono-badge.svg"
+      ]
+    },
+    {
+      "title": "B 单色独立图形",
+      "src": "品牌/Logo/mono-bird.png",
+      "source": "品牌/Logo/mono-bird.png",
+      "category": "品牌",
+      "group": "单色 B",
+      "use": "海青色单色印刷与印章。仅保留执笔啾啾。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/mono-bird.png",
+      "bytes": 64413,
+      "sha256": "75d044255ef904c3d7f5e0362ddac6b79615871668e1284a638c8133bcc1eb61",
+      "format": "PNG",
+      "width": 1256,
+      "height": 1256,
+      "variants": [
+        "品牌/Logo/mono-bird.png",
+        "品牌/Logo/mono-bird.svg"
+      ]
+    },
+    {
+      "title": "原版 B 反白横排",
+      "src": "品牌/Logo/reverse-horizontal.png",
+      "source": "品牌/Logo/reverse-horizontal.png",
+      "category": "品牌",
+      "group": "反白 B",
+      "use": "深色底透出脸部，白色头羽与眼睛。横向中英组合。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/reverse-horizontal.png",
+      "bytes": 46815,
+      "sha256": "574f9f3d467879750632ae5b030d78870ec711dbe440267fa6cf4740afb52f72",
+      "format": "PNG",
+      "width": 1960,
+      "height": 520,
+      "variants": [
+        "品牌/Logo/reverse-horizontal.png",
+        "品牌/Logo/reverse-horizontal.svg"
+      ],
+      "background": "#2F6B64"
+    },
+    {
+      "title": "原版 B 反白竖版",
+      "src": "品牌/Logo/reverse-vertical.png",
+      "source": "品牌/Logo/reverse-vertical.png",
+      "category": "品牌",
+      "group": "反白 B",
+      "use": "深色底透出脸部，白色头羽与眼睛。采用标准竖版构图 A。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/reverse-vertical.png",
+      "bytes": 79876,
+      "sha256": "b614e055755c82dcbe7f13cc4229b17fbb419e9d59a47bd2804d97a7e1704264",
+      "format": "PNG",
+      "width": 1272,
+      "height": 1620,
+      "variants": [
+        "品牌/Logo/reverse-vertical.png",
+        "品牌/Logo/reverse-vertical.svg"
+      ],
+      "background": "#2F6B64"
+    },
+    {
+      "title": "原版 B 反白徽章",
+      "src": "品牌/Logo/reverse-badge.png",
+      "source": "品牌/Logo/reverse-badge.png",
+      "category": "品牌",
+      "group": "反白 B",
+      "use": "深色底透出脸部，白色头羽与眼睛。采用品牌徽章构图 C。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/reverse-badge.png",
+      "bytes": 112694,
+      "sha256": "a178d3c308600917ca1f74ab6a5a588ce231b6628fffe5e23c52c776dd8c9655",
+      "format": "PNG",
+      "width": 1362,
+      "height": 1596,
+      "variants": [
+        "品牌/Logo/reverse-badge.png",
+        "品牌/Logo/reverse-badge.svg"
+      ],
+      "background": "#2F6B64"
+    },
+    {
+      "title": "原版 B 反白独立图形",
+      "src": "品牌/Logo/reverse-bird.png",
+      "source": "品牌/Logo/reverse-bird.png",
+      "category": "品牌",
+      "group": "反白 B",
+      "use": "深色底透出脸部，白色头羽与眼睛。仅保留执笔啾啾。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/reverse-bird.png",
+      "bytes": 49742,
+      "sha256": "b5176fc86d1940f95bdad05f50189a175f07d8caf9361dccb12659063e9b1ed0",
+      "format": "PNG",
+      "width": 1256,
+      "height": 1256,
+      "variants": [
+        "品牌/Logo/reverse-bird.png",
+        "品牌/Logo/reverse-bird.svg"
+      ],
+      "background": "#2F6B64"
+    },
+    {
+      "title": "D 深色界面横排",
+      "src": "品牌/Logo/digital-horizontal.png",
+      "source": "品牌/Logo/digital-horizontal.png",
+      "category": "品牌",
+      "group": "数字端",
+      "use": "适用于深色界面的中英横标，保留浅青羽色与白色字标。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/digital-horizontal.png",
+      "bytes": 62966,
+      "sha256": "df8d482c07c9d493c524fa68e2e7e8d115bf236f934beabdc1ce118329bb500d",
+      "format": "PNG",
+      "width": 1960,
+      "height": 520,
+      "variants": [
+        "品牌/Logo/digital-horizontal.png",
+        "品牌/Logo/digital-horizontal.svg"
+      ],
+      "background": "#1F4244"
+    },
+    {
+      "title": "D 深色界面独立图形",
+      "src": "品牌/Logo/digital-bird.png",
+      "source": "品牌/Logo/digital-bird.png",
+      "category": "品牌",
+      "group": "数字端",
+      "use": "适用于深色界面的独立鸟形，保留浅青羽色。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/digital-bird.png",
+      "bytes": 97311,
+      "sha256": "147f591caf036717334b7d571d6998984d419046ab27d16eb754e9662bc5d29c",
+      "format": "PNG",
+      "width": 1256,
+      "height": 1256,
+      "variants": [
+        "品牌/Logo/digital-bird.png",
+        "品牌/Logo/digital-bird.svg"
+      ],
+      "background": "#1F4244"
+    },
+    {
+      "title": "A 实心剪影 · 浅底海青",
+      "src": "品牌/Logo/micro-light.png",
+      "source": "品牌/Logo/micro-light.png",
+      "category": "品牌",
+      "group": "数字端",
+      "use": "16 px 专用独立图形。浅色背景使用海青剪影。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/micro-light.png",
+      "bytes": 490,
+      "sha256": "32a85786074c204940ff71806bb852c22ca49806fdf71fe973e7a3a8009437d0",
+      "format": "PNG",
+      "width": 16,
+      "height": 16,
+      "variants": [
+        "品牌/Logo/micro-light.png",
+        "品牌/Logo/micro-light.svg"
+      ],
+      "preview": "品牌/Logo/micro-light.svg"
+    },
+    {
+      "title": "A 实心剪影 · 深底白色",
+      "src": "品牌/Logo/micro-dark.png",
+      "source": "品牌/Logo/micro-dark.png",
+      "category": "品牌",
+      "group": "数字端",
+      "use": "16 px 专用独立图形。深色背景使用白色剪影。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/Logo/micro-dark.png",
+      "bytes": 358,
+      "sha256": "810b9bb29485d19d4bf47b80e8a279a154bf708718b48846c65f8c0fe63640f5",
+      "format": "PNG",
+      "width": 16,
+      "height": 16,
+      "variants": [
+        "品牌/Logo/micro-dark.png",
+        "品牌/Logo/micro-dark.svg"
+      ],
+      "preview": "品牌/Logo/micro-dark.svg",
+      "background": "#1F4244"
+    },
+    {
+      "title": "App 图标",
+      "src": "品牌/图标与头像/app-icon.png",
+      "source": "品牌/图标与头像/app-icon.png",
+      "category": "品牌",
+      "group": "图标与头像",
+      "use": "执笔啾啾，保留桌面图标的四周留白。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/图标与头像/app-icon.png",
+      "bytes": 2724018,
+      "sha256": "6bf2cbc52be8fb5fed3dffb4c45949c6aa93f34c3da9875ee60330fefeca69e0",
+      "format": "PNG",
+      "width": 1283,
+      "height": 1283,
+      "variants": [
+        "品牌/图标与头像/app-icon.png",
+        "品牌/图标与头像/app-icon-1024.png"
+      ],
+      "preview": "board/art/brand/app-icon.webp"
+    },
+    {
+      "title": "P1 品牌头像",
+      "src": "品牌/图标与头像/avatar-p1.png",
+      "source": "品牌/图标与头像/avatar-p1.png",
+      "category": "品牌",
+      "group": "图标与头像",
+      "use": "用于社交账号与圆形头像，下载文件为方图。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/图标与头像/avatar-p1.png",
+      "bytes": 1220305,
+      "sha256": "6177f5760abff9fdb904acd3b6e27cc7297afd4ddf45d99caface29c087b5ad9",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "preview": "board/art/brand/avatar-p1.webp"
+    },
+    {
+      "title": "01 标志组合与比例",
+      "src": "品牌/规范/啾啾岛_01_标志组合与比例.png",
+      "source": "品牌/规范/啾啾岛_01_标志组合与比例.png",
+      "category": "品牌",
+      "group": "标志使用规范",
+      "use": "横竖组合、徽章、净空与小尺寸选版。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/规范/啾啾岛_01_标志组合与比例.png",
+      "bytes": 1080934,
+      "sha256": "39812a766c9368fff36e6982b3844d66b43f20662f4a567d40db5a29c93b10bd",
+      "format": "PNG",
+      "width": 3200,
+      "height": 2680,
+      "preview": "board/art/brand/guide-01.webp"
+    },
+    {
+      "title": "02 色彩与背景适配",
+      "src": "品牌/规范/啾啾岛_02_色彩与背景适配.png",
+      "source": "品牌/规范/啾啾岛_02_色彩与背景适配.png",
+      "category": "品牌",
+      "group": "标志使用规范",
+      "use": "标准彩色、单色 B、深色脸反白 B 与数字端 D。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/规范/啾啾岛_02_色彩与背景适配.png",
+      "bytes": 5293297,
+      "sha256": "0b9b992637f8a55dd69d644f2acfc7c442e14f913097d8bb9d62350e754e2d69",
+      "format": "PNG",
+      "width": 3200,
+      "height": 2680,
+      "preview": "board/art/brand/guide-02.webp"
+    },
+    {
+      "title": "03 应用与使用禁忌",
+      "src": "品牌/规范/啾啾岛_03_应用与使用禁忌.png",
+      "source": "品牌/规范/啾啾岛_03_应用与使用禁忌.png",
+      "category": "品牌",
+      "group": "标志使用规范",
+      "use": "深色侧栏、手帐封面和印刷正误示例。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/规范/啾啾岛_03_应用与使用禁忌.png",
+      "bytes": 1660034,
+      "sha256": "7f78268abe60dc14c1c462e391684700e6869b32a954c7e04b5f809b042a32ec",
+      "format": "PNG",
+      "width": 3200,
+      "height": 2680,
+      "preview": "board/art/brand/guide-03.webp"
     }
   ],
   "screens": [
@@ -32533,18 +33125,22 @@
       "height": 320
     },
     "board/art/icon-dot.png": {
-      "bytes": 458262,
-      "sha256": "127b45a61d6c40b09487d3d0adac581b8ae89422771c8975cd0fac8c308de4d8",
+      "bytes": 55413,
+      "sha256": "e0bd2532ab2875dd77123e4afe5600005c825aece194febe0c9587e84c0a1bf1",
       "format": "PNG",
       "width": 1024,
-      "height": 1024
+      "height": 1024,
+      "master": "品牌/Logo/micro-light.png",
+      "derivedFrom": "品牌/Logo/micro-light.png"
     },
     "board/art/icon-jotbird.png": {
-      "bytes": 31586,
-      "sha256": "9c12bf7488515f621d13929170470a344b5bb78084e81e529904d01e69a3980a",
+      "bytes": 54088,
+      "sha256": "f5b5fb35675f1b8dc70c2d5f1d918ad00876d4eea1cd9ad2f98acf1c2d65b42c",
       "format": "PNG",
       "width": 180,
-      "height": 180
+      "height": 180,
+      "master": "品牌/图标与头像/app-icon.png",
+      "derivedFrom": "品牌/图标与头像/app-icon.png"
     },
     "board/art/jj_env.webp": {
       "bytes": 6954,
@@ -34215,11 +34811,13 @@
       "height": 320
     },
     "board/art/wordmark.svg": {
-      "bytes": 11882,
-      "sha256": "c8f85a178b8185aab1c948e712446a7b05a3306f3c9af91905dcee28d99c489f",
+      "bytes": 12406,
+      "sha256": "162786734b7dd7a811d93763f24a774900a1bd56aaf23cc7cd1e9744dd037d0e",
       "format": "SVG",
       "width": 107,
-      "height": 22
+      "height": 22,
+      "master": "品牌/Logo/wordmark-bilingual.png",
+      "derivedFrom": "品牌/Logo/wordmark-bilingual.png"
     },
     "board/art/work-1-thumb.webp": {
       "bytes": 20402,
@@ -34331,8 +34929,8 @@
       "height": 320
     },
     "board/board.js": {
-      "bytes": 6417,
-      "sha256": "ea168ae49067afa1a705a3bf7a9fffb301a0dce0b81ec7f7c620f7e625756189",
+      "bytes": 6653,
+      "sha256": "a08f75237b41e917cf65e70f0677715c8a8bd1f47c6231308d29c5efca1eace7",
       "format": "JS"
     },
     "board/originals/abu-2.png": {
@@ -34998,13 +35596,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 9021,
-      "sha256": "fc8f316eb49983efd2b3c5bc5b81991f3604a1fc4b87f26a5c61d68f498a001a",
+      "bytes": 13052,
+      "sha256": "8770eac15b93d2e4d832acfdb11bfc9816757e226ee04ece0439d5c33c90326e",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 1292408,
-      "sha256": "30aece24a05aafd0d380aac828bbd2d1092d44e45ce687c9a1384af90421b6f6",
+      "bytes": 1318223,
+      "sha256": "f055d6bafd961ae681109a63d49424c19067b1467544f7e617e1cd034811ccdb",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -41643,6 +42241,551 @@
       "width": 1254,
       "height": 1254,
       "master": "board/originals/post/actions/hd/03-stamp.png"
+    },
+    "品牌/Logo/horizontal-c1.png": {
+      "bytes": 385740,
+      "sha256": "b91186abd29a4a9781f696a80a386f4e01cc48e9e14d6e3a1b2665b24d4296a6",
+      "format": "PNG",
+      "width": 2020,
+      "height": 530
+    },
+    "品牌/Logo/horizontal-c1.svg": {
+      "bytes": 1953788,
+      "sha256": "402e3ac1654f51fdbd70128ea401e3c586f4235772224f2e0fb6130b15dd3083",
+      "format": "SVG",
+      "width": 2020,
+      "height": 530,
+      "master": "品牌/Logo/horizontal-c1.png",
+      "derivedFrom": "品牌/Logo/horizontal-c1.png"
+    },
+    "board/art/brand/horizontal-c1.webp": {
+      "bytes": 30378,
+      "sha256": "d7357628f7e2baca6773fa1c0bc289ce4650f0122a9bd1bc6f4e9252bb4cb779",
+      "format": "WEBP",
+      "width": 710,
+      "height": 186,
+      "master": "品牌/Logo/horizontal-c1.png",
+      "derivedFrom": "品牌/Logo/horizontal-c1.png"
+    },
+    "品牌/Logo/vertical-a.png": {
+      "bytes": 963170,
+      "sha256": "039c29f4e96bb6c285df3fbde009dca19c6014434c4ebfe248c0fc7a543c3266",
+      "format": "PNG",
+      "width": 1272,
+      "height": 1620
+    },
+    "品牌/Logo/vertical-a.svg": {
+      "bytes": 1954044,
+      "sha256": "917f02af1125e5c5beb5076d829fff664ae1e259fcd7d33e5a9ba50974a458e9",
+      "format": "SVG",
+      "width": 1272,
+      "height": 1620,
+      "master": "品牌/Logo/vertical-a.png",
+      "derivedFrom": "品牌/Logo/vertical-a.png"
+    },
+    "board/art/brand/vertical-a.webp": {
+      "bytes": 33678,
+      "sha256": "dc9efedc8d0120b47ad71ce7445d2299255604de862f624d039e6c649a9c4d88",
+      "format": "WEBP",
+      "width": 330,
+      "height": 420,
+      "master": "品牌/Logo/vertical-a.png",
+      "derivedFrom": "品牌/Logo/vertical-a.png"
+    },
+    "品牌/Logo/narrow-b.png": {
+      "bytes": 452347,
+      "sha256": "3e25ab67c822abd06011bdd18f28d45287962dfbacadb4eab5e51e77710f8714",
+      "format": "PNG",
+      "width": 792,
+      "height": 1620
+    },
+    "品牌/Logo/narrow-b.svg": {
+      "bytes": 1954493,
+      "sha256": "545174576c4e4f66a3e768eb00e6dddf92dd1a4abd1a5b1af437fa67f52e1cac",
+      "format": "SVG",
+      "width": 792,
+      "height": 1620,
+      "master": "品牌/Logo/narrow-b.png",
+      "derivedFrom": "品牌/Logo/narrow-b.png"
+    },
+    "board/art/brand/narrow-b.webp": {
+      "bytes": 24706,
+      "sha256": "75bef39f85245c33fb344a96455726c879ad4a5b018ce3759c88410dcde22ff0",
+      "format": "WEBP",
+      "width": 205,
+      "height": 420,
+      "master": "品牌/Logo/narrow-b.png",
+      "derivedFrom": "品牌/Logo/narrow-b.png"
+    },
+    "品牌/Logo/badge-c.png": {
+      "bytes": 643626,
+      "sha256": "d9f6355409be9297f6828ef6ca68bfbada4eea755d6ea5b970daa49878ff0469",
+      "format": "PNG",
+      "width": 1362,
+      "height": 1596
+    },
+    "品牌/Logo/badge-c.svg": {
+      "bytes": 1956128,
+      "sha256": "598fc9a2bde3479a8cf0d145524b987d413e093b1df2ce358fdefc812cdb0595",
+      "format": "SVG",
+      "width": 1362,
+      "height": 1596,
+      "master": "品牌/Logo/badge-c.png",
+      "derivedFrom": "品牌/Logo/badge-c.png"
+    },
+    "board/art/brand/badge-c.webp": {
+      "bytes": 54596,
+      "sha256": "c9ef279be74eb1d482f682e5f09c6cc2a4903c4563bd79c28bafb6c6b0d6c8df",
+      "format": "WEBP",
+      "width": 358,
+      "height": 420,
+      "master": "品牌/Logo/badge-c.png",
+      "derivedFrom": "品牌/Logo/badge-c.png"
+    },
+    "品牌/Logo/bird-color.png": {
+      "bytes": 1455925,
+      "sha256": "5df5a32df513e18f0c99e8e0cc874371514a41ce33f8e60da701435ec235fa26",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254
+    },
+    "品牌/Logo/bird-color.svg": {
+      "bytes": 1941556,
+      "sha256": "18d19c0df82a870e4b147fb8361af27a2fec245ef7109f1607a2adbd793276a3",
+      "format": "SVG",
+      "width": 1254,
+      "height": 1254,
+      "master": "品牌/Logo/bird-color.png",
+      "derivedFrom": "品牌/Logo/bird-color.png"
+    },
+    "board/art/brand/bird-color.webp": {
+      "bytes": 28168,
+      "sha256": "b59b3f1fc2390a64faa3f752616206635caf88fa3fda65208cde6e05969894a9",
+      "format": "WEBP",
+      "width": 420,
+      "height": 420,
+      "master": "品牌/Logo/bird-color.png",
+      "derivedFrom": "品牌/Logo/bird-color.png"
+    },
+    "品牌/Logo/bird-zh.png": {
+      "bytes": 523315,
+      "sha256": "4982e19aaa9dfefcf3cc122a302399108aa1881fe6bc0dde12aa3f1de9a276c6",
+      "format": "PNG",
+      "width": 1760,
+      "height": 800
+    },
+    "品牌/Logo/bird-zh.svg": {
+      "bytes": 1944803,
+      "sha256": "30fcfba866136b1a7b8620c271f6f61c10cda3edab178921ca2c84c37a1e0fb6",
+      "format": "SVG",
+      "width": 1760,
+      "height": 800,
+      "master": "品牌/Logo/bird-zh.png",
+      "derivedFrom": "品牌/Logo/bird-zh.png"
+    },
+    "board/art/brand/bird-zh.webp": {
+      "bytes": 34028,
+      "sha256": "1aec6b7784541436c398b1e8e277e0a934f86c8973c1a6a6ea9042b08027be74",
+      "format": "WEBP",
+      "width": 710,
+      "height": 323,
+      "master": "品牌/Logo/bird-zh.png",
+      "derivedFrom": "品牌/Logo/bird-zh.png"
+    },
+    "品牌/Logo/bird-en.png": {
+      "bytes": 498004,
+      "sha256": "31a2107b88c17706977f7908ca8cb1cc1d11580e683c3571d220444ecf580f94",
+      "format": "PNG",
+      "width": 1760,
+      "height": 800
+    },
+    "品牌/Logo/bird-en.svg": {
+      "bytes": 1950986,
+      "sha256": "ded43535a2825d9e8cc4d4ca760c1b8fa2c61b53777f18996789fd7f8db7dcc4",
+      "format": "SVG",
+      "width": 1760,
+      "height": 800,
+      "master": "品牌/Logo/bird-en.png",
+      "derivedFrom": "品牌/Logo/bird-en.png"
+    },
+    "board/art/brand/bird-en.webp": {
+      "bytes": 27638,
+      "sha256": "7bb0f3b1b55bb4099f05ad60256646871906152c61aee13472e8991725bfa6c8",
+      "format": "WEBP",
+      "width": 710,
+      "height": 323,
+      "master": "品牌/Logo/bird-en.png",
+      "derivedFrom": "品牌/Logo/bird-en.png"
+    },
+    "品牌/Logo/bird-bilingual.png": {
+      "bytes": 610404,
+      "sha256": "e91c4033ec21cce3e173518e248c48b5aa03b9e21f41b67669b3caa2bf9caec7",
+      "format": "PNG",
+      "width": 1760,
+      "height": 800
+    },
+    "品牌/Logo/bird-bilingual.svg": {
+      "bytes": 1954051,
+      "sha256": "2ac853baeaf2f6018067dbbd9b6ba46ff8d29aaff8858823ce6c4d42539a4b88",
+      "format": "SVG",
+      "width": 1760,
+      "height": 800,
+      "master": "品牌/Logo/bird-bilingual.png",
+      "derivedFrom": "品牌/Logo/bird-bilingual.png"
+    },
+    "board/art/brand/bird-bilingual.webp": {
+      "bytes": 43622,
+      "sha256": "ef135f9a02ac4c1a70939a45ebe67f8f7aaab73805c528930d5f143848e9a386",
+      "format": "WEBP",
+      "width": 710,
+      "height": 323,
+      "master": "品牌/Logo/bird-bilingual.png",
+      "derivedFrom": "品牌/Logo/bird-bilingual.png"
+    },
+    "品牌/Logo/wordmark-zh.png": {
+      "bytes": 66445,
+      "sha256": "b6526924d5b1c8710ec726d206f76770a9df23a1a777162e946484e442b02cbf",
+      "format": "PNG",
+      "width": 1764,
+      "height": 672
+    },
+    "品牌/Logo/wordmark-zh.svg": {
+      "bytes": 3300,
+      "sha256": "d0a9838a7e20e8e3138c3b67b51102d72c70de96962c860ab500b2617fdad98c",
+      "format": "SVG",
+      "width": 1764,
+      "height": 672,
+      "master": "品牌/Logo/wordmark-zh.png",
+      "derivedFrom": "品牌/Logo/wordmark-zh.png"
+    },
+    "品牌/Logo/wordmark-en.png": {
+      "bytes": 32876,
+      "sha256": "e5c96de6341d5a95ea8c3ac181e0e59bf658078c5616db805f7fb49f28b0473c",
+      "format": "PNG",
+      "width": 1584,
+      "height": 492
+    },
+    "品牌/Logo/wordmark-en.svg": {
+      "bytes": 9483,
+      "sha256": "cb51b56cfae3ca8a3b8463f0d1cfaf9af89e641fcdb82dff91f6b2473361a2fe",
+      "format": "SVG",
+      "width": 1584,
+      "height": 492,
+      "master": "品牌/Logo/wordmark-en.png",
+      "derivedFrom": "品牌/Logo/wordmark-en.png"
+    },
+    "品牌/Logo/wordmark-bilingual.png": {
+      "bytes": 66129,
+      "sha256": "362dbe18de2216355f0bb1763abd0534032dcf15c6dd029a451a5d86374e83b9",
+      "format": "PNG",
+      "width": 2340,
+      "height": 528
+    },
+    "品牌/Logo/wordmark-bilingual.svg": {
+      "bytes": 12408,
+      "sha256": "8732b2e873cb802bd6da89266a12b1b1c38d8e8df1149face3df24c2a224b034",
+      "format": "SVG",
+      "width": 2340,
+      "height": 528,
+      "master": "品牌/Logo/wordmark-bilingual.png",
+      "derivedFrom": "品牌/Logo/wordmark-bilingual.png"
+    },
+    "品牌/Logo/wordmark-stacked.png": {
+      "bytes": 81877,
+      "sha256": "76d0d50923c35b0da97096b4de63aea70793ff58aa208fcd43b5caea98fa9e43",
+      "format": "PNG",
+      "width": 1620,
+      "height": 1044
+    },
+    "品牌/Logo/wordmark-stacked.svg": {
+      "bytes": 12551,
+      "sha256": "87229ba358b62d4d7a9935f62771f0e5f14e4a81d2827306c8d59e9a48f1de6a",
+      "format": "SVG",
+      "width": 1620,
+      "height": 1044,
+      "master": "品牌/Logo/wordmark-stacked.png",
+      "derivedFrom": "品牌/Logo/wordmark-stacked.png"
+    },
+    "品牌/Logo/mono-horizontal.png": {
+      "bytes": 57002,
+      "sha256": "721c194d7978043d0a3420dadea938e0413a2c08fa7084a1fe05337640f7ba23",
+      "format": "PNG",
+      "width": 1960,
+      "height": 520
+    },
+    "品牌/Logo/mono-horizontal.svg": {
+      "bytes": 19391,
+      "sha256": "25d9d0902e52f16f7c1c7ab2150a9fcf3dcdd7ae39d0a7585ee9106e9e5f555d",
+      "format": "SVG",
+      "width": 1960,
+      "height": 520,
+      "master": "品牌/Logo/mono-horizontal.png",
+      "derivedFrom": "品牌/Logo/mono-horizontal.png"
+    },
+    "品牌/Logo/mono-vertical.png": {
+      "bytes": 99941,
+      "sha256": "b3edad60f24e4508951d179c3d69865517f2ae877b6742a07ed2d6d34673658d",
+      "format": "PNG",
+      "width": 1272,
+      "height": 1620
+    },
+    "品牌/Logo/mono-vertical.svg": {
+      "bytes": 19466,
+      "sha256": "95d006138c50ea063902f845b84f802ec0835c3b486f4d657f46e16b7aa49598",
+      "format": "SVG",
+      "width": 1272,
+      "height": 1620,
+      "master": "品牌/Logo/mono-vertical.png",
+      "derivedFrom": "品牌/Logo/mono-vertical.png"
+    },
+    "品牌/Logo/mono-badge.png": {
+      "bytes": 138793,
+      "sha256": "8a3b295f6c6cafde2d0d1d5c53e853d2c5c9ac53a5c5d8a27b80b7730a355c64",
+      "format": "PNG",
+      "width": 1362,
+      "height": 1596
+    },
+    "品牌/Logo/mono-badge.svg": {
+      "bytes": 21550,
+      "sha256": "71f2c9749a757452b852ba83479113656031395861f36820db472f5abea05ba4",
+      "format": "SVG",
+      "width": 1362,
+      "height": 1596,
+      "master": "品牌/Logo/mono-badge.png",
+      "derivedFrom": "品牌/Logo/mono-badge.png"
+    },
+    "品牌/Logo/mono-bird.png": {
+      "bytes": 64413,
+      "sha256": "75d044255ef904c3d7f5e0362ddac6b79615871668e1284a638c8133bcc1eb61",
+      "format": "PNG",
+      "width": 1256,
+      "height": 1256
+    },
+    "品牌/Logo/mono-bird.svg": {
+      "bytes": 7099,
+      "sha256": "0a6d6440dcbcb9c32d21e3fe7af785b8dce293c328eefa62e1d60bbbff5a7fcf",
+      "format": "SVG",
+      "width": 1256,
+      "height": 1256,
+      "master": "品牌/Logo/mono-bird.png",
+      "derivedFrom": "品牌/Logo/mono-bird.png"
+    },
+    "品牌/Logo/reverse-horizontal.png": {
+      "bytes": 46815,
+      "sha256": "574f9f3d467879750632ae5b030d78870ec711dbe440267fa6cf4740afb52f72",
+      "format": "PNG",
+      "width": 1960,
+      "height": 520
+    },
+    "品牌/Logo/reverse-horizontal.svg": {
+      "bytes": 19398,
+      "sha256": "9a69c6762a9a4535209ef6fb56e7f27d27d99d336e554a4d8ea9dc546d4b1999",
+      "format": "SVG",
+      "width": 1960,
+      "height": 520,
+      "master": "品牌/Logo/reverse-horizontal.png",
+      "derivedFrom": "品牌/Logo/reverse-horizontal.png"
+    },
+    "品牌/Logo/reverse-vertical.png": {
+      "bytes": 79876,
+      "sha256": "b614e055755c82dcbe7f13cc4229b17fbb419e9d59a47bd2804d97a7e1704264",
+      "format": "PNG",
+      "width": 1272,
+      "height": 1620
+    },
+    "品牌/Logo/reverse-vertical.svg": {
+      "bytes": 19473,
+      "sha256": "7beec10f270c92710185108adab6c4bbb0ebc22b965833ad42292369f4cd981d",
+      "format": "SVG",
+      "width": 1272,
+      "height": 1620,
+      "master": "品牌/Logo/reverse-vertical.png",
+      "derivedFrom": "品牌/Logo/reverse-vertical.png"
+    },
+    "品牌/Logo/reverse-badge.png": {
+      "bytes": 112694,
+      "sha256": "a178d3c308600917ca1f74ab6a5a588ce231b6628fffe5e23c52c776dd8c9655",
+      "format": "PNG",
+      "width": 1362,
+      "height": 1596
+    },
+    "品牌/Logo/reverse-badge.svg": {
+      "bytes": 21557,
+      "sha256": "04543928fdab928d563c8a434794c48a2204e28817f70c791e7f86d89deb69e6",
+      "format": "SVG",
+      "width": 1362,
+      "height": 1596,
+      "master": "品牌/Logo/reverse-badge.png",
+      "derivedFrom": "品牌/Logo/reverse-badge.png"
+    },
+    "品牌/Logo/reverse-bird.png": {
+      "bytes": 49742,
+      "sha256": "b5176fc86d1940f95bdad05f50189a175f07d8caf9361dccb12659063e9b1ed0",
+      "format": "PNG",
+      "width": 1256,
+      "height": 1256
+    },
+    "品牌/Logo/reverse-bird.svg": {
+      "bytes": 7106,
+      "sha256": "3b741b366af4a66f05fa2123e3573e8efa6d27bc028ea0ebadaba76dda00f21d",
+      "format": "SVG",
+      "width": 1256,
+      "height": 1256,
+      "master": "品牌/Logo/reverse-bird.png",
+      "derivedFrom": "品牌/Logo/reverse-bird.png"
+    },
+    "品牌/Logo/digital-horizontal.png": {
+      "bytes": 62966,
+      "sha256": "df8d482c07c9d493c524fa68e2e7e8d115bf236f934beabdc1ce118329bb500d",
+      "format": "PNG",
+      "width": 1960,
+      "height": 520
+    },
+    "品牌/Logo/digital-horizontal.svg": {
+      "bytes": 49253,
+      "sha256": "e660889cdb78ba7de7004a761ca4e7b099a64d119aa632f0234a1588a204bb81",
+      "format": "SVG",
+      "width": 1960,
+      "height": 520,
+      "master": "品牌/Logo/digital-horizontal.png",
+      "derivedFrom": "品牌/Logo/digital-horizontal.png"
+    },
+    "品牌/Logo/digital-bird.png": {
+      "bytes": 97311,
+      "sha256": "147f591caf036717334b7d571d6998984d419046ab27d16eb754e9662bc5d29c",
+      "format": "PNG",
+      "width": 1256,
+      "height": 1256
+    },
+    "品牌/Logo/digital-bird.svg": {
+      "bytes": 36978,
+      "sha256": "2176159fe4b0b3242ed6f388ff345ed3989c33309de8e3c9c7322bc66c562a38",
+      "format": "SVG",
+      "width": 1256,
+      "height": 1256,
+      "master": "品牌/Logo/digital-bird.png",
+      "derivedFrom": "品牌/Logo/digital-bird.png"
+    },
+    "品牌/Logo/micro-light.png": {
+      "bytes": 490,
+      "sha256": "32a85786074c204940ff71806bb852c22ca49806fdf71fe973e7a3a8009437d0",
+      "format": "PNG",
+      "width": 16,
+      "height": 16
+    },
+    "品牌/Logo/micro-light.svg": {
+      "bytes": 6745,
+      "sha256": "c0e2a3efdcc393f78a2be20d9cef18456c0ccd6a0701872052bc630f52a6526a",
+      "format": "SVG",
+      "width": 16,
+      "height": 16,
+      "master": "品牌/Logo/micro-light.png",
+      "derivedFrom": "品牌/Logo/micro-light.png"
+    },
+    "品牌/Logo/micro-dark.png": {
+      "bytes": 358,
+      "sha256": "810b9bb29485d19d4bf47b80e8a279a154bf708718b48846c65f8c0fe63640f5",
+      "format": "PNG",
+      "width": 16,
+      "height": 16
+    },
+    "品牌/Logo/micro-dark.svg": {
+      "bytes": 6745,
+      "sha256": "30a2cd95c390b8aead7da8db3e3a0f92598d6a0fff0220db0d5bbc2dc3142bca",
+      "format": "SVG",
+      "width": 16,
+      "height": 16,
+      "master": "品牌/Logo/micro-dark.png",
+      "derivedFrom": "品牌/Logo/micro-dark.png"
+    },
+    "品牌/图标与头像/app-icon.png": {
+      "bytes": 2724018,
+      "sha256": "6bf2cbc52be8fb5fed3dffb4c45949c6aa93f34c3da9875ee60330fefeca69e0",
+      "format": "PNG",
+      "width": 1283,
+      "height": 1283
+    },
+    "品牌/图标与头像/app-icon-1024.png": {
+      "bytes": 1800143,
+      "sha256": "29ec6ff354b672ba5fd1567213dfc1d37c757266f307c190daf2714150147253",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "master": "品牌/图标与头像/app-icon.png",
+      "derivedFrom": "品牌/图标与头像/app-icon.png"
+    },
+    "board/art/brand/app-icon.webp": {
+      "bytes": 27760,
+      "sha256": "4b2aa9a97a1c5e2fbb3f4352e5ee0029782c81ce5fe083e5744fa2570b842ae6",
+      "format": "WEBP",
+      "width": 420,
+      "height": 420,
+      "master": "品牌/图标与头像/app-icon.png",
+      "derivedFrom": "品牌/图标与头像/app-icon.png"
+    },
+    "品牌/图标与头像/avatar-p1.png": {
+      "bytes": 1220305,
+      "sha256": "6177f5760abff9fdb904acd3b6e27cc7297afd4ddf45d99caface29c087b5ad9",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "board/art/brand/avatar-p1.webp": {
+      "bytes": 20490,
+      "sha256": "ef5162b027d9aec9b2ab8caa0612639c6db0446cf64ed375fed8f0dcccb49580",
+      "format": "WEBP",
+      "width": 420,
+      "height": 420,
+      "master": "品牌/图标与头像/avatar-p1.png",
+      "derivedFrom": "品牌/图标与头像/avatar-p1.png"
+    },
+    "品牌/规范/啾啾岛_01_标志组合与比例.png": {
+      "bytes": 1080934,
+      "sha256": "39812a766c9368fff36e6982b3844d66b43f20662f4a567d40db5a29c93b10bd",
+      "format": "PNG",
+      "width": 3200,
+      "height": 2680
+    },
+    "board/art/brand/guide-01.webp": {
+      "bytes": 97990,
+      "sha256": "76c40a74ae2d90c2ccaff640c992473a34e363cf1a4aef23d9ff7fe6a9b45252",
+      "format": "WEBP",
+      "width": 940,
+      "height": 787,
+      "master": "品牌/规范/啾啾岛_01_标志组合与比例.png",
+      "derivedFrom": "品牌/规范/啾啾岛_01_标志组合与比例.png"
+    },
+    "品牌/规范/啾啾岛_02_色彩与背景适配.png": {
+      "bytes": 5293297,
+      "sha256": "0b9b992637f8a55dd69d644f2acfc7c442e14f913097d8bb9d62350e754e2d69",
+      "format": "PNG",
+      "width": 3200,
+      "height": 2680
+    },
+    "board/art/brand/guide-02.webp": {
+      "bytes": 142862,
+      "sha256": "051c623a0dc3f87ecdfa2bdfe950c0588e3aa9f4fa3f767099c274e173585bd7",
+      "format": "WEBP",
+      "width": 940,
+      "height": 787,
+      "master": "品牌/规范/啾啾岛_02_色彩与背景适配.png",
+      "derivedFrom": "品牌/规范/啾啾岛_02_色彩与背景适配.png"
+    },
+    "品牌/规范/啾啾岛_03_应用与使用禁忌.png": {
+      "bytes": 1660034,
+      "sha256": "7f78268abe60dc14c1c462e391684700e6869b32a954c7e04b5f809b042a32ec",
+      "format": "PNG",
+      "width": 3200,
+      "height": 2680
+    },
+    "board/art/brand/guide-03.webp": {
+      "bytes": 104418,
+      "sha256": "427b8011c736369437a470528ba1d345c587bb472e5e11b41a307b6e9370f9ec",
+      "format": "WEBP",
+      "width": 940,
+      "height": 787,
+      "master": "品牌/规范/啾啾岛_03_应用与使用禁忌.png",
+      "derivedFrom": "品牌/规范/啾啾岛_03_应用与使用禁忌.png"
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217"

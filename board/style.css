@@ -146,3 +146,44 @@ h1{font-size:19px}
 .gap-list:has(.gap):not(:has(.gap:not([hidden]))){display:none}
 .gap{padding:10px;text-align:center;min-height:104px}
 @media(max-width:700px){.gap-list{grid-row:1;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.gap{min-height:76px;font-size:12px}}
+
+/* Brand masters and usage guides */
+#brand .brand-heading{padding:22px 0 14px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+#brand .brand-heading p{font-size:13px;line-height:1.7;color:var(--muted)}
+#brand .section{margin-top:22px}
+#brand h2{display:flex;align-items:center;gap:8px;font-size:17px}
+#brand h2 span{font-size:12px;color:var(--muted);font-weight:450}
+#brand .artgrid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:14px}
+#brand #brand-guides .artgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#brand .art:not([hidden]){display:flex;flex-direction:column;background:#fffefa;padding:10px;border-radius:10px}
+#brand .frame{background:#f5efe3;overflow:hidden}
+#brand .frame img{height:clamp(155px,13vw,210px);padding:14px;transition:transform .18s ease-out}
+#brand .picture:hover img{transform:scale(1.045)}
+#brand .frame .picture:focus-visible{outline-offset:-3px}
+#brand .frame.dark,#viewer[data-tone="dark"] .stage{background:#2f6b64}
+#brand .frame.night,#viewer[data-tone="night"] .stage{background:#1f4244}
+#brand .frame.micro img{width:94px;height:94px;margin:auto;padding:0}
+#brand .micro .picture{display:grid;place-items:center;height:clamp(155px,13vw,210px)}
+#brand .micro small{position:absolute;left:10px;bottom:8px;color:var(--green);font-size:11px;pointer-events:none}
+#brand .night small{color:#ebfffc}
+#brand .art .guide img{padding:0;height:auto;aspect-ratio:3200/2680}
+#brand .guide{border:1px solid var(--line)}
+#brand .app img,#brand .avatar img{padding:0;width:auto;max-width:100%;margin:auto;border-radius:20%}
+#brand .avatar img{border-radius:50%}
+#brand .app .picture,#brand .avatar .picture{padding:16px}
+#brand .app img,#brand .avatar img{height:130px;aspect-ratio:1}
+#brand h5{font-size:15px;margin:12px 3px 5px}
+#brand .art p{color:#5d655b;margin:0 3px 12px;line-height:1.55}
+#brand .brand-download{margin-top:auto;display:flex;flex-wrap:wrap;gap:7px;border-top:1px solid var(--line);padding-top:10px;align-items:center}
+#brand .brand-download span{color:var(--muted);font-variant-numeric:tabular-nums;line-height:1.6;font-size:12px;margin-right:auto}
+#brand .brand-download a{background:#e9f0ea;text-decoration:none;padding:6px 9px;border-radius:5px;font-size:12px;font-weight:600}
+#brand .brand-download a::before{content:"↓ ";font-weight:700}
+#brand .brand-download a:hover{background:#245c50;color:white}
+#viewer[data-tone="paper"] .stage{background:#f5efe3}
+#viewer[data-micro="1"]:not(.zoomed) .stage img{width:210px;height:210px}
+@media(max-width:1240px){.mast{gap:10px;flex-wrap:wrap}.tabs{gap:4px}.tabs a{padding-inline:7px}.search{min-width:0}.search input{width:150px}}
+@media(max-width:1110px){#brand .artgrid{grid-template-columns:repeat(2,minmax(0,1fr))}#brand #brand-guides .artgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1000px){.mast{gap:7px 18px}.tabs{order:3;flex:0 0 100%;justify-content:flex-start}.search{flex:1;max-width:390px}.search input{width:100%;min-width:0}}
+@media(max-width:700px){.tabs{justify-content:space-between;gap:0;overflow-x:auto}.tabs a{padding:7px 5px}.tabs b{display:none}.search{max-width:none}.mast{gap:4px 9px}#brand .brand-heading{padding:14px 0 10px;gap:6px}#brand .section{margin-top:15px}#brand .artgrid{gap:9px}#brand #brand-guides .artgrid{grid-template-columns:minmax(0,1fr)}#brand .art:not([hidden]){padding:8px}#brand .frame img,#brand .micro .picture{height:124px;padding:8px}#brand .avatar .picture,#brand .app .picture{padding:12px 0}#brand .avatar img,#brand .app img{padding:0;height:100px}#brand .art .guide img{height:auto;padding:0}#brand h5{font-size:14px}#brand .art p{font-size:12px}#brand .brand-download span{width:100%}#brand .brand-download a{padding:7px;flex:1;text-align:center}}
+@media(max-width:359px){#brand .artgrid{grid-template-columns:minmax(0,1fr)}.tabs a{font-size:12px;padding-inline:4px}}
+@media(prefers-reduced-motion:reduce){#brand .frame img{transition:none}#brand .picture:hover img{transform:none}}

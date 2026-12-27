@@ -54,9 +54,10 @@ function filter(auto=false){
   one('#status').textContent=words.length?'当前标签匹配 '+counts[tab]+' 项':'';
 }
 function navigate(){
+  if(location.hash==='#public-0')history.replaceState(null,'','#brand');
   const target=document.getElementById(location.hash.slice(1));
   tab=target?.closest('article')?.id || 'houses';
-  if(target?.classList.contains('art')){
+  if(target?.id==='brand'||target?.classList.contains('art')){
     search.value='';
     if(target.closest('.house')?.dataset.gap==='0')gaps.checked=false;
   }
@@ -80,7 +81,10 @@ for(const b of all('[data-v],[data-s]'))b.onclick=()=>{
 const viewer=one('#viewer'),large=one('#large');
 let gallery=[],index=0;
 function display(){
-  const a=gallery[index];large.src=a.getAttribute('href');
+  const a=gallery[index];
+  viewer.dataset.tone=a.dataset.tone||'';
+  viewer.dataset.micro=a.dataset.micro||'';
+  large.src=a.getAttribute('href');
   const title=a.querySelector('img')?.alt || a.closest('.art')?.querySelector('h5')?.textContent || '初见卡';
   large.alt=title;one('#caption').textContent=title+' · '+large.getAttribute('src').split('/').pop();
   one('#counter').textContent=(index+1)+' / '+gallery.length;
@@ -92,7 +96,7 @@ document.addEventListener('click',async ev=>{
   if(a && !ev.metaKey && !ev.ctrlKey){
     ev.preventDefault();
     const local=a.closest('table') || a.closest('article');
-    const links=all(local.matches('table')?'a[data-light]':'a.picture',local).filter(el=>el.checkVisibility());
+    const links=all(local.matches('table')?'a[data-light]':'a.picture',local).filter(el=>el.checkVisibility ? el.checkVisibility() : el.getClientRects().length>0);
     gallery=[...new Map([...links,a].map(el=>[el.getAttribute('href'),el])).values()];
     index=gallery.findIndex(el=>el.getAttribute('href')===a.getAttribute('href'));
     display();viewer.showModal();return;
