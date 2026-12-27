@@ -2,7 +2,13 @@
 
 [打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand)
 
-浅底首选 C1 执笔横标。单色与反白均用原版 B，反白时保留白色头羽和深色脸。数字端深色背景用 D，16 px 图形用 A。
+**日常优先用标准彩色标志，横排首选 C1。** App、分享图、海报与全彩印刷均沿用定稿标准色。竖向空间优先选择彩色竖版。请直接使用定稿文件，保留字标配色和啾啾的原版羽色。
+
+尽量少用单色 B 和深色 D。规范图中的这两个版本仅作特殊场景示例。
+
+- 单色 B 留给单色印刷、印章等工艺受限的场合。
+- 深色界面优先给标准彩色标志加暖米白衬底（#F7F0E2）。如无法加衬底且标志看不清，再选深色 D。
+- 深色印刷需要反白时，使用原版反白 B，保留白色头羽和深色脸。16 px 图标沿用 A 版剪影。
 
 彩色组合的 SVG 内嵌水彩原图，字标已转为路径。单色、反白、纯字标和数字端图形可按矢量缩放。反白文件为透明底，请在深色背景上预览。
 
@@ -10,7 +16,7 @@
 
 | 版本 | 文件 | 用途 |
 | --- | --- | --- |
-| C1 标准横排 | [PNG](./Logo/horizontal-c1.png) · [SVG](./Logo/horizontal-c1.svg) | 浅色界面与全彩印刷的主标志，屏幕上建议宽 160 px 以上。 |
+| C1 标准横排 | [PNG](./Logo/horizontal-c1.png) · [SVG](./Logo/horizontal-c1.svg) | 日常首选标准彩色 C1。屏幕上建议宽 160 px 以上。 |
 | A 标准竖版 | [PNG](./Logo/vertical-a.png) · [SVG](./Logo/vertical-a.svg) | 用于启动页、手帐封面等竖向空间。 |
 | B 窄幅直排 | [PNG](./Logo/narrow-b.png) · [SVG](./Logo/narrow-b.svg) | 用于书签、书脊和窄吊牌。 |
 | C 品牌徽章 | [PNG](./Logo/badge-c.png) · [SVG](./Logo/badge-c.svg) | 用于明信片、贴纸和封口签。 |
@@ -37,10 +43,10 @@
 
 | 版本 | 文件 | 用途 |
 | --- | --- | --- |
-| B 单色横排 | [PNG](./Logo/mono-horizontal.png) · [SVG](./Logo/mono-horizontal.svg) | 海青色单色印刷与印章。横向中英组合。 |
-| B 单色竖版 | [PNG](./Logo/mono-vertical.png) · [SVG](./Logo/mono-vertical.svg) | 海青色单色印刷与印章。采用标准竖版构图 A。 |
-| B 单色徽章 | [PNG](./Logo/mono-badge.png) · [SVG](./Logo/mono-badge.svg) | 海青色单色印刷与印章。采用品牌徽章构图 C。 |
-| B 单色独立图形 | [PNG](./Logo/mono-bird.png) · [SVG](./Logo/mono-bird.svg) | 海青色单色印刷与印章。仅保留执笔啾啾。 |
+| B 单色横排 | [PNG](./Logo/mono-horizontal.png) · [SVG](./Logo/mono-horizontal.svg) | 备用，供单色印刷或印章使用。横向中英组合。 |
+| B 单色竖版 | [PNG](./Logo/mono-vertical.png) · [SVG](./Logo/mono-vertical.svg) | 备用，供单色印刷或印章使用。采用标准竖版构图 A。 |
+| B 单色徽章 | [PNG](./Logo/mono-badge.png) · [SVG](./Logo/mono-badge.svg) | 备用，供单色印刷或印章使用。采用品牌徽章构图 C。 |
+| B 单色独立图形 | [PNG](./Logo/mono-bird.png) · [SVG](./Logo/mono-bird.svg) | 备用，供单色印刷或印章使用。仅保留执笔啾啾。 |
 
 ## 反白 B
 
@@ -55,8 +61,8 @@
 
 | 版本 | 文件 | 用途 |
 | --- | --- | --- |
-| D 深色界面横排 | [PNG](./Logo/digital-horizontal.png) · [SVG](./Logo/digital-horizontal.svg) | 适用于深色界面的中英横标，保留浅青羽色与白色字标。 |
-| D 深色界面独立图形 | [PNG](./Logo/digital-bird.png) · [SVG](./Logo/digital-bird.svg) | 适用于深色界面的独立鸟形，保留浅青羽色。 |
+| D 深色界面横排 | [PNG](./Logo/digital-horizontal.png) · [SVG](./Logo/digital-horizontal.svg) | 备用。深色界面优先用暖米白衬底配彩色 C1，无法清晰显示时再选 D。 |
+| D 深色界面独立图形 | [PNG](./Logo/digital-bird.png) · [SVG](./Logo/digital-bird.svg) | 备用。优先用暖米白衬底配彩色执笔啾啾，无法清晰显示时再选 D。 |
 | A 实心剪影 · 浅底海青 | [PNG](./Logo/micro-light.png) · [SVG](./Logo/micro-light.svg) | 16 px 专用独立图形。浅色背景使用海青剪影。 |
 | A 实心剪影 · 深底白色 | [PNG](./Logo/micro-dark.png) · [SVG](./Logo/micro-dark.svg) | 16 px 专用独立图形。深色背景使用白色剪影。 |
 
@@ -74,6 +80,6 @@
 | 版本 | 文件 | 用途 |
 | --- | --- | --- |
 | 01 标志组合与比例 | [PNG](./规范/啾啾岛_01_标志组合与比例.png) | 横竖组合、徽章、净空与小尺寸选版。 |
-| 02 色彩与背景适配 | [PNG](./规范/啾啾岛_02_色彩与背景适配.png) | 标准彩色、单色 B、深色脸反白 B 与数字端 D。 |
+| 02 色彩与背景适配 | [PNG](./规范/啾啾岛_02_色彩与背景适配.png) | 首选标准彩色 C1。单色 B、反白 B 与深色 D 用于特定场景。 |
 | 03 应用与使用禁忌 | [PNG](./规范/啾啾岛_03_应用与使用禁忌.png) | 深色侧栏、手帐封面和印刷正误示例。 |
 | 04 品牌色彩使用规范 | [PNG](./规范/啾啾岛_04_品牌色彩使用规范.png) | 森林邮局暖纸版，含色值、应用搭配与标志固定色。 |

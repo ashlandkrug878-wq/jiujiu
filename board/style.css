@@ -186,3 +186,6 @@ h1{font-size:19px}
 @media(max-width:700px){.tabs{justify-content:space-between;gap:0;overflow-x:auto}.tabs a{padding:7px 5px}.tabs b{display:none}.search{max-width:none}.mast{gap:4px 9px}#brand .brand-heading{padding:14px 0 10px;gap:6px}#brand .section{margin-top:15px}#brand .artgrid{gap:9px}#brand #brand-guides .artgrid{grid-template-columns:minmax(0,1fr)}#brand .art:not([hidden]){padding:8px}#brand .frame img,#brand .micro .picture{height:124px;padding:8px}#brand .avatar .picture,#brand .app .picture{padding:12px 0}#brand .avatar img,#brand .app img{padding:0;height:100px}#brand .art .guide img{height:auto;padding:0}#brand h5{font-size:14px}#brand .art p{font-size:12px}#brand .brand-download span{width:100%}#brand .brand-download a{padding:7px;flex:1;text-align:center}}
 @media(max-width:359px){#brand .artgrid{grid-template-columns:minmax(0,1fr)}.tabs a{font-size:12px;padding-inline:4px}}
 @media(prefers-reduced-motion:reduce){#brand .frame img{transition:none}#brand .picture:hover img{transform:none}}
+
+#brand .brand-priority{margin:12px 0 16px;border-left:3px solid #526B43;background:#F7F0E2;color:#382D24;padding:11px 15px;font-size:14px;line-height:1.7;border-radius:0 6px 6px 0}
+#brand .brand-priority strong{color:#526B43;margin-right:.35em}

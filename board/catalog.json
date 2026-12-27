@@ -1,5 +1,5 @@
 {
-  "version": "3.15.1",
+  "version": "3.15.2",
   "baselineEntries": 78,
   "houses": {
     "post": {
@@ -12701,7 +12701,7 @@
       "source": "品牌/Logo/horizontal-c1.png",
       "category": "品牌",
       "group": "主标志与竖版",
-      "use": "浅色界面与全彩印刷的主标志，屏幕上建议宽 160 px 以上。",
+      "use": "日常首选标准彩色 C1。屏幕上建议宽 160 px 以上。",
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/horizontal-c1.png",
@@ -12949,7 +12949,7 @@
       "source": "品牌/Logo/mono-horizontal.png",
       "category": "品牌",
       "group": "单色 B",
-      "use": "海青色单色印刷与印章。横向中英组合。",
+      "use": "备用，供单色印刷或印章使用。横向中英组合。",
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/mono-horizontal.png",
@@ -12969,7 +12969,7 @@
       "source": "品牌/Logo/mono-vertical.png",
       "category": "品牌",
       "group": "单色 B",
-      "use": "海青色单色印刷与印章。采用标准竖版构图 A。",
+      "use": "备用，供单色印刷或印章使用。采用标准竖版构图 A。",
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/mono-vertical.png",
@@ -12989,7 +12989,7 @@
       "source": "品牌/Logo/mono-badge.png",
       "category": "品牌",
       "group": "单色 B",
-      "use": "海青色单色印刷与印章。采用品牌徽章构图 C。",
+      "use": "备用，供单色印刷或印章使用。采用品牌徽章构图 C。",
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/mono-badge.png",
@@ -13009,7 +13009,7 @@
       "source": "品牌/Logo/mono-bird.png",
       "category": "品牌",
       "group": "单色 B",
-      "use": "海青色单色印刷与印章。仅保留执笔啾啾。",
+      "use": "备用，供单色印刷或印章使用。仅保留执笔啾啾。",
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/mono-bird.png",
@@ -13113,7 +13113,7 @@
       "source": "品牌/Logo/digital-horizontal.png",
       "category": "品牌",
       "group": "数字端",
-      "use": "适用于深色界面的中英横标，保留浅青羽色与白色字标。",
+      "use": "备用。深色界面优先用暖米白衬底配彩色 C1，无法清晰显示时再选 D。",
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/digital-horizontal.png",
@@ -13134,7 +13134,7 @@
       "source": "品牌/Logo/digital-bird.png",
       "category": "品牌",
       "group": "数字端",
-      "use": "适用于深色界面的独立鸟形，保留浅青羽色。",
+      "use": "备用。优先用暖米白衬底配彩色执笔啾啾，无法清晰显示时再选 D。",
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/digital-bird.png",
@@ -13253,7 +13253,7 @@
       "source": "品牌/规范/啾啾岛_02_色彩与背景适配.png",
       "category": "品牌",
       "group": "品牌使用规范",
-      "use": "标准彩色、单色 B、深色脸反白 B 与数字端 D。",
+      "use": "首选标准彩色 C1。单色 B、反白 B 与深色 D 用于特定场景。",
       "line": "",
       "status": "定稿",
       "master": "品牌/规范/啾啾岛_02_色彩与背景适配.png",
@@ -35613,13 +35613,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 12975,
-      "sha256": "febde720c9f35e5dc0fe9af2fbe804ff37743757038f251245d82bc5b53ebb7a",
+      "bytes": 13221,
+      "sha256": "4321f873f369592658fb5575e0cc35c798bd4345a439aaa0c35825ac0602cc9e",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 1319288,
-      "sha256": "6d62560180e9f26b2202408e84157cc566fbe1981f13b88c1e9e2f9b775303d9",
+      "bytes": 1319803,
+      "sha256": "297b440c5af64e59237835d9a8ba8ee8a11ef13deb432c6909ef08233f91c52b",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
