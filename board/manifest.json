@@ -527,7 +527,7 @@
   "board/originals/work-combo.png": "b35cbe304e0d32031fcf917d556bca34db002461710a0176e439c3596842dd27",
   "board/originals/work-pure.png": "36be23f326068e727d0b4ec1ca6c5af887d7b7e4e7b43c5eaebda84a6ee55702",
   "board/style.css": "4321f873f369592658fb5575e0cc35c798bd4345a439aaa0c35825ac0602cc9e",
-  "index.html": "0d79505137a12d0431aaadb6ff66a66f009ed7438788b97cfabde91ee1167133",
+  "index.html": "8a61c0882531bf914dd900a4c2d278c78ed1680c5b1b1d8c40c7ab05d9804b8c",
   "screens/agg-ask-390-0.png": "b4c64145f7295ca94ebe2df2d8ed3acd980768884df13376a8a34b8d78dfae4d",
   "screens/agg-ask-390-2.png": "5db53530a7a4aa62773904e16424793d0975a78cf80fbe53aa5feaaec411a6a6",
   "screens/agg-ask-390-24.png": "9f3fb451c0e78ac3e649f3198185901d265f8a76508913af0ad5b02413bdddcb",
@@ -2122,5 +2122,7 @@
   "board/live/ui/seaside-noon.webp": "b3881632443f68785e5a0716d02a3d9bdc954655b03995fcf57914e9dd67ce7f",
   "board/live/icon-jotbird-32.png": "4e390e1fc611aa64c2e597223298e4f34b1b5a7cd957de079cabf195903e55a2",
   "board/live/icon-jotbird.png": "9c12bf7488515f621d13929170470a344b5bb78084e81e529904d01e69a3980a",
-  "board/current.json": "08e5ee709d4382e21aea2e958d071e8e5073abf7e6eb64ee1d3417dacb20b830"
+  "board/current.json": "08e5ee709d4382e21aea2e958d071e8e5073abf7e6eb64ee1d3417dacb20b830",
+  "themes/forest-paper/art/house-belongings.webp": "4a6a62021884d965061fb9615cd6c0a7ee10b86804756250473d1ee614b4d51b",
+  "themes/forest-paper/art/resident-belongings.webp": "32b7606a1f2660769f0c3cd6854025600ba41f1ccde785eb8c5725bf8dcee457"
 }
