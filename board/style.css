@@ -189,3 +189,64 @@ h1{font-size:19px}
 
 #brand .brand-priority{margin:12px 0 16px;border-left:3px solid #526B43;background:#F7F0E2;color:#382D24;padding:11px 15px;font-size:14px;line-height:1.7;border-radius:0 6px 6px 0}
 #brand .brand-priority strong{color:#526B43;margin-right:.35em}
+
+/* Brand wording – one searchable document, with the eight lines always visible. */
+#brand-copy{container-type:inline-size;line-height:1.65;overflow-wrap:anywhere}
+.bc-tools,.bc-slogan{display:flex;align-items:center;gap:8px}
+.bc-tools{margin-bottom:12px}
+#brand .bc-tools h2{margin:0 auto 0 0;flex-wrap:wrap;gap:4px 12px}
+.bc-tools a,.bc-tools button,.bc-copy{font-size:13px;color:var(--green);font-weight:550;line-height:1.5;white-space:nowrap}
+.bc-tools a,.bc-tools button{display:inline-block;background:#fffefa;border:1px solid var(--line);padding:6px 11px;text-decoration:none;border-radius:7px}
+.bc-tools .bc-all{background:var(--green);border-color:var(--green);color:white}
+.bc-tools a:hover,.bc-copy:hover{background:var(--wash)}
+.bc-tools .bc-all:hover{background:#173e33}
+.bc-sheet{border:1px solid var(--line);border-radius:12px;background:#fffefa}
+.bc-main{display:grid;grid-template-columns:minmax(290px,32%) 1fr}
+.bc-cover{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 24px;background:#f7f0e2;border-radius:11px 0 0 0;color:#433b2f;text-align:center;gap:10px}
+.bc-cover img{width:clamp(106px,11cqi,144px);height:auto}
+.bc-slogan{justify-content:center;color:#645846;font-size:12px}
+#bc-0{font:700 clamp(22px,2.35cqi,32px)/1.55 'Songti SC','STSong','Noto Serif CJK SC',serif;color:var(--green);text-wrap:balance}
+#bc-intro{font-size:14px;margin:10px auto 0;max-width:23em;line-height:1.85;text-align:left;text-wrap:pretty}
+.bc-list{display:grid;grid-template-rows:repeat(7,auto);padding:4px clamp(14px,2cqi,28px)}
+.bc-row{display:grid;grid-template-columns:7em minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 0;font-size:14px}
+.bc-row+.bc-row{border-top:1px solid #e7e9df}
+.bc-sheet dt{color:var(--muted);font-size:13px}
+.bc-sheet dd{margin:0;min-width:0}
+.bc-row [data-core]{font-size:15px;text-wrap:pretty}
+.bc-copy{padding:5px 6px;min-width:4em;border:none;background:transparent;font-size:12px}
+.bc-more{border-top:1px solid var(--line)}
+.bc-more summary{padding:12px 20px;color:var(--green);font-size:14px;font-weight:600;border-radius:0 0 11px 11px}
+.bc-more summary:hover{background:#f2f5eb}
+.bc-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 4%;padding:8px clamp(16px,2.5cqi,34px) 24px;font-size:14px}
+.bc-details h3,.bc-details h4{font-size:16px;margin:0 0 9px;color:var(--green)}
+.bc-details h4{font-size:14px}
+.bc-details :is(h3,h4):not(:first-child){margin-top:18px}
+.bc-pairs>div{display:grid;grid-template-columns:8.5em 1fr;gap:6px;align-items:baseline;padding:7px 0;border-bottom:1px solid #ebebe2}
+.bc-note,#bc-combo{background:#f7f0e2;border-radius:6px;font-size:15px;line-height:1.85;padding:10px 14px;white-space:pre-line;margin-bottom:8px}
+.bc-store{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px}
+.bc-store p{font-size:13px;color:var(--muted)}
+.bc-store dl{margin:5px 0 10px}
+@container (max-width:880px){
+  .bc-main,.bc-details{grid-template-columns:minmax(0,1fr)}
+  .bc-cover{flex-direction:row;text-align:left;justify-content:flex-start;gap:20px;padding:16px 20px;border-radius:11px 11px 0 0}
+  .bc-cover img{width:90px}
+  .bc-slogan{justify-content:flex-start}
+  #bc-intro{max-width:none;margin-top:5px}
+}
+@container (max-width:600px){
+  #brand .bc-tools h2 span{display:none}
+  .bc-tools{gap:6px}
+  .bc-tools a,.bc-tools button{font-size:12px;padding:7px 9px}
+  .bc-cover{display:block;padding:12px 15px 14px}
+  .bc-cover img{float:right;width:64px;margin:0 0 5px 6px}
+  #bc-0{font-size:clamp(17px,5.5cqi,23px)}
+  #bc-intro{clear:both;font-size:13px;line-height:1.7}
+  .bc-row{grid-template-columns:1fr auto;gap:0 8px;padding:5px 0 10px}
+  .bc-row [data-core]{grid-column:1/-1;font-size:15px}
+  .bc-row dd:last-child{grid-area:1/2}
+  .bc-copy{min-height:32px}
+  .bc-row dt{color:var(--green);font-weight:600}
+  .bc-details{gap:18px}
+  .bc-pairs>div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .bc-more summary{padding:12px 14px}
+}

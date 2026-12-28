@@ -13297,6 +13297,20 @@
       "width": 4000,
       "height": 3360,
       "preview": "board/art/brand/guide-04.webp"
+    },
+    {
+      "title": "啾啾岛品牌文案",
+      "src": "品牌/啾啾岛_品牌文案_确认版.md",
+      "source": "品牌/啾啾岛_品牌文案_确认版.md",
+      "category": "品牌",
+      "group": "品牌文案",
+      "use": "一款由小动物们分工打理的治愈系生活手帐。像发消息一样随手记，自动整理成多类生活档案。",
+      "line": "把日子，记成一座岛。",
+      "status": "定稿",
+      "master": "品牌/啾啾岛_品牌文案_确认版.md",
+      "bytes": 2863,
+      "sha256": "010fe69d803b9a103512162ce254fdc502ae461098c2717427f09853aa2bf2e8",
+      "format": "MD"
     }
   ],
   "screens": [
@@ -34946,8 +34960,8 @@
       "height": 320
     },
     "board/board.js": {
-      "bytes": 6653,
-      "sha256": "a08f75237b41e917cf65e70f0677715c8a8bd1f47c6231308d29c5efca1eace7",
+      "bytes": 8632,
+      "sha256": "3f65a10c27c0c9b752ad3fb5fb57e8bdcee74a748327f68f452018fabb5c78a5",
       "format": "JS"
     },
     "board/originals/abu-2.png": {
@@ -35613,13 +35627,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 13221,
-      "sha256": "4321f873f369592658fb5575e0cc35c798bd4345a439aaa0c35825ac0602cc9e",
+      "bytes": 17203,
+      "sha256": "d08037abdd80f93dbdb733066db06dea76af2b43e33d0b8be305bd9bfeca53c2",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 1319803,
-      "sha256": "297b440c5af64e59237835d9a8ba8ee8a11ef13deb432c6909ef08233f91c52b",
+      "bytes": 1964948,
+      "sha256": "109fe8958e9656ce72ce8ea37d02091ab383b146506bb3ef9f577754a6decebf",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -42819,6 +42833,11 @@
       "height": 787,
       "master": "品牌/规范/啾啾岛_04_品牌色彩使用规范.png",
       "derivedFrom": "品牌/规范/啾啾岛_04_品牌色彩使用规范.png"
+    },
+    "品牌/啾啾岛_品牌文案_确认版.md": {
+      "bytes": 2863,
+      "sha256": "010fe69d803b9a103512162ce254fdc502ae461098c2717427f09853aa2bf2e8",
+      "format": "MD"
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217"

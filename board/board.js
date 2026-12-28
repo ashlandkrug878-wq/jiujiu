@@ -4,8 +4,13 @@ const one=s=>document.querySelector(s);
 const articles=all('article'), search=one('.search input'), gaps=one('#gaps'), menu=one('#menu');
 let tab='houses', width='440', state='全部';
 const text=s=>(s||'').toLowerCase().trim();
+const brandCopy=one('#brand-copy .unit');
+const copyDetails=brandCopy?.querySelector('details');
 const units=all('.unit');
 const terms=new Map(units.map(el=>[el,text([el.dataset.search,el.closest('[data-owner]')?.dataset.owner,el.closest('.section')?.querySelector('h2,h3')?.textContent,el.closest('.block')?.querySelector('h4')?.textContent].join(' '))]));
+// Include the text of the document, even while its supporting notes are closed.
+if(brandCopy)terms.set(brandCopy,terms.get(brandCopy)+' '+text(brandCopy.textContent));
+const copyNotes=text(copyDetails?.textContent);
 const opened=new Set();
 function drawer(on){menu.setAttribute('aria-expanded',String(on));one('#directory').classList.toggle('open',on)}
 function matches(s,words){return words.every(w=>s.includes(w))}
@@ -25,6 +30,9 @@ function filter(auto=false){
     }
     el.hidden=!hit;
   }
+  const showNotes=copyDetails && !brandCopy.hidden && words.some(w=>copyNotes.includes(w));
+  if(showNotes && !copyDetails.open){opened.add(copyDetails);copyDetails.open=true}
+  if(!showNotes && opened.delete(copyDetails))copyDetails.open=false;
   for(const house of all('.house')){
     house.hidden=(gaps.checked && house.dataset.gap==='0') || !house.querySelector('.unit:not([hidden])');
   }
@@ -57,7 +65,7 @@ function navigate(){
   if(location.hash==='#public-0')history.replaceState(null,'','#brand');
   const target=document.getElementById(location.hash.slice(1));
   tab=target?.closest('article')?.id || 'houses';
-  if(target?.id==='brand'||target?.classList.contains('art')){
+  if(target?.id==='brand'||target?.id==='brand-copy'||target?.classList.contains('art')){
     search.value='';
     if(target.closest('.house')?.dataset.gap==='0')gaps.checked=false;
   }
@@ -101,6 +109,40 @@ document.addEventListener('click',async ev=>{
     index=gallery.findIndex(el=>el.getAttribute('href')===a.getAttribute('href'));
     display();viewer.showModal();return;
   }
+  const copyButton=ev.target.closest('#brand-copy [data-copy-id]');
+  if(copyButton){
+    const key=copyButton.dataset.copyId;
+    const nodes=key==='core'?all('[data-core]',brandCopy):[document.getElementById(key)];
+    const value=nodes.map(el=>el.textContent).join('\n');
+    let ok=false;
+    try{
+      await navigator.clipboard.writeText(value);
+      ok=true;
+    }catch{
+      const field=document.createElement('textarea');
+      field.value=value;
+      field.style.cssText='position:fixed;left:-9999px;top:0';
+      document.body.append(field);
+      field.select();
+      try{ok=document.execCommand('copy')}catch{}
+      field.remove();
+      copyButton.focus({preventScroll:true});
+    }
+    if(!ok){
+      if(nodes.length===1){
+        const range=document.createRange();
+        range.selectNodeContents(nodes[0]);
+        const selection=getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      one('#status').textContent='复制未完成，请手动复制。';
+    }else one('#status').textContent=key==='core'?'已复制 8 条核心文案':'已复制文案';
+    copyButton.textContent=ok?'已复制':'请手动复制';
+    clearTimeout(copyButton.restoreLabel);
+    copyButton.restoreLabel=setTimeout(()=>{copyButton.textContent=key==='core'?'复制 8 条':'复制'},1600);
+    return;
+  }
   const btn=ev.target.closest('.copy');
   if(btn){
     const p=btn.parentNode.querySelector('p');
@@ -120,7 +162,9 @@ document.addEventListener('keydown',ev=>{
   if(viewer.open && ['ArrowLeft','ArrowRight'].includes(ev.key)){ev.preventDefault();step(ev.key==='ArrowLeft'?-1:1)}
   if(ev.key==='Escape')drawer(false);
 });
-new ResizeObserver(()=>document.documentElement.style.setProperty('--mast',one('.mast').offsetHeight+'px')).observe(one('.mast'));
+const sizeMast=()=>document.documentElement.style.setProperty('--mast',one('.mast').offsetHeight+'px');
+sizeMast();
+new ResizeObserver(sizeMast).observe(one('.mast'));
 navigate();
 
 new ResizeObserver(([entry])=>{if(entry.target.offsetHeight)document.documentElement.style.setProperty('--filters',entry.target.offsetHeight+'px')}).observe(one('.filters'));
