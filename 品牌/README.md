@@ -91,3 +91,13 @@
 笔记里用手写线和小脚丫分段。收到来信、翻开明信片时，再让邮票、信封和印章出场。两款底纹按页面择一使用。
 
 [在基础 VI 查看图形和用法](https://ashlandkrug878-wq.github.io/jiujiu/#brand-motifs) · [查看 App 试排](./辅助图形/啾啾岛_辅助图形应用示例.png) · [下载六款透明 PNG](./辅助图形/啾啾岛_辅助图形_透明PNG.zip)
+
+## IP 与美术体系
+
+### 3.1 啾啾岛世界观
+
+一座替人保管日子的小岛，住着一群也在认真过日子的小动物。
+
+[在素材看板阅读全文](https://ashlandkrug878-wq.github.io/jiujiu/#brand-worldview) · [世界观确认版 Markdown](./啾啾岛_世界观_确认版.md) · [岛民名册](https://ashlandkrug878-wq.github.io/jiujiu/#bw-residents)
+
+延伸阅读见[品牌文案](./啾啾岛_品牌文案_确认版.md)与[品牌人格](./啾啾岛_品牌人格_确认版.md)。

@@ -13322,8 +13322,8 @@
       "line": "一个有自己的生活、记性很好、心思细腻、相处起来很舒服，偶尔还有点可爱的老朋友。",
       "status": "定稿",
       "master": "品牌/啾啾岛_品牌人格_确认版.md",
-      "bytes": 3482,
-      "sha256": "ecaade203290cde7f5fa3e788ed82d702c7036bc867b7487cc1710d59a213d27",
+      "bytes": 3485,
+      "sha256": "f77dc75ab1c476f8d9da6770ab0c9226c91753527c754cd21d3edfb39a427cfc",
       "format": "MD"
     },
     {
@@ -13475,6 +13475,20 @@
       "width": 434,
       "height": 440,
       "preview": "board/art/brand/motif-05b.webp"
+    },
+    {
+      "title": "啾啾岛世界观",
+      "src": "品牌/啾啾岛_世界观_确认版.md",
+      "source": "品牌/啾啾岛_世界观_确认版.md",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.1 世界观。小岛故事、岛主与岛民、记录流转、生活轻痕迹与创作边界。",
+      "line": "一座替人保管日子的小岛，住着一群也在认真过日子的小动物。",
+      "status": "定稿",
+      "master": "品牌/啾啾岛_世界观_确认版.md",
+      "bytes": 8602,
+      "sha256": "5f4b34f34ee907a9cdc8747b0c57ad95cd4d5f6dd96e933e4f501ab2203c800b",
+      "format": "MD"
     }
   ],
   "screens": [
@@ -35791,13 +35805,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 29075,
-      "sha256": "c61d38137633e53dc6b7106d54bf3ed1e2818c774e55d5638120a6c919136aac",
+      "bytes": 36057,
+      "sha256": "352a7cafbe54dbb502b7db5940b1f41be14a627747819677ff6097cb08abcd14",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2001989,
-      "sha256": "b6e7f8daa5d980732dc7296c92425dbf351c954eb8fedec581bcaf14f2bc85eb",
+      "bytes": 2018689,
+      "sha256": "dc634ac4f372d4a4df4803386ecba5102317579235d78a638bbea2ba0f57570c",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -43004,8 +43018,8 @@
       "format": "MD"
     },
     "品牌/啾啾岛_品牌人格_确认版.md": {
-      "bytes": 3482,
-      "sha256": "ecaade203290cde7f5fa3e788ed82d702c7036bc867b7487cc1710d59a213d27",
+      "bytes": 3485,
+      "sha256": "f77dc75ab1c476f8d9da6770ab0c9226c91753527c754cd21d3edfb39a427cfc",
       "format": "MD"
     },
     "品牌/规范/啾啾岛_05_品牌字体使用规范.png": {
@@ -43142,8 +43156,8 @@
       "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
     },
     "品牌/README.md": {
-      "bytes": 6950,
-      "sha256": "129e9496250161b781d230176c59c0fc645d4f564c768ed995588bdd4fc04911",
+      "bytes": 7453,
+      "sha256": "b60418b22d0031130ac9cf625b6f3a36819cba91046a6e24ffa2477e03e3d064",
       "format": "MD"
     },
     "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
@@ -43211,6 +43225,11 @@
       "format": "PNG",
       "width": 2652,
       "height": 3684
+    },
+    "品牌/啾啾岛_世界观_确认版.md": {
+      "bytes": 8602,
+      "sha256": "5f4b34f34ee907a9cdc8747b0c57ad95cd4d5f6dd96e933e4f501ab2203c800b",
+      "format": "MD"
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217",
