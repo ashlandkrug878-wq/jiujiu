@@ -5,13 +5,21 @@ const articles=all('article'), search=one('.search input'), gaps=one('#gaps'), m
 let tab='houses', width='440', state='全部';
 const text=s=>(s||'').toLowerCase().trim();
 const brandCopy=one('#brand-copy .unit');
+const brandPanels=all('#brand [data-brand-panel]');
+const brandNav=all('[data-brand-nav]');
+let activeBrand=brandPanels[0];
 const brandDocs=all('#brand .section').filter(section=>section.querySelector('.bc-sheet'));
 const units=all('.unit');
 const terms=new Map(units.map(el=>[el,text([el.dataset.search,el.closest('[data-owner]')?.dataset.owner,el.closest('.section')?.querySelector('h2,h3')?.textContent,el.closest('.block')?.querySelector('h4')?.textContent].join(' '))]));
 // Index each brand document separately, including notes inside collapsed sections.
+for(const panel of brandPanels){
+  const label=panel.dataset.brandPanel;
+  for(const unit of all('.unit',panel)){
+    terms.set(unit,terms.get(unit)+' '+text('品牌 '+label+' '+label.replace(/\s/g,'')+' '+unit.textContent));
+  }
+}
 const brandNotes=brandDocs.map(section=>{
   const unit=section.querySelector('.unit'), details=unit.querySelector('details');
-  terms.set(unit,terms.get(unit)+' '+text(unit.textContent));
   return {unit,details,notes:text(details.textContent)};
 });
 const opened=new Set();
@@ -55,9 +63,21 @@ function filter(auto=false){
     if(target){tab=target.id;history.replaceState(null,'','#'+tab)}
   }
   for(const a of articles)a.hidden=a.id!==tab;
+  // Search the whole brand collection; otherwise show just the selected chapter.
+  for(const panel of brandPanels){
+    panel.hidden=words.length?!panel.querySelector('.unit:not([hidden])'):panel!==activeBrand;
+    for(const jump of all('.bm-jump',panel))jump.hidden=!!words.length;
+    for(const note of all(':scope > .brand-priority',panel))note.hidden=!!words.length;
+  }
+  for(const a of brandNav){
+    const selected=a.hash==='#'+activeBrand.id;
+    if(selected&&!words.length)a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  }
   for(const a of all('.tabs a'))a.setAttribute('aria-current',String(a.hash==='#'+tab));
   for(const nav of all('[data-dir]')){
     nav.hidden=nav.dataset.dir!==tab;
+    if(nav.dataset.dir==='brand')continue;
     for(const a of all('a',nav))a.hidden=!!document.getElementById(a.hash.slice(1))?.hidden;
   }
   for(const b of all('[data-v]'))b.setAttribute('aria-pressed',String(b.dataset.v===width));
@@ -70,18 +90,27 @@ function navigate(){
   if(location.hash==='#public-0')history.replaceState(null,'','#brand');
   const target=document.getElementById(location.hash.slice(1));
   tab=target?.closest('article')?.id || 'houses';
-  if(target?.id==='brand'||brandDocs.includes(target)||target?.classList.contains('art')){
+  if(tab==='brand')activeBrand=target?.closest('[data-brand-panel]')||brandPanels[0];
+  if(tab==='brand'||target?.classList.contains('art')){
     search.value='';
     if(target.closest('.house')?.dataset.gap==='0')gaps.checked=false;
   }
   drawer(false);filter();
-  if(target?.classList.contains('art') && target.closest('.archive'))target.closest('.archive').open=true;
-  if(target && !target.matches('article'))target.scrollIntoView();
+  if(target?.closest('details'))target.closest('details').open=true;
+  if(target && !target.matches('article,[data-brand-panel]'))target.scrollIntoView();
   else window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',navigate);
-all('#directory a,.tabs a').forEach(a=>a.addEventListener('click',()=>{
-  drawer(false);if(a.hash===location.hash)navigate();
+all('#directory a,.tabs a,#brand a[href^="#"]').forEach(a=>a.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  drawer(false);
+  if(a.closest('#brand')){
+    search.value='';
+    const dest=document.getElementById(a.hash.slice(1));
+    if(dest?.closest('#houses'))gaps.checked=false;
+    if(dest?.closest('#atlas') && dest.hidden)state='全部';
+  }
+  if(a.hash===location.hash){event.preventDefault();navigate()}
 }));
 search.addEventListener('input',()=>{filter(true);window.scrollTo(0,0)});
 gaps.addEventListener('change',()=>filter());

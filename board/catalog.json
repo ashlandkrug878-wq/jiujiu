@@ -13325,6 +13325,23 @@
       "bytes": 3482,
       "sha256": "ecaade203290cde7f5fa3e788ed82d702c7036bc867b7487cc1710d59a213d27",
       "format": "MD"
+    },
+    {
+      "title": "05 品牌字体使用规范",
+      "src": "品牌/规范/啾啾岛_05_品牌字体使用规范.png",
+      "source": "品牌/规范/啾啾岛_05_品牌字体使用规范.png",
+      "category": "品牌",
+      "group": "品牌使用规范",
+      "use": "页面与手帐标题用 Noto 黑体，啾啾对话和明信片题字用荆南麦圆体。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/规范/啾啾岛_05_品牌字体使用规范.png",
+      "bytes": 4479360,
+      "sha256": "deb7c79a2e79ebcfdc1616d69f54aabf168483af06f5e97f7fe13525ac7ff2df",
+      "format": "PNG",
+      "width": 4000,
+      "height": 3360,
+      "preview": "board/art/brand/guide-05.webp"
     }
   ],
   "screens": [
@@ -34974,8 +34991,8 @@
       "height": 320
     },
     "board/board.js": {
-      "bytes": 8841,
-      "sha256": "7e233b8d8e5c59b520159ee0916bdbaadcc17b39d8a720e25a753f6565f5f092",
+      "bytes": 10125,
+      "sha256": "db0ef46b35d3ab8d684d5a992b3fd7031277d427a98bc39ca7fab3020139df6c",
       "format": "JS"
     },
     "board/originals/abu-2.png": {
@@ -35641,13 +35658,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 20474,
-      "sha256": "f006ca27d7dabc7e02ad27ff4c1ff3ab747a9da2f730190bc51379194eaeec47",
+      "bytes": 25200,
+      "sha256": "e9fe99998e15fc4f18cd231aba9294db24e91c1adcc47ad4e2b13440d5c4b641",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 1971970,
-      "sha256": "2afc2c68cbb5e2677d18b785fc9328ba0c03f7ef3deffcb6bef6f2d380b9b2fe",
+      "bytes": 1990642,
+      "sha256": "4f0ead154c62b10fa3a2f70837e6bc4231e09ddfd8a0c14430f1afdb159a5c37",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -42857,7 +42874,57 @@
       "bytes": 3482,
       "sha256": "ecaade203290cde7f5fa3e788ed82d702c7036bc867b7487cc1710d59a213d27",
       "format": "MD"
+    },
+    "品牌/规范/啾啾岛_05_品牌字体使用规范.png": {
+      "bytes": 4479360,
+      "sha256": "deb7c79a2e79ebcfdc1616d69f54aabf168483af06f5e97f7fe13525ac7ff2df",
+      "format": "PNG",
+      "width": 4000,
+      "height": 3360
+    },
+    "board/art/brand/guide-05.webp": {
+      "bytes": 133314,
+      "sha256": "30175915b40dafb01a53829c081a98bb932b92a115f357139b95478eb0ebabe2",
+      "format": "WEBP",
+      "width": 1120,
+      "height": 941,
+      "master": "品牌/规范/啾啾岛_05_品牌字体使用规范.png",
+      "derivedFrom": "品牌/规范/啾啾岛_05_品牌字体使用规范.png"
     }
   },
-  "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217"
+  "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217",
+  "brandModules": [
+    {
+      "name": "品牌战略",
+      "anchor": "#brand-strategy"
+    },
+    {
+      "name": "基础 VI",
+      "anchor": "#brand-vi"
+    },
+    {
+      "name": "IP与美术体系",
+      "anchor": "#brand-art"
+    },
+    {
+      "name": "UI设计系统",
+      "anchor": "#brand-ui"
+    },
+    {
+      "name": "品牌体验系统",
+      "anchor": "#brand-experience"
+    },
+    {
+      "name": "品牌应用系统",
+      "anchor": "#brand-applications"
+    },
+    {
+      "name": "AI执行系统",
+      "anchor": "#brand-ai"
+    },
+    {
+      "name": "品牌资产管理",
+      "anchor": "#brand-assets"
+    }
+  ]
 }

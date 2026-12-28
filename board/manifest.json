@@ -430,8 +430,8 @@
   "board/art/work-icon.webp": "2c1ec19aaa79dc24f1f84cdd46be613b0c487cb410372df474cc68f73060f8b9",
   "board/art/work-pure-proof.webp": "56077219aa5b036bccea9408d489220e3701cbb5a9526f4a24d1c39f3e157055",
   "board/art/work-welcome.webp": "df98b9eb5e0e5a46dce64eae053afb1a9b4362c726dca9d0ac60592e30160ce2",
-  "board/board.js": "7e233b8d8e5c59b520159ee0916bdbaadcc17b39d8a720e25a753f6565f5f092",
-  "board/catalog.json": "4e186b4569a51784ecd02a7499371353c98b0f834aac3cbdfe0a1d12a823ba5b",
+  "board/board.js": "db0ef46b35d3ab8d684d5a992b3fd7031277d427a98bc39ca7fab3020139df6c",
+  "board/catalog.json": "abdcbb4dc52c7a512a30d38fad32cb2f29ce2654e4a443217b1747d0ece1e23e",
   "board/originals/abu-2.png": "27773e0b3d6f483d4af37fe088f92df31ab66d133f0469e49970e9215107c38d",
   "board/originals/abu-3.png": "0287a8e9f3cd23069591fabd9f0ba9eda3e38a7c9400dabb9d4f9c1e80b0b360",
   "board/originals/abu-4.png": "894803a194be64342db2b7735707546f6e004d4ceb7ffe78484a1bdf89f1213f",
@@ -526,8 +526,8 @@
   "board/originals/work-char.png": "aac11063d83d5baa44e5c49f170430c821c3af29ea4636372ab4114903a44940",
   "board/originals/work-combo.png": "b35cbe304e0d32031fcf917d556bca34db002461710a0176e439c3596842dd27",
   "board/originals/work-pure.png": "36be23f326068e727d0b4ec1ca6c5af887d7b7e4e7b43c5eaebda84a6ee55702",
-  "board/style.css": "f006ca27d7dabc7e02ad27ff4c1ff3ab747a9da2f730190bc51379194eaeec47",
-  "index.html": "2afc2c68cbb5e2677d18b785fc9328ba0c03f7ef3deffcb6bef6f2d380b9b2fe",
+  "board/style.css": "e9fe99998e15fc4f18cd231aba9294db24e91c1adcc47ad4e2b13440d5c4b641",
+  "index.html": "4f0ead154c62b10fa3a2f70837e6bc4231e09ddfd8a0c14430f1afdb159a5c37",
   "screens/agg-ask-390-0.png": "b4c64145f7295ca94ebe2df2d8ed3acd980768884df13376a8a34b8d78dfae4d",
   "screens/agg-ask-390-2.png": "5db53530a7a4aa62773904e16424793d0975a78cf80fbe53aa5feaaec411a6a6",
   "screens/agg-ask-390-24.png": "9f3fb451c0e78ac3e649f3198185901d265f8a76508913af0ad5b02413bdddcb",
@@ -2126,5 +2126,7 @@
   "themes/forest-paper/art/house-belongings.webp": "4a6a62021884d965061fb9615cd6c0a7ee10b86804756250473d1ee614b4d51b",
   "themes/forest-paper/art/resident-belongings.webp": "32b7606a1f2660769f0c3cd6854025600ba41f1ccde785eb8c5725bf8dcee457",
   "品牌/啾啾岛_品牌文案_确认版.md": "010fe69d803b9a103512162ce254fdc502ae461098c2717427f09853aa2bf2e8",
-  "品牌/啾啾岛_品牌人格_确认版.md": "ecaade203290cde7f5fa3e788ed82d702c7036bc867b7487cc1710d59a213d27"
+  "品牌/啾啾岛_品牌人格_确认版.md": "ecaade203290cde7f5fa3e788ed82d702c7036bc867b7487cc1710d59a213d27",
+  "品牌/规范/啾啾岛_05_品牌字体使用规范.png": "deb7c79a2e79ebcfdc1616d69f54aabf168483af06f5e97f7fe13525ac7ff2df",
+  "board/art/brand/guide-05.webp": "30175915b40dafb01a53829c081a98bb932b92a115f357139b95478eb0ebabe2"
 }
