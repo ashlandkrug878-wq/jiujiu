@@ -308,6 +308,8 @@ h1{font-size:19px}
 
 /* The eight chapters live entirely inside the Brand tab. */
 #brand{container:brand / inline-size}
+/* A first visit to a chapter hash also needs room for the narrow-screen chapter switcher. */
+#brand,#brand [data-brand-panel]{scroll-margin-top:calc(var(--offset) + 128px)}
 .bm-side{margin-top:10px}
 .bm-side a{padding:11px 10px;margin:2px 0;border-radius:7px;font-size:14px;line-height:1.5}
 .bm-side span{font-weight:450;color:var(--muted)}

@@ -35658,13 +35658,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 25200,
-      "sha256": "e9fe99998e15fc4f18cd231aba9294db24e91c1adcc47ad4e2b13440d5c4b641",
+      "bytes": 25374,
+      "sha256": "5a8d24433d4feee588655b92c2e2589b13f4080ef0776a6567b042402f053aa4",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 1990642,
-      "sha256": "4f0ead154c62b10fa3a2f70837e6bc4231e09ddfd8a0c14430f1afdb159a5c37",
+      "bytes": 1990644,
+      "sha256": "66725d3f966a489229803d99a48ae99ef3215d9cc631e14c93e19752054c29c3",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
