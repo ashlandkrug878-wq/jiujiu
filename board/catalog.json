@@ -13342,6 +13342,139 @@
       "width": 4000,
       "height": 3360,
       "preview": "board/art/brand/guide-05.webp"
+    },
+    {
+      "title": "06 辅助图形使用规范",
+      "src": "品牌/规范/啾啾岛_06_辅助图形使用规范.png",
+      "source": "品牌/规范/啾啾岛_06_辅助图形使用规范.png",
+      "category": "品牌",
+      "group": "品牌使用规范",
+      "use": "五类图形，六款原稿。按使用场景选图，两款底纹每页择一。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/规范/啾啾岛_06_辅助图形使用规范.png",
+      "bytes": 2828847,
+      "sha256": "7361cb3dcbf4e555d1abf9f396788c68e0000459f6fa1f8b3e4190a60af4b759",
+      "format": "PNG",
+      "width": 4000,
+      "height": 3360,
+      "preview": "board/art/brand/guide-06.webp"
+    },
+    {
+      "title": "啾啾岛辅助图形使用规范",
+      "src": "品牌/啾啾岛_辅助图形使用规范_确认版.md",
+      "source": "品牌/啾啾岛_辅助图形使用规范_确认版.md",
+      "category": "品牌",
+      "group": "辅助图形",
+      "use": "笔记里用手写线和小脚丫分段。收到来信、翻开明信片时，再让邮票、信封和印章出场。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/啾啾岛_辅助图形使用规范_确认版.md",
+      "bytes": 4753,
+      "sha256": "bdeb192a7debe3068ae7b8100957f4d414d03414f0b3080886cba14dc99cc49d",
+      "format": "MD"
+    },
+    {
+      "title": "01 邮票与信封花边",
+      "src": "品牌/辅助图形/01_邮票与信封花边.png",
+      "source": "品牌/辅助图形/01_邮票与信封花边.png",
+      "category": "品牌",
+      "group": "辅助图形",
+      "use": "信箱 · 上岛纪念卡。放在「信风邮局 · 啾啾」署名下方，居中收尾。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/辅助图形/01_邮票与信封花边.png",
+      "bytes": 570677,
+      "sha256": "b49758e7368d4f7ce2aeef16d597c958b1b7caadd21d234f71a814074bc01094",
+      "format": "PNG",
+      "width": 1490,
+      "height": 256,
+      "preview": "board/art/brand/motif-01.webp"
+    },
+    {
+      "title": "02 手写笔迹与小脚丫分隔线",
+      "src": "品牌/辅助图形/02_手写笔迹与小脚丫分隔线.png",
+      "source": "品牌/辅助图形/02_手写笔迹与小脚丫分隔线.png",
+      "category": "品牌",
+      "group": "辅助图形",
+      "use": "笔记 · 正文。在「Aa → 分割线」插入的位置，替换原来的横线。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/辅助图形/02_手写笔迹与小脚丫分隔线.png",
+      "bytes": 62648,
+      "sha256": "fc584e38b515c9494f6f7141f6b3f12c94853f93f2d661c324a2d4d08ac0965a",
+      "format": "PNG",
+      "width": 1307,
+      "height": 113,
+      "preview": "board/art/brand/motif-02.webp"
+    },
+    {
+      "title": "03 小脚丫圆章",
+      "src": "品牌/辅助图形/03_小脚丫圆章.png",
+      "source": "品牌/辅助图形/03_小脚丫圆章.png",
+      "category": "品牌",
+      "group": "辅助图形",
+      "use": "今日 · 睡前复盘。贴在「睡前复盘」按钮右下角的留白处。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/辅助图形/03_小脚丫圆章.png",
+      "bytes": 92965,
+      "sha256": "b08c79eb5e87e610653ee6e71f70ba8ead9458fc3dfd75fc7e04f63b722cae5f",
+      "format": "PNG",
+      "width": 316,
+      "height": 316,
+      "preview": "board/art/brand/motif-03.webp"
+    },
+    {
+      "title": "04 航空信封边框",
+      "src": "品牌/辅助图形/04_航空信封边框.png",
+      "source": "品牌/辅助图形/04_航空信封边框.png",
+      "category": "品牌",
+      "group": "辅助图形",
+      "use": "来信 · 明信片背面。让红绿斜纹沿着卡片四边走，右下角留给雏菊和信封。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/辅助图形/04_航空信封边框.png",
+      "bytes": 197191,
+      "sha256": "55955fdae66cf2d2bbc2136aebc9f27d3008d46389bb5df317e61b68ee560cf0",
+      "format": "PNG",
+      "width": 701,
+      "height": 446,
+      "preview": "board/art/brand/motif-04.webp"
+    },
+    {
+      "title": "05A 羽毛笔底纹",
+      "src": "品牌/辅助图形/05A_羽毛笔底纹.png",
+      "source": "品牌/辅助图形/05A_羽毛笔底纹.png",
+      "category": "品牌",
+      "group": "辅助图形",
+      "use": "笔记 · 长图预览。日常随笔、长段文字，优先选羽毛笔和小脚丫。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/辅助图形/05A_羽毛笔底纹.png",
+      "bytes": 132267,
+      "sha256": "84fdbf9f05f708a75b16fa77e7f54f1fac533224f089d2b77320df7f9173b8cd",
+      "format": "PNG",
+      "width": 420,
+      "height": 440,
+      "preview": "board/art/brand/motif-05a.webp"
+    },
+    {
+      "title": "05B 岛上文具底纹",
+      "src": "品牌/辅助图形/05B_岛上文具底纹.png",
+      "source": "品牌/辅助图形/05B_岛上文具底纹.png",
+      "category": "品牌",
+      "group": "辅助图形",
+      "use": "笔记 · 长图预览。寄给朋友的记录、旅行手记，可以选岛上文具。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/辅助图形/05B_岛上文具底纹.png",
+      "bytes": 262363,
+      "sha256": "93486293923532284e7a74e9e3ab56c73975607cb698d77f3ace615b657bc748",
+      "format": "PNG",
+      "width": 434,
+      "height": 440,
+      "preview": "board/art/brand/motif-05b.webp"
     }
   ],
   "screens": [
@@ -35658,13 +35791,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 25374,
-      "sha256": "5a8d24433d4feee588655b92c2e2589b13f4080ef0776a6567b042402f053aa4",
+      "bytes": 29075,
+      "sha256": "c61d38137633e53dc6b7106d54bf3ed1e2818c774e55d5638120a6c919136aac",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 1990644,
-      "sha256": "66725d3f966a489229803d99a48ae99ef3215d9cc631e14c93e19752054c29c3",
+      "bytes": 2001989,
+      "sha256": "b6e7f8daa5d980732dc7296c92425dbf351c954eb8fedec581bcaf14f2bc85eb",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -42890,6 +43023,194 @@
       "height": 941,
       "master": "品牌/规范/啾啾岛_05_品牌字体使用规范.png",
       "derivedFrom": "品牌/规范/啾啾岛_05_品牌字体使用规范.png"
+    },
+    "board/art/brand/guide-06.webp": {
+      "bytes": 125504,
+      "sha256": "04192489ab8cb1541d4e71e5ef0a1ccbce4c027707f4c96fccb9c9ab6ef0a02c",
+      "format": "WEBP",
+      "width": 1120,
+      "height": 941,
+      "master": "品牌/规范/啾啾岛_06_辅助图形使用规范.png",
+      "derivedFrom": "品牌/规范/啾啾岛_06_辅助图形使用规范.png"
+    },
+    "board/art/brand/motif-01.webp": {
+      "bytes": 112258,
+      "sha256": "f26345d857dee5416c26c4ab5b6b30bb62f77e8464d3e6994abad83c317ea12c",
+      "format": "WEBP",
+      "width": 1080,
+      "height": 186,
+      "master": "品牌/辅助图形/01_邮票与信封花边.png",
+      "derivedFrom": "品牌/辅助图形/01_邮票与信封花边.png"
+    },
+    "board/art/brand/motif-02.webp": {
+      "bytes": 42206,
+      "sha256": "2c0b4061202a17ac536cdf41abbbe697b918c10880f68c94bc814274c51d612e",
+      "format": "WEBP",
+      "width": 1080,
+      "height": 93,
+      "master": "品牌/辅助图形/02_手写笔迹与小脚丫分隔线.png",
+      "derivedFrom": "品牌/辅助图形/02_手写笔迹与小脚丫分隔线.png"
+    },
+    "board/art/brand/motif-03.webp": {
+      "bytes": 56768,
+      "sha256": "4dda2acd31a9f72e8d74e6b566e3469fe755fc0968feb5ccdd1f3be7f5bcd085",
+      "format": "WEBP",
+      "width": 316,
+      "height": 316,
+      "master": "品牌/辅助图形/03_小脚丫圆章.png",
+      "derivedFrom": "品牌/辅助图形/03_小脚丫圆章.png"
+    },
+    "board/art/brand/motif-04.webp": {
+      "bytes": 94540,
+      "sha256": "29ba750d3605db3e8c00d3f429d1a9c07301fe3db42928bb0575619efb84b5cb",
+      "format": "WEBP",
+      "width": 701,
+      "height": 446,
+      "master": "品牌/辅助图形/04_航空信封边框.png",
+      "derivedFrom": "品牌/辅助图形/04_航空信封边框.png"
+    },
+    "board/art/brand/motif-05a.webp": {
+      "bytes": 80430,
+      "sha256": "90f2b274e52e1378562be685d6f3ccf0b55fb52bede1284b3a44e1d5acba646d",
+      "format": "WEBP",
+      "width": 420,
+      "height": 440,
+      "master": "品牌/辅助图形/05A_羽毛笔底纹.png",
+      "derivedFrom": "品牌/辅助图形/05A_羽毛笔底纹.png"
+    },
+    "board/art/brand/motif-05b.webp": {
+      "bytes": 92550,
+      "sha256": "173754484ddd97f4363fd0eb64f83073974825491453648e003877734278e334",
+      "format": "WEBP",
+      "width": 434,
+      "height": 440,
+      "master": "品牌/辅助图形/05B_岛上文具底纹.png",
+      "derivedFrom": "品牌/辅助图形/05B_岛上文具底纹.png"
+    },
+    "board/art/brand/motif-example-01.webp": {
+      "bytes": 173648,
+      "sha256": "c94da53c40a6a3ded688b2435b08ea0a6198ee2de33abc13841692cf6808b58f",
+      "format": "WEBP",
+      "width": 780,
+      "height": 1228,
+      "master": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png",
+      "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
+    },
+    "board/art/brand/motif-example-02.webp": {
+      "bytes": 26188,
+      "sha256": "dd3cd1e6d964b0af5c7b958755d0a58f467659cc10f45a0d24db255454e9fa82",
+      "format": "WEBP",
+      "width": 780,
+      "height": 620,
+      "master": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png",
+      "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
+    },
+    "board/art/brand/motif-example-03.webp": {
+      "bytes": 20950,
+      "sha256": "500984dbe85533dfca15a670a809712eb48869881abe80208f5b67c1fc5475fe",
+      "format": "WEBP",
+      "width": 780,
+      "height": 496,
+      "master": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png",
+      "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
+    },
+    "board/art/brand/motif-example-04.webp": {
+      "bytes": 53050,
+      "sha256": "49b3fb6c0011a6dfe55b1da72563e1c0115fdda81ce4196d55e2aaae22f8b51f",
+      "format": "WEBP",
+      "width": 780,
+      "height": 1000,
+      "master": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png",
+      "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
+    },
+    "board/art/brand/motif-example-05.webp": {
+      "bytes": 86760,
+      "sha256": "b715cd081a9f9be78dd73e9baf5a338ee5fe481dc11d1e9789d44ea1031e635b",
+      "format": "WEBP",
+      "width": 780,
+      "height": 1000,
+      "master": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png",
+      "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
+    },
+    "board/art/brand/motif-example-06.webp": {
+      "bytes": 89584,
+      "sha256": "d64126b9594dd9a14da6d05f6b438d7e01477c1bd1f1f99852aba9ab988d5a43",
+      "format": "WEBP",
+      "width": 780,
+      "height": 1000,
+      "master": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png",
+      "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
+    },
+    "品牌/README.md": {
+      "bytes": 6950,
+      "sha256": "129e9496250161b781d230176c59c0fc645d4f564c768ed995588bdd4fc04911",
+      "format": "MD"
+    },
+    "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
+      "bytes": 4753,
+      "sha256": "bdeb192a7debe3068ae7b8100957f4d414d03414f0b3080886cba14dc99cc49d",
+      "format": "MD"
+    },
+    "品牌/规范/啾啾岛_06_辅助图形使用规范.png": {
+      "bytes": 2828847,
+      "sha256": "7361cb3dcbf4e555d1abf9f396788c68e0000459f6fa1f8b3e4190a60af4b759",
+      "format": "PNG",
+      "width": 4000,
+      "height": 3360
+    },
+    "品牌/辅助图形/01_邮票与信封花边.png": {
+      "bytes": 570677,
+      "sha256": "b49758e7368d4f7ce2aeef16d597c958b1b7caadd21d234f71a814074bc01094",
+      "format": "PNG",
+      "width": 1490,
+      "height": 256
+    },
+    "品牌/辅助图形/02_手写笔迹与小脚丫分隔线.png": {
+      "bytes": 62648,
+      "sha256": "fc584e38b515c9494f6f7141f6b3f12c94853f93f2d661c324a2d4d08ac0965a",
+      "format": "PNG",
+      "width": 1307,
+      "height": 113
+    },
+    "品牌/辅助图形/03_小脚丫圆章.png": {
+      "bytes": 92965,
+      "sha256": "b08c79eb5e87e610653ee6e71f70ba8ead9458fc3dfd75fc7e04f63b722cae5f",
+      "format": "PNG",
+      "width": 316,
+      "height": 316
+    },
+    "品牌/辅助图形/04_航空信封边框.png": {
+      "bytes": 197191,
+      "sha256": "55955fdae66cf2d2bbc2136aebc9f27d3008d46389bb5df317e61b68ee560cf0",
+      "format": "PNG",
+      "width": 701,
+      "height": 446
+    },
+    "品牌/辅助图形/05A_羽毛笔底纹.png": {
+      "bytes": 132267,
+      "sha256": "84fdbf9f05f708a75b16fa77e7f54f1fac533224f089d2b77320df7f9173b8cd",
+      "format": "PNG",
+      "width": 420,
+      "height": 440
+    },
+    "品牌/辅助图形/05B_岛上文具底纹.png": {
+      "bytes": 262363,
+      "sha256": "93486293923532284e7a74e9e3ab56c73975607cb698d77f3ace615b657bc748",
+      "format": "PNG",
+      "width": 434,
+      "height": 440
+    },
+    "品牌/辅助图形/啾啾岛_辅助图形_透明PNG.zip": {
+      "bytes": 1318917,
+      "sha256": "659f1c161af0e82ae7eea9de409359b70a2df3bd783d02e5005e0ca4e58e10b3",
+      "format": "ZIP"
+    },
+    "品牌/辅助图形/啾啾岛_辅助图形应用示例.png": {
+      "bytes": 3685971,
+      "sha256": "5860b462f4d8f2cca2558cf8ec3e14d41860ebfaad0a380f5a19179115452664",
+      "format": "PNG",
+      "width": 2652,
+      "height": 3684
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217",
