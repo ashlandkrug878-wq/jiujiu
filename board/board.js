@@ -5,12 +5,15 @@ const articles=all('article'), search=one('.search input'), gaps=one('#gaps'), m
 let tab='houses', width='440', state='全部';
 const text=s=>(s||'').toLowerCase().trim();
 const brandCopy=one('#brand-copy .unit');
-const copyDetails=brandCopy?.querySelector('details');
+const brandDocs=all('#brand .section').filter(section=>section.querySelector('.bc-sheet'));
 const units=all('.unit');
 const terms=new Map(units.map(el=>[el,text([el.dataset.search,el.closest('[data-owner]')?.dataset.owner,el.closest('.section')?.querySelector('h2,h3')?.textContent,el.closest('.block')?.querySelector('h4')?.textContent].join(' '))]));
-// Include the text of the document, even while its supporting notes are closed.
-if(brandCopy)terms.set(brandCopy,terms.get(brandCopy)+' '+text(brandCopy.textContent));
-const copyNotes=text(copyDetails?.textContent);
+// Index each brand document separately, including notes inside collapsed sections.
+const brandNotes=brandDocs.map(section=>{
+  const unit=section.querySelector('.unit'), details=unit.querySelector('details');
+  terms.set(unit,terms.get(unit)+' '+text(unit.textContent));
+  return {unit,details,notes:text(details.textContent)};
+});
 const opened=new Set();
 function drawer(on){menu.setAttribute('aria-expanded',String(on));one('#directory').classList.toggle('open',on)}
 function matches(s,words){return words.every(w=>s.includes(w))}
@@ -30,9 +33,11 @@ function filter(auto=false){
     }
     el.hidden=!hit;
   }
-  const showNotes=copyDetails && !brandCopy.hidden && words.some(w=>copyNotes.includes(w));
-  if(showNotes && !copyDetails.open){opened.add(copyDetails);copyDetails.open=true}
-  if(!showNotes && opened.delete(copyDetails))copyDetails.open=false;
+  for(const {unit,details,notes} of brandNotes){
+    const showNotes=!unit.hidden && words.some(w=>notes.includes(w));
+    if(showNotes && !details.open){opened.add(details);details.open=true}
+    if(!showNotes && opened.delete(details))details.open=false;
+  }
   for(const house of all('.house')){
     house.hidden=(gaps.checked && house.dataset.gap==='0') || !house.querySelector('.unit:not([hidden])');
   }
@@ -65,7 +70,7 @@ function navigate(){
   if(location.hash==='#public-0')history.replaceState(null,'','#brand');
   const target=document.getElementById(location.hash.slice(1));
   tab=target?.closest('article')?.id || 'houses';
-  if(target?.id==='brand'||target?.id==='brand-copy'||target?.classList.contains('art')){
+  if(target?.id==='brand'||brandDocs.includes(target)||target?.classList.contains('art')){
     search.value='';
     if(target.closest('.house')?.dataset.gap==='0')gaps.checked=false;
   }
@@ -109,9 +114,10 @@ document.addEventListener('click',async ev=>{
     index=gallery.findIndex(el=>el.getAttribute('href')===a.getAttribute('href'));
     display();viewer.showModal();return;
   }
-  const copyButton=ev.target.closest('#brand-copy [data-copy-id]');
+  const copyButton=ev.target.closest('#brand [data-copy-id]');
   if(copyButton){
     const key=copyButton.dataset.copyId;
+    copyButton.dataset.label ??= copyButton.textContent;
     const nodes=key==='core'?all('[data-core]',brandCopy):[document.getElementById(key)];
     const value=nodes.map(el=>el.textContent).join('\n');
     let ok=false;
@@ -140,7 +146,7 @@ document.addEventListener('click',async ev=>{
     }else one('#status').textContent=key==='core'?'已复制 8 条核心文案':'已复制文案';
     copyButton.textContent=ok?'已复制':'请手动复制';
     clearTimeout(copyButton.restoreLabel);
-    copyButton.restoreLabel=setTimeout(()=>{copyButton.textContent=key==='core'?'复制 8 条':'复制'},1600);
+    copyButton.restoreLabel=setTimeout(()=>{copyButton.textContent=copyButton.dataset.label},1600);
     return;
   }
   const btn=ev.target.closest('.copy');

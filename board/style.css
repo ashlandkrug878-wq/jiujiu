@@ -191,7 +191,7 @@ h1{font-size:19px}
 #brand .brand-priority strong{color:#526B43;margin-right:.35em}
 
 /* Brand wording – one searchable document, with the eight lines always visible. */
-#brand-copy{container-type:inline-size;line-height:1.65;overflow-wrap:anywhere}
+#brand-copy,#brand-personality{container-type:inline-size;line-height:1.65;overflow-wrap:anywhere}
 .bc-tools,.bc-slogan{display:flex;align-items:center;gap:8px}
 .bc-tools{margin-bottom:12px}
 #brand .bc-tools h2{margin:0 auto 0 0;flex-wrap:wrap;gap:4px 12px}
@@ -250,3 +250,58 @@ h1{font-size:19px}
   .bc-pairs>div{grid-template-columns:minmax(0,1fr);gap:2px}
   .bc-more summary{padding:12px 14px}
 }
+
+/* Brand personality shares the wording sheet's controls, search and download. */
+#brand-personality{--bp-pad:clamp(16px,2.2cqi,30px)}
+.bp-intro,.bp-review{display:flex;align-items:center;gap:18px;padding-inline:var(--bp-pad)}
+.bp-intro{background:#f7f0e2;border-radius:11px 11px 0 0;padding-block:16px;color:#514634}
+.bp-intro img,.bp-review img{width:92px;height:auto;flex:none;margin-block:-12px}
+#bp-definition,#bp-check{font:700 clamp(19px,1.82cqi,24px)/1.6 'Songti SC','STSong','Noto Serif CJK SC',serif;color:var(--green);text-wrap:pretty}
+.bp-intro p{font-size:14px;line-height:1.8;margin-top:6px;text-wrap:pretty}
+.bp-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:19px var(--bp-pad) 0}
+.bp-columns>div:first-child{padding-right:var(--bp-pad)}
+.bp-columns>div+div{padding-left:var(--bp-pad);border-left:1px solid var(--line)}
+.bp-columns h3{font-size:16px;color:var(--green);margin:0 0 3px}
+.bp-columns dl>div{padding:9px 0}
+.bp-columns dl>div+div,.bp-pairs>div+div,.bp-examples dl>div+div{border-top:1px solid #e7e9df}
+.bp-columns dt{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:15px;font-weight:650;color:var(--ink)}
+.bp-columns dd{font-size:14px;margin-top:2px;color:#545e53;text-wrap:pretty}
+.bp-rules dt{color:#844932}
+.bp-weight{font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:10px;color:var(--green);font-weight:600;font-size:14px}
+.bp-weight i{width:clamp(68px,9cqi,128px);height:6px;background:#e9ede3;border-radius:4px}
+.bp-weight i::before{content:"";display:block;height:100%;border-radius:4px;width:var(--share);background:#52755b}
+.bp-context,.bp-examples p,.bp-edit p{font-size:13px;line-height:1.8;color:var(--muted)}
+.bp-context{padding:6px var(--bp-pad) 16px}
+.bp-review{background:#eff3e9;gap:12px;padding-block:10px}
+.bp-review h3{color:#52634c;font-size:13px;font-weight:550}
+.bp-review img{width:62px;margin-block:-6px}
+#bp-check{font-size:19px}
+.bp-review .bc-copy{margin-left:auto}
+.bp-examples,.bp-edit{grid-column:1/-1}
+.bp-pairs>div,.bp-examples dl>div{display:grid;gap:8px 16px;align-items:baseline;padding:8px 0}
+.bp-pairs>div{grid-template-columns:11em 1fr}
+.bp-examples dl{padding:6px 0}
+.bp-examples dl>div{grid-template-columns:minmax(0,40%) minmax(0,1fr)}
+.bp-examples dd{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.bp-edit{border-top:1px solid var(--line);padding-top:15px}
+@container (max-width:880px){
+  .bp-columns{grid-template-columns:1fr;gap:14px}
+  .bp-columns>div:first-child{padding-right:0}
+  .bp-columns>div+div{border:0;padding-left:0}
+  .bp-intro img{width:76px}
+}
+@container (max-width:600px){
+  .bp-intro{display:block}
+  .bp-intro img{width:65px;float:left;margin:-7px 10px 0 -6px}
+  #bp-definition{font-size:18px}
+  .bp-intro p{clear:both;padding-top:4px;font-size:13px}
+  .bp-pairs>div,.bp-examples dl>div{grid-template-columns:1fr;gap:3px}
+  .bp-weight i{width:56px}
+  .bp-review{display:grid;grid-template-columns:1fr auto;gap:0 8px}
+  .bp-review img{display:none}
+  .bp-review>div{display:contents}
+  .bp-review button{grid-area:1/2}
+  #bp-check{font-size:17px;grid-column:1/-1}
+  .bp-columns dt{font-size:14px}
+}
+@container (max-width:335px){.bp-weight i{display:none}}
