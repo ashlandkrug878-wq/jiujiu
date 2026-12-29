@@ -746,3 +746,119 @@ h1{font-size:19px}
 #brand-cards .ac-card:hover{outline:2px solid #74937d;outline-offset:-2px}
 @media(max-width:700px){#brand-cards .bc-tools a{padding:6px 7px}#brand-cards .ac-top{padding:14px;gap:9px}#brand-cards .bc-tools{gap:5px}#brand-cards .ac-controls{font-size:13px;gap:8px}#brand-cards .ac-controls select{padding:6px 4px}#brand-cards .br-returns{font-size:13px}}
 .ac-route{background:#edf2e8;line-height:1.8;font-size:14px;padding:14px 18px;margin:20px 0;color:var(--green);border-radius:8px}.ac-route a{font-weight:650}
+
+/* 3.3.2 岛民表情与经典动作体系 */
+#brand-actions{--br-rule:#e6ddcc;--br-cream:#f8f1e4;--br-terra:#91452f;--br-face:'Songti SC',STSong,'Noto Serif CJK SC',serif;--br-pad:clamp(14px,2.2vw,30px);line-height:1.7}
+#brand-actions .bc-tools{flex-wrap:wrap}
+#brand-actions .bc-tools h2{min-width:min(100%,270px)}
+#brand-actions [id]{scroll-margin-top:calc(var(--offset) + 12px)}
+#brand-actions .ja-band{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;padding:16px var(--br-pad) 15px;background:var(--br-cream)}
+.ja-band strong{font:700 21px/1.45 var(--br-face);color:var(--green)}
+.ja-band p{font-size:13px;color:#6c5948;margin:4px 0 0}
+.ja-switch{display:flex;flex-wrap:wrap;gap:6px}
+#brand-actions button{font:inherit;line-height:1.4;color:var(--green);font-weight:600;letter-spacing:0;cursor:pointer;background:transparent;border:1px solid transparent;min-height:36px}
+#brand-actions .ja-switch button{background:#fffefa;border-color:#d9d3be;border-radius:8px;padding:8px 14px}
+#brand-actions .ja-switch button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+#brand-actions button:focus-visible,#brand-actions a:focus-visible{outline:2px solid #ae552f;outline-offset:3px}
+#brand-actions .ja-nav{display:grid;gap:6px;padding:14px var(--br-pad);grid-template-columns:repeat(12,minmax(0,1fr));border-bottom:1px solid var(--br-rule)}
+#brand-actions .ja-nav button,#brand-actions .ja-step{position:relative;display:flex;gap:4px;align-items:center;justify-content:center;flex-direction:column;line-height:1.4;padding:6px 0;border-radius:8px;white-space:nowrap}
+.ja-nav button img{width:min(100%,57px);height:auto;aspect-ratio:1}
+#brand-actions .ja-nav button:hover,#brand-actions .ja-nav button[aria-pressed=true],#brand-actions .ja-step:hover{background:#eff3e7}
+#brand-actions .ja-nav button[aria-pressed=true]{border-color:#98ae91}
+.ja-nav small{font-size:12px;line-height:1.4;color:#835139}
+#brand-actions .ja-story{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;padding:18px var(--br-pad) 20px}
+#brand-actions h3{margin:0;font:700 22px/1.5 var(--br-face);color:var(--green)}
+.ja-story p{margin:0 auto 0 0;color:var(--br-terra);font:600 16px/1.55 var(--br-face)}
+.ja-mini{display:flex;align-items:center;flex-wrap:wrap;gap:7px 14px;font-size:13px}
+#brand-actions .ja-collection{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px 12px;padding:0 var(--br-pad) 22px}
+.ja-item{margin:0;text-align:center}
+.ja-item .ja-pic{position:relative;display:block;overflow:hidden;aspect-ratio:1;background:#fdf9f0;border-radius:10px;width:100%;transition:box-shadow .15s}
+.ja-item .ja-pic:hover{box-shadow:0 0 0 2px #789785}
+#brand-actions .ja-pic img{position:absolute;max-width:none;width:400%;height:300%;object-fit:fill;left:var(--jx);top:var(--jy)}
+.ja-code{display:inline-block;position:absolute;top:3px;left:4px;font-size:12px;font-weight:600;background:#fdf9f0e0;border-radius:4px;color:#496547;padding:0 4px}
+.ja-code[data-type=C]{color:#8e442f}
+.ja-code[data-type=D]{color:#5c546e}
+.ja-item figcaption{padding:8px 3px 0}
+.ja-title{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:center;gap:6px;font-size:15px;font-weight:650;color:var(--green)}
+.ja-title a{font-size:12px;font-weight:500;text-decoration:none;color:#736550}
+.ja-title a:hover{text-decoration:underline}
+.ja-item p{font-size:13px;line-height:1.6;color:#705e4b;margin:4px auto 0;max-width:16em;overflow-wrap:anywhere}
+#brand-actions .ja-hints{border-top:1px solid var(--br-rule);padding:16px var(--br-pad) 20px;background:#fbf9ef}
+.ja-beats{display:flex;align-items:baseline;gap:6px 18px;flex-wrap:wrap;color:var(--green)}
+.ja-beats b{font-family:var(--br-face);font-size:16px}
+.ja-hints p{max-width:72em;margin:8px 0 0}
+.ja-rules{padding:8px var(--br-pad) 20px}
+#brand-actions .ja-rules h3{padding-top:18px}
+#brand-actions .ja-rules .br-body{padding:0}
+#brand-actions .ja-step{flex-direction:row;padding-inline:12px;font-size:13px}
+#brand-actions .ja-away,#brand-actions .br-paper [hidden]{display:none!important}
+#brand-actions .ja-rules table{min-width:530px}
+#brand-actions .ja-rules>div{margin-bottom:18px}
+#brand-actions .ja-rules h4{margin:14px 0 5px}
+.ja-ctrl{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.ja-ctrl a{text-decoration:none}
+.ja-ctrl a:hover{text-decoration:underline}
+@media(max-width:1300px){
+ #brand-actions .ja-nav{grid-template-columns:repeat(6,minmax(0,1fr))}
+ #brand-actions .ja-nav button{flex-direction:row;padding:5px 3px}
+ .ja-nav button img{width:40px}
+ #brand-actions .ja-collection{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:1040px){
+ #brand-actions .ja-collection{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #brand-actions .ja-nav button{flex-direction:column;font-size:13px}
+}
+@media(max-width:600px){
+ #brand-actions .ja-band{gap:12px}
+ #brand-actions .bc-tools h2{flex-basis:100%}
+ #brand-actions .ja-switch{display:grid;grid-template-columns:repeat(3,1fr);width:100%;gap:4px}
+ #brand-actions .ja-switch button{padding:7px 2px;font-size:13px}
+ #brand-actions .ja-collection{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
+ #brand-actions .ja-nav{padding:10px 6px;gap:3px}
+ #brand-actions .ja-nav button{padding:4px 0;gap:1px;font-size:12px}
+ #brand-actions .ja-nav img{width:min(100%,42px)}
+ #brand-actions .ja-nav.ja-slots{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #brand-actions .ja-story{gap:6px;align-items:baseline}
+ .ja-story p{font-size:14px}
+ .ja-mini{flex-basis:100%;gap:6px 12px}
+ .ja-title{font-size:14px}
+ .ja-item p{font-size:12px}
+ .ja-item figcaption{padding:6px 0 0}
+ .ja-band strong{font-size:18px}
+ .ja-beats{display:grid;gap:5px}
+ .ja-beats span::before{content:'· ';color:var(--br-terra)}
+ .ja-beats i{display:none}
+}
+@media(max-width:370px){
+ #brand-actions .ja-nav{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #brand-actions .ja-nav button{flex-direction:row;font-size:12px;gap:2px}
+ #brand-actions .ja-nav img{width:24px}
+ #brand-actions .ja-collection{padding-inline:9px}
+ .ja-nav small{font-size:10px}
+ #brand-actions .ja-band{padding:12px 9px}
+}
+/* Keep a square even when aspect-ratio or flex-gap is unavailable. */
+#brand-actions .ja-pic{height:auto;aspect-ratio:auto}
+#brand-actions .ja-pic::before{content:"";display:block;padding-top:100%}
+#brand-actions .ja-story{column-gap:0}
+#brand-actions .ja-story h3{margin-right:16px}
+#brand-actions .ja-mini{column-gap:0}
+#brand-actions .ja-mini a{margin:3px 13px 3px 0}
+#brand-actions .ja-title{column-gap:0}
+#brand-actions .ja-title a{margin-left:6px}
+#brand-actions .ja-beats{column-gap:0}
+#brand-actions .ja-beats b{margin-right:22px}
+#brand-actions .ja-beats i{margin-inline:10px}
+#brand-actions .bc-tools{column-gap:0}
+#brand-actions .bc-tools a{margin-right:6px}
+#brand-actions .ja-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#brand-actions .ja-switch button{white-space:nowrap}
+#brand-actions h2 span{margin-left:10px}
+#brand-actions .br-returns{padding:15px var(--br-pad)}
+#brand-actions .ja-code{font:600 12px/1.65 ui-monospace,monospace}
+#brand-actions .ja-nav button img{margin-right:2px}
+@media(max-width:600px){#brand-actions h2 span{margin-left:0}#brand-actions .bc-tools a{margin:3px 4px 2px 0}}
+#brand-actions .ja-pic:hover img{transform:none}
+#brand-actions .ja-story p{font-family:var(--br-face)}
+#brand-actions .ja-slots button{gap:3px}
+@media (min-width:601px) and (max-width:1300px){#brand-actions .ja-slots button small{margin-right:4px}}

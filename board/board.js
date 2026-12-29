@@ -28,6 +28,7 @@ function matches(s,words){return words.every(w=>s.includes(w))}
 function filter(auto=false){
   const words=text(search.value).split(/\s+/).filter(Boolean);
   const counts={};
+  one('#brand-actions')?.dispatchEvent(new Event('apply-search'));
   for(const el of units){
     let hit=matches(terms.get(el),words);
     if(el.classList.contains('scene')){
@@ -127,8 +128,9 @@ function display(){
   viewer.dataset.tone=a.dataset.tone||'';
   viewer.dataset.micro=a.dataset.micro||'';
   large.src=a.getAttribute('href');
-  const title=a.querySelector('img')?.alt || a.closest('.art')?.querySelector('h5')?.textContent || '初见卡';
-  large.alt=title;one('#caption').textContent=title+' · '+large.getAttribute('src').split('/').pop().split('?')[0];
+  large.style.backgroundColor=a.dataset.set==='actions'?'#FDF9F0':'';
+  const title=(a.classList.contains('ja-large')?(a.closest('.ja-story')?.querySelector('h3')?.textContent||'')+a.textContent:'') || a.querySelector('img')?.alt || a.closest('.art')?.querySelector('h5')?.textContent || '初见卡';
+  large.alt=title;one('#caption').textContent=a.dataset.set==='actions'?title+' · '+a.closest('figure').querySelector('p').textContent:title+' · '+large.getAttribute('src').split('/').pop().split('?')[0];
   one('#counter').textContent=(index+1)+' / '+gallery.length;
   viewer.classList.remove('zoomed');one('#zoom').setAttribute('aria-pressed','false');
 }
@@ -137,8 +139,8 @@ document.addEventListener('click',async ev=>{
   const a=ev.target.closest('a[data-light]');
   if(a && !ev.metaKey && !ev.ctrlKey){
     ev.preventDefault();
-    const local=a.closest('[data-set]') ? a.closest('#ac-gallery') : (a.closest('table') || a.closest('article'));
-    const links=all(a.dataset.set ? 'a[data-set="'+a.dataset.set+'"]' : (local.matches('table')?'a[data-light]':'a.picture:not([data-set])'),local).filter(el=>el.checkVisibility ? el.checkVisibility() : el.getClientRects().length>0);
+    const local=a.dataset.set==='actions' ? a.closest('#ja-tiles') : a.closest('[data-set]') ? a.closest('#ac-gallery') : (a.closest('table') || a.closest('article'));
+    const links=a.classList.contains('ja-large') ? [a] : all(a.dataset.set ? 'a[data-set="'+a.dataset.set+'"]' : (local.matches('table')?'a[data-light]':'a.picture:not([data-set])'),local).filter(el=>el.checkVisibility ? el.checkVisibility() : el.getClientRects().length>0);
     gallery=[...new Map([...links,a].map(el=>[el.getAttribute('href'),el])).values()];
     index=gallery.findIndex(el=>el.getAttribute('href')===a.getAttribute('href'));
     display();viewer.showModal();return;
@@ -220,3 +222,69 @@ if(cardFaces){
   for(const field of [bg,size,round])field.addEventListener('change',updateFaces);
   updateFaces();
 }
+
+// 3.3.2 · 用同一份单图浏览岛民和同一格位
+function startActions(){
+ const root=one('#brand-actions');
+ if(!root)return;
+ const q=s=>root.querySelector(s), qa=s=>all(s,root);
+ const modes=qa('button[data-mode]'), names=qa('button[data-person]'), slots=qa('button[data-slot]'), stories=qa('.ja-story[data-for]'), hints=qa('.ja-hints'), tiles=qa('.ja-item');
+ let mode='people', resident='01', key='E1';
+ const show=(el,on)=>el.classList.toggle('ja-away',!on);
+ const pressed=(button,on)=>button.setAttribute('aria-pressed',String(on));
+ function view(){
+   const find=!!text(search.value), viaPerson=!find&&mode==='people', viaSlot=!find&&mode==='slots';
+   show(q('.ja-switch'),!find);
+   show(q('.ja-people'),viaPerson);
+   show(q('.ja-slots'),viaSlot);
+   show(q('.ja-collection'),mode!=='rules'||find);
+   show(q('.ja-rules'),mode==='rules'||find);
+   for(const b of modes)pressed(b,b.dataset.mode===mode);
+   for(const b of names)pressed(b,b.dataset.person===resident);
+   for(const b of slots)pressed(b,b.dataset.slot===key);
+   for(const r of stories)show(r,viaPerson&&r.dataset.for===resident);
+   for(const r of hints)show(r,viaPerson&&r.dataset.for===resident);
+   for(const fig of tiles){
+     const visible=find||(viaPerson&&fig.dataset.number===resident)||(viaSlot&&fig.dataset.act===key);
+     show(fig,visible);
+     if(visible){
+       const title=fig.querySelector('.ja-label');
+       title.textContent=viaPerson?fig.dataset.title:fig.dataset.name+' · '+fig.dataset.title;
+     }
+   }
+   const st=q('.ja-same');
+   show(st,viaSlot);if(viaSlot)st.querySelector('h3').textContent=key+'　'+slots.find(s=>s.dataset.slot===key).innerText.replace(key,'').trim();
+   const mini=q('.ja-current');
+   mini.textContent=viaPerson?names.find(x=>x.dataset.person===resident).dataset.name+' · 十二格':viaSlot?'全岛对照 · '+key:find?'搜索结果':'绘制与使用规范';
+ }
+ function update(m,n,k,link=true){
+   mode=m;resident=n;key=k;view();
+   if(link&&!text(search.value)){
+     const target=mode==='people'?'actions-'+resident:mode==='slots'?'actions-'+key:'actions-guide';
+     if(location.hash!=='#'+target)history.replaceState(null,'','#'+target);
+   }
+ }
+ for(const b of modes)b.onclick=()=>update(b.dataset.mode,resident,key);
+ for(const b of names)b.onclick=()=>update('people',b.dataset.person,key);
+ for(const b of slots)b.onclick=()=>update('slots',resident,b.dataset.slot);
+ function follow(){
+  const hash=location.hash.slice(1);
+  const d=document.getElementById(hash);
+  if(!d||!root.contains(d))return;
+  if(hash==='actions-guide')update('rules',resident,key,false);
+  else if(d.dataset.person)update('people',d.dataset.person,key,false);
+  else if(d.dataset.slot)update('slots',resident,d.dataset.slot,false);
+  else if(d.classList.contains('ja-item'))update('people',d.dataset.number,d.dataset.act,false);
+  else if(hash==='brand-actions')update('people','01',key,false);
+  if(d.classList.contains('ja-item'))d.scrollIntoView({block:'center'});
+  else if(hash.startsWith('actions-')||hash==='brand-actions')root.scrollIntoView();
+ }
+ root.addEventListener('click',ev=>{
+  const a=ev.target.closest('a[href^="#"]');
+  if(a&&location.hash===a.hash)follow();
+ });
+ window.addEventListener('hashchange',follow);
+ root.addEventListener('apply-search',view);
+ view();follow();
+}
+startActions();
