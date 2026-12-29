@@ -13489,6 +13489,20 @@
       "bytes": 8602,
       "sha256": "5f4b34f34ee907a9cdc8747b0c57ad95cd4d5f6dd96e933e4f501ab2203c800b",
       "format": "MD"
+    },
+    {
+      "title": "啾啾岛 · 岛民角色设定体系",
+      "src": "品牌/啾啾岛_岛民角色设定体系_确认版.md",
+      "source": "品牌/啾啾岛_岛民角色设定体系_确认版.md",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.2 岛民角色设定。共通规范、性格节奏、生日历、私人手帐、独立角色档案与关系图谱。",
+      "line": "每位岛民都替岛主保管一部分生活，也有一本只属于自己的手帐。",
+      "status": "定稿",
+      "master": "品牌/啾啾岛_岛民角色设定体系_确认版.md",
+      "bytes": 96189,
+      "sha256": "eec9a4cb6f62ba5e3c6bae3a885d1c7d5678f391e6489a485ffdd00796cfb06c",
+      "format": "MD"
     }
   ],
   "screens": [
@@ -35805,13 +35819,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 36057,
-      "sha256": "352a7cafbe54dbb502b7db5940b1f41be14a627747819677ff6097cb08abcd14",
+      "bytes": 43935,
+      "sha256": "d06fd77f7a92f19232a55595e75f266e9beb281c92b533490d6a70254e8a3199",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2018689,
-      "sha256": "dc634ac4f372d4a4df4803386ecba5102317579235d78a638bbea2ba0f57570c",
+      "bytes": 2177772,
+      "sha256": "65417526400cc60eac269a5310bae66d341a7b4815e64930cbf7a61dd3ed755f",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -43156,8 +43170,8 @@
       "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
     },
     "品牌/README.md": {
-      "bytes": 7453,
-      "sha256": "b60418b22d0031130ac9cf625b6f3a36819cba91046a6e24ffa2477e03e3d064",
+      "bytes": 8087,
+      "sha256": "d53691c92315425287dc87e6406351bc35d41bf3e69a7f1fb73b6c54f94fe94f",
       "format": "MD"
     },
     "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
@@ -43229,6 +43243,11 @@
     "品牌/啾啾岛_世界观_确认版.md": {
       "bytes": 8602,
       "sha256": "5f4b34f34ee907a9cdc8747b0c57ad95cd4d5f6dd96e933e4f501ab2203c800b",
+      "format": "MD"
+    },
+    "品牌/啾啾岛_岛民角色设定体系_确认版.md": {
+      "bytes": 96189,
+      "sha256": "eec9a4cb6f62ba5e3c6bae3a885d1c7d5678f391e6489a485ffdd00796cfb06c",
       "format": "MD"
     }
   },

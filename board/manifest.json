@@ -431,7 +431,7 @@
   "board/art/work-pure-proof.webp": "56077219aa5b036bccea9408d489220e3701cbb5a9526f4a24d1c39f3e157055",
   "board/art/work-welcome.webp": "df98b9eb5e0e5a46dce64eae053afb1a9b4362c726dca9d0ac60592e30160ce2",
   "board/board.js": "db0ef46b35d3ab8d684d5a992b3fd7031277d427a98bc39ca7fab3020139df6c",
-  "board/catalog.json": "27b8d6733a1efc1bc2a40da96608002007c1f826a73d4b71eb88028e8fb7fba0",
+  "board/catalog.json": "3ea6f2169ceaf1afb0098c51f3d0dc1691c9bcb202456a6f81d5d4d4282e706c",
   "board/originals/abu-2.png": "27773e0b3d6f483d4af37fe088f92df31ab66d133f0469e49970e9215107c38d",
   "board/originals/abu-3.png": "0287a8e9f3cd23069591fabd9f0ba9eda3e38a7c9400dabb9d4f9c1e80b0b360",
   "board/originals/abu-4.png": "894803a194be64342db2b7735707546f6e004d4ceb7ffe78484a1bdf89f1213f",
@@ -526,8 +526,8 @@
   "board/originals/work-char.png": "aac11063d83d5baa44e5c49f170430c821c3af29ea4636372ab4114903a44940",
   "board/originals/work-combo.png": "b35cbe304e0d32031fcf917d556bca34db002461710a0176e439c3596842dd27",
   "board/originals/work-pure.png": "36be23f326068e727d0b4ec1ca6c5af887d7b7e4e7b43c5eaebda84a6ee55702",
-  "board/style.css": "352a7cafbe54dbb502b7db5940b1f41be14a627747819677ff6097cb08abcd14",
-  "index.html": "dc634ac4f372d4a4df4803386ecba5102317579235d78a638bbea2ba0f57570c",
+  "board/style.css": "d06fd77f7a92f19232a55595e75f266e9beb281c92b533490d6a70254e8a3199",
+  "index.html": "65417526400cc60eac269a5310bae66d341a7b4815e64930cbf7a61dd3ed755f",
   "screens/agg-ask-390-0.png": "b4c64145f7295ca94ebe2df2d8ed3acd980768884df13376a8a34b8d78dfae4d",
   "screens/agg-ask-390-2.png": "5db53530a7a4aa62773904e16424793d0975a78cf80fbe53aa5feaaec411a6a6",
   "screens/agg-ask-390-24.png": "9f3fb451c0e78ac3e649f3198185901d265f8a76508913af0ad5b02413bdddcb",
@@ -2142,7 +2142,7 @@
   "board/art/brand/motif-example-04.webp": "49b3fb6c0011a6dfe55b1da72563e1c0115fdda81ce4196d55e2aaae22f8b51f",
   "board/art/brand/motif-example-05.webp": "b715cd081a9f9be78dd73e9baf5a338ee5fe481dc11d1e9789d44ea1031e635b",
   "board/art/brand/motif-example-06.webp": "d64126b9594dd9a14da6d05f6b438d7e01477c1bd1f1f99852aba9ab988d5a43",
-  "品牌/README.md": "b60418b22d0031130ac9cf625b6f3a36819cba91046a6e24ffa2477e03e3d064",
+  "品牌/README.md": "d53691c92315425287dc87e6406351bc35d41bf3e69a7f1fb73b6c54f94fe94f",
   "品牌/啾啾岛_辅助图形使用规范_确认版.md": "bdeb192a7debe3068ae7b8100957f4d414d03414f0b3080886cba14dc99cc49d",
   "品牌/规范/啾啾岛_06_辅助图形使用规范.png": "7361cb3dcbf4e555d1abf9f396788c68e0000459f6fa1f8b3e4190a60af4b759",
   "品牌/辅助图形/01_邮票与信封花边.png": "b49758e7368d4f7ce2aeef16d597c958b1b7caadd21d234f71a814074bc01094",
@@ -2153,5 +2153,6 @@
   "品牌/辅助图形/05B_岛上文具底纹.png": "93486293923532284e7a74e9e3ab56c73975607cb698d77f3ace615b657bc748",
   "品牌/辅助图形/啾啾岛_辅助图形_透明PNG.zip": "659f1c161af0e82ae7eea9de409359b70a2df3bd783d02e5005e0ca4e58e10b3",
   "品牌/辅助图形/啾啾岛_辅助图形应用示例.png": "5860b462f4d8f2cca2558cf8ec3e14d41860ebfaad0a380f5a19179115452664",
-  "品牌/啾啾岛_世界观_确认版.md": "5f4b34f34ee907a9cdc8747b0c57ad95cd4d5f6dd96e933e4f501ab2203c800b"
+  "品牌/啾啾岛_世界观_确认版.md": "5f4b34f34ee907a9cdc8747b0c57ad95cd4d5f6dd96e933e4f501ab2203c800b",
+  "品牌/啾啾岛_岛民角色设定体系_确认版.md": "eec9a4cb6f62ba5e3c6bae3a885d1c7d5678f391e6489a485ffdd00796cfb06c"
 }

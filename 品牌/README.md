@@ -101,3 +101,11 @@
 [在素材看板阅读全文](https://ashlandkrug878-wq.github.io/jiujiu/#brand-worldview) · [世界观确认版 Markdown](./啾啾岛_世界观_确认版.md) · [岛民名册](https://ashlandkrug878-wq.github.io/jiujiu/#bw-residents)
 
 延伸阅读见[品牌文案](./啾啾岛_品牌文案_确认版.md)与[品牌人格](./啾啾岛_品牌人格_确认版.md)。
+
+### 3.2 岛民角色设定体系
+
+每位岛民都替岛主保管一部分生活，也有一本只属于自己的手帐。
+
+[在素材看板阅读全文](https://ashlandkrug878-wq.github.io/jiujiu/#brand-residents) · [角色设定确认版 Markdown](./啾啾岛_岛民角色设定体系_确认版.md) · [岛民独立角色档案](https://ashlandkrug878-wq.github.io/jiujiu/#br-roster) · [岛民关系图谱](https://ashlandkrug878-wq.github.io/jiujiu/#br-ties)
+
+按岛民名册查看对外小传、性格反差、私人手帐、邻里趣事、标志动作和回音。生日选页只写岛民自己的生活，岛主随时可读。
