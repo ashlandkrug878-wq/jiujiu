@@ -151,3 +151,9 @@ A04、C04、C06 采用本次重绘定稿，其余六张沿用选定原图。九�
 [在素材看板查看九张母图](https://ashlandkrug878-wq.github.io/jiujiu/#brand-style) · [画风规范](./核心画风定位/00_核心画风定位.md) · [母图原画](./核心画风定位/母图) · [咔哒与橡果小仓](https://ashlandkrug878-wq.github.io/jiujiu/#style-kada)
 
 [![九张母图与十二组岛民、常驻建筑](../board/art/style-341-overview.jpg)](./核心画风定位/啾啾岛_九张母图与岛民建筑总览.jpg)
+
+### 3.4.3 五个时段的光影
+
+2026 年 12 月 30 日封板。海边饭馆从清晨到夜晚的五张光影参考，清晨沿用 A04 原画。
+
+[在看板切换时段](https://ashlandkrug878-wq.github.io/jiujiu/#brand-light) · [光影规范](./五个时段的光影/00_五个时段的光影.md) · [高清对照图](./五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg)

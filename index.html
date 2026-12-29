@@ -63,8 +63,57 @@
 @container(max-width:1050px){#themes .th-grid:not(.th-cards,.th-skies){grid-template-columns:repeat(4,minmax(0,1fr))}#themes .th-colors{grid-template-columns:repeat(5,minmax(0,1fr))}#themes .th-details{padding:20px}}
 @container(max-width:750px){#themes .th-cover{display:flex;flex-direction:column-reverse;align-items:stretch}#themes .th-street{max-width:490px;width:100%;margin:auto}#themes .th-details{padding:16px}#themes .th-details h2{font-size:25px}#themes .th-details p{margin:0 0 12px}#themes .th-grid:not(.th-cards){grid-template-columns:repeat(3,minmax(0,1fr))}}
 @container(max-width:490px){#themes .th-grid:not(.th-cards),#themes .th-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#themes .th-colors{grid-template-columns:repeat(3,minmax(0,1fr))}#themes .art{padding:8px}#themes .art img{max-height:100px}#themes .th-details small{font-size:12px}#themes .th-details h2{margin:4px 0}}
-</style><!--/themes-css--></head>
-<body><header class="mast"><div class="identity"><img src="board/art/icon-jotbird.png" alt=""><div><b>啾啾岛素材看板</b><small>图谱 3.15.2 · 素材 3.33.0</small></div></div><nav aria-label="主标签" class="tabs"><a href="#brand">品牌 <b>251</b></a><!--runtime-tab--><a href="#current">在用素材 <b>678</b></a><!--/runtime-tab--><a href="#houses">建筑资产 <b>17</b></a><a href="#island">公共与储备 <b>3</b></a><a href="#atlas">UI 图谱 <b>126</b></a><!--themes-tab--><a href="#themes">界面主题</a><!--/themes-tab--><a href="#mail">明信片与邮票</a></nav><label class="search"><span aria-hidden="true">⌕</span><input type="search" placeholder="搜索品牌、建筑、岛民或页面" aria-label="全局搜索"></label></header>
+</style><!--/themes-css--><style id="light-343-css">
+#brand-light{--br-pad:clamp(12px,2cqi,28px);--br-rule:#e6ddcc;--br-terra:#95482e}
+#brand-light .bc-tools{flex-wrap:wrap}
+#brand-light .jl-intro{padding:var(--br-pad) var(--br-pad) 14px;text-align:center}
+#brand-light h3{font:700 clamp(21px,2.4cqi,30px)/1.5 'Songti SC','Noto Serif CJK SC',serif;letter-spacing:.06em}
+#brand-light .jl-intro p{margin-top:5px;color:#6b5a47;font-size:14px;line-height:1.7}
+#brand-light .jl-stage{position:relative;width:min(100%,max(440px,calc((100svh - 280px)*1.5)),1080px);max-width:1080px;margin:auto}
+#brand-light .jl-stage input{position:absolute;clip-path:inset(50%);inline-size:1px;block-size:1px;margin:0}
+#brand-light .jl-times{width:min(100%,720px);display:grid;grid-template-columns:repeat(5,1fr);margin:0 auto 12px;border-bottom:1px solid var(--br-rule)}
+#brand-light label{cursor:pointer;display:flex;gap:8px;align-items:center;justify-content:center;min-height:48px;color:#584e41;font-size:17px;touch-action:manipulation}
+#brand-light label svg{width:1.36em;height:1.36em;color:var(--tone)}
+#brand-light label:hover{background:#fbf6eb}
+#brand-light .jl-frames{position:relative;aspect-ratio:3/2}
+#brand-light .jl-frames a{position:absolute;inset:0;display:block;visibility:hidden;cursor:zoom-in}
+#brand-light .jl-frames img{display:block;width:100%;height:100%;object-fit:contain;transform:none}
+#brand-light .jl-desc{display:none;padding:17px var(--br-pad);align-items:center;gap:20px;justify-content:space-between}
+#brand-light .jl-desc strong{font:600 17px/1.7 'Songti SC','Noto Serif CJK SC',serif;color:#553e2a}
+#brand-light .jl-desc p{font-size:14px;line-height:1.7;margin:4px 0;color:#604e3f}
+#brand-light .jl-desc a{white-space:nowrap;flex-shrink:0;font-weight:600}
+#jl-01-morning:checked ~ .jl-times label:nth-child(1){color:var(--green);font-weight:700;box-shadow:inset 0 -3px var(--green)}
+#jl-01-morning:focus-visible ~ .jl-times label:nth-child(1){outline:2px dashed var(--green);outline-offset:-2px}
+#jl-01-morning:checked ~ .jl-frames a:nth-child(1){visibility:visible}
+#jl-01-morning:checked ~ .jl-notes .jl-desc:nth-child(1){display:flex}
+#jl-02-noon:checked ~ .jl-times label:nth-child(2){color:var(--green);font-weight:700;box-shadow:inset 0 -3px var(--green)}
+#jl-02-noon:focus-visible ~ .jl-times label:nth-child(2){outline:2px dashed var(--green);outline-offset:-2px}
+#jl-02-noon:checked ~ .jl-frames a:nth-child(2){visibility:visible}
+#jl-02-noon:checked ~ .jl-notes .jl-desc:nth-child(2){display:flex}
+#jl-03-afternoon:checked ~ .jl-times label:nth-child(3){color:var(--green);font-weight:700;box-shadow:inset 0 -3px var(--green)}
+#jl-03-afternoon:focus-visible ~ .jl-times label:nth-child(3){outline:2px dashed var(--green);outline-offset:-2px}
+#jl-03-afternoon:checked ~ .jl-frames a:nth-child(3){visibility:visible}
+#jl-03-afternoon:checked ~ .jl-notes .jl-desc:nth-child(3){display:flex}
+#jl-04-dusk:checked ~ .jl-times label:nth-child(4){color:var(--green);font-weight:700;box-shadow:inset 0 -3px var(--green)}
+#jl-04-dusk:focus-visible ~ .jl-times label:nth-child(4){outline:2px dashed var(--green);outline-offset:-2px}
+#jl-04-dusk:checked ~ .jl-frames a:nth-child(4){visibility:visible}
+#jl-04-dusk:checked ~ .jl-notes .jl-desc:nth-child(4){display:flex}
+#jl-05-night:checked ~ .jl-times label:nth-child(5){color:var(--green);font-weight:700;box-shadow:inset 0 -3px var(--green)}
+#jl-05-night:focus-visible ~ .jl-times label:nth-child(5){outline:2px dashed var(--green);outline-offset:-2px}
+#jl-05-night:checked ~ .jl-frames a:nth-child(5){visibility:visible}
+#jl-05-night:checked ~ .jl-notes .jl-desc:nth-child(5){display:flex}
+@container brand (max-width:670px){
+ #brand-light .bc-tools h2{flex-basis:100%}
+ #brand-light .bc-tools a{padding:6px}
+ #brand-light .jl-intro{text-align:left}
+ #brand-light .jl-times{margin-bottom:6px}
+ #brand-light label{font-size:14px;gap:3px;flex-direction:column;padding:5px 0 8px}
+ #brand-light .jl-desc{align-items:flex-start;flex-direction:column;gap:6px;padding:12px}
+ #brand-light .jl-desc strong{font-size:15px}
+}
+</style>
+</head>
+<body><header class="mast"><div class="identity"><img src="board/art/icon-jotbird.png" alt=""><div><b>啾啾岛素材看板</b><small>图谱 3.15.2 · 素材 3.33.0</small></div></div><nav aria-label="主标签" class="tabs"><a href="#brand">品牌 <b>257</b></a><!--runtime-tab--><a href="#current">在用素材 <b>678</b></a><!--/runtime-tab--><a href="#houses">建筑资产 <b>17</b></a><a href="#island">公共与储备 <b>3</b></a><a href="#atlas">UI 图谱 <b>126</b></a><!--themes-tab--><a href="#themes">界面主题</a><!--/themes-tab--><a href="#mail">明信片与邮票</a></nav><label class="search"><span aria-hidden="true">⌕</span><input type="search" placeholder="搜索品牌、建筑、岛民或页面" aria-label="全局搜索"></label></header>
 <div class="shell"><button id="menu" aria-expanded="false" aria-controls="directory">目录 ▾</button><aside id="directory" aria-label="当前标签目录"><strong>目录</strong><nav data-dir="brand" class="bm-side" aria-label="品牌二级目录"><a href="#brand-strategy" data-brand-nav><span>一、</span>品牌战略</a><a href="#brand-vi" data-brand-nav><span>二、</span>基础 VI</a><a href="#brand-art" data-brand-nav><span>三、</span>IP与美术体系</a><a href="#brand-ui" data-brand-nav><span>四、</span>UI设计系统</a><a href="#brand-experience" data-brand-nav><span>五、</span>品牌体验系统</a><a href="#brand-applications" data-brand-nav><span>六、</span>品牌应用系统</a><a href="#brand-ai" data-brand-nav><span>七、</span>AI执行系统</a><a href="#brand-assets" data-brand-nav><span>八、</span>品牌资产管理</a></nav><nav data-dir="houses"><a href="#life-0" class="">效率与推进</a><a href="#house-post" class="sub">信风邮局 · 啾啾</a><a href="#house-cycles" class="sub">滴答钟楼 · 笃笃</a><a href="#house-someday" class="sub">心愿灯塔 · 阿兜</a><a href="#house-work" class="sub">大力工坊 · 大力</a><a href="#house-study" class="sub">海风学堂 · 翘翘</a><a href="#life-1" class="">个人与生活底座</a><a href="#house-brain" class="sub">健脑小屋 · 脑脑</a><a href="#house-abu" class="sub">岛主小筑 · 阿卜</a><a href="#house-people" class="sub">小岛茶屋 · 团团</a><a href="#house-health" class="sub">晨露小站 · 呦呦</a><a href="#house-money" class="sub">铜板账房 · 小铜板</a><a href="#house-vault" class="sub">秘屋树洞 · 松松</a><a href="#house-belongings" class="sub">橡果小仓 · 咔哒</a><a href="#life-2" class="">兴趣与收藏</a><a href="#house-food" class="sub">海边饭馆 · 阿饱</a><a href="#house-movie" class="sub">晚风剧场 · 阿影</a><a href="#house-book" class="sub">小岛书屋 · 酥酥</a><a href="#house-notes" class="sub">记事小亭 · 阿鼠</a><a href="#life-3" class="">休闲互动 · 筹备中</a><a href="#house-fun" class="sub">温泉汤屋 · 小卡</a></nav><nav data-dir="island"><a href="#public-1" class="">全岛公共与上岛引导</a><a href="#public-2" class="">储备动物角色</a><a href="#public-3" class="">旧站独立画册与风景归档</a></nav><nav data-dir="atlas"><a href="#module-0" class="">首页与全局导航</a><a href="#module-1" class="">上岛引导与空态流程</a><a href="#module-2" class="">建筑详情页</a><a href="#ui-life-0" class="sub">效率与推进</a><a href="#ui-life-1" class="sub">个人与生活底座</a><a href="#ui-life-2" class="sub">兴趣与收藏</a><a href="#ui-life-3" class="sub">休闲互动 · 筹备中</a><a href="#module-3" class="">复盘、信箱与提醒</a><a href="#module-4" class="">设置、备份与独立健康页</a><a href="#module-5" class="">全景岛与其他辅助页</a></nav><!--themes-dir--><nav data-dir="themes" hidden><a href="#theme-overview">森林邮局</a><a href="#theme-houses">建筑入口</a><a href="#theme-street">小街背景</a><a href="#theme-hello">早晚安卡</a><a href="#theme-options">选配插画</a><a href="#theme-palette">界面配色</a></nav><!--/themes-dir--><!--runtime-postal-nav--><nav data-dir="mail" hidden><a href="#postcards">明信片 <b>93</b></a><a href="#postcards-daily">岛上日常 <b>34</b></a><a href="#postcards-welcome">初见来信 <b>12</b></a><a href="#postcards-alternates">备选素材 <b>7</b></a><a href="#postcards-archive">历史初见来信 <b>5</b></a><a href="#postcards-story">小岛故事 <b>6</b></a><a href="#postcards-travel">出游 <b>12</b></a><a href="#postcards-solar">2027 节气 <b>24</b></a><a href="#stamps">邮票 <b>26</b></a><a href="#stamps-scene">风物邮票 <b>9</b></a><a href="#stamps-portrait">肖像邮票 <b>17</b></a><a href="#footprints">足迹</a><a href="#footprints-china">中国</a><a href="#footprints-world">世界</a></nav><!--/runtime-postal-nav--><!--runtime-dir--><nav data-dir="current" hidden><a href="#current-street">首页小街 <b>5</b></a><a href="#current-onboard">上岛引导 <b>11</b></a><a href="#current-home">建筑与管家 <b>54</b></a><a href="#current-hill">专注花坡 <b>7</b></a><a href="#current-daily">记录小图 <b>42</b></a><a href="#current-post">信件与岛上日常 <b>21</b></a><a href="#current-solar">2027 节气卡 <b>24</b></a><a href="#current-cards">明信片和邮票 <b>79</b></a><a href="#current-travel">足迹 <b>433</b></a><a href="#current-icons">应用图标 <b>2</b></a></nav><!--/runtime-dir--></aside><main><article id="brand" hidden>
 <nav class="bm-mobile" aria-label="品牌二级目录"><a href="#brand-strategy" data-brand-nav><span>一、</span>品牌战略</a><a href="#brand-vi" data-brand-nav><span>二、</span>基础 VI</a><a href="#brand-art" data-brand-nav><span>三、</span>IP与美术体系</a><a href="#brand-ui" data-brand-nav><span>四、</span>UI设计系统</a><a href="#brand-experience" data-brand-nav><span>五、</span>品牌体验系统</a><a href="#brand-applications" data-brand-nav><span>六、</span>品牌应用系统</a><a href="#brand-ai" data-brand-nav><span>七、</span>AI执行系统</a><a href="#brand-assets" data-brand-nav><span>八、</span>品牌资产管理</a></nav>
 <div id="brand-strategy" data-brand-panel="品牌战略" aria-labelledby="brand-strategy-title" hidden>
@@ -230,7 +279,7 @@
 
 </div>
 <div id="brand-art" data-brand-panel="IP与美术体系" aria-labelledby="brand-art-title" hidden>
-<header class="brand-heading"><h1 id="brand-art-title"><span>品牌</span>IP与美术体系</h1><nav class="bm-jump" aria-label="IP与美术体系页内目录"><a href="#brand-worldview">3.1 世界观</a><a href="#brand-residents">3.2 岛民角色设定</a><a href="#brand-cards">3.3.1 标准图卡与头像</a><a href="#brand-actions">3.3.2 表情与经典动作</a><a href="#brand-heights">3.3.3 相对身高与群像</a><a href="#brand-style">3.4.1 核心画风定位</a><a href="#brand-art-gallery">角色与场景</a><a href="#houses">建筑资产</a><a href="#island">公共与储备</a></nav></header>
+<header class="brand-heading"><h1 id="brand-art-title"><span>品牌</span>IP与美术体系</h1><nav class="bm-jump" aria-label="IP与美术体系页内目录"><a href="#brand-worldview">3.1 世界观</a><a href="#brand-residents">3.2 岛民角色设定</a><a href="#brand-cards">3.3.1 标准图卡与头像</a><a href="#brand-actions">3.3.2 表情与经典动作</a><a href="#brand-heights">3.3.3 相对身高与群像</a><a href="#brand-style">3.4.1 核心画风定位</a><a href="#brand-light">3.4.3 五个时段的光影</a><a href="#brand-art-gallery">角色与场景</a><a href="#houses">建筑资产</a><a href="#island">公共与储备</a></nav></header>
 <!--brand-worldview-->
 <section id="brand-worldview" class="section" aria-labelledby="bw-title">
 <header class="bc-tools"><h2 id="bw-title">3.1 世界观 <span>2026 年 12 月 29 日 · 确认版</span></h2>
@@ -5675,6 +5724,38 @@
 <footer class="br-returns"><a href="#brand-cards">3.3.1 标准图卡与头像</a><a href="#brand-actions">3.3.2 表情与经典动作</a><a href="#brand-heights">3.3.3 相对身高与群像</a><a href="#brand-art">回到 IP 与美术体系 ↑</a></footer>
 </div></section>
 <!--/brand-style-->
+<!--brand-light-->
+<section class="section" id="brand-light" aria-labelledby="jl-title">
+<header class="bc-tools"><h2 id="jl-title">3.4.3 五个时段的光影 <span>2026 年 12 月 30 日 · 正式封板</span></h2>
+<a href="品牌/五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg" data-light class="ja-large" data-style-title="海边饭馆的一天 · 五个时段光影对照">放大总览</a><a href="品牌/五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg" download>高清 JPG</a><a href="品牌/五个时段的光影/00_五个时段的光影.md" download="啾啾岛_3.4.3_五个时段的光影.md">下载 MD</a></header>
+<div class="br-paper unit" data-search="3.4.3 海边饭馆 光影 色彩 五时段 插画 五个时段的光影 清晨 中午 午后 黄昏 夜晚 啾啾 A04">
+<div class="jl-intro"><h3>海边饭馆的一天</h3><p>白天看屋檐和木凳的影子，入夜看纸灯把哪里照亮。画新场景时，让岛民和身边的物件接住同一束光。</p></div>
+<div class="jl-stage" role="radiogroup" aria-label="切换时段">
+<input type="radio" name="jl-time" id="jl-01-morning" checked>
+<input type="radio" name="jl-time" id="jl-02-noon">
+<input type="radio" name="jl-time" id="jl-03-afternoon">
+<input type="radio" name="jl-time" id="jl-04-dusk">
+<input type="radio" name="jl-time" id="jl-05-night">
+<div class="jl-times"><label for="jl-01-morning" style="--tone:#b6623c"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 15a7 7 0 0 1 14 0" fill="#f5c07d"/><path d="M2 15h20m-16 4h12M12 2v3M3 7l2 2m16-2-2 2"/></svg>清晨</label>
+<label for="jl-02-noon" style="--tone:#a56621"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><circle cx="12" cy="12" r="5.5" fill="#ffcc58"/><path d="M12 1v2.5M12 20.5V23M1 12h2.5m17 0H23M4.2 4.2l1.9 1.9m11.8 11.8 1.9 1.9M4.2 19.8l1.9-1.9M17.9 6.1l1.9-1.9"/></svg>中午</label>
+<label for="jl-03-afternoon" style="--tone:#987038"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><circle cx="9.5" cy="10.5" r="6" fill="#f9c465"/><path d="M9.5 1v1m-7 2 1 1M17 3l-1 1M1 10h1"/><path d="M8 20a3.5 3.5 0 0 1-.1-7 5.2 5.2 0 0 1 10.1.9 3.1 3.1 0 0 1 .4 6.1Z" fill="#fff8e7"/></svg>午后</label>
+<label for="jl-04-dusk" style="--tone:#a34d54"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 14a7 7 0 0 1 14 0" fill="#ef9082"/><path d="M2 14h20M5 18h14m-10 3h6"/><path d="M18 2v4m-2-2h4M4 8h6"/></svg>黄昏</label>
+<label for="jl-05-night" style="--tone:#465b7e"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M14 3a8.9 8.9 0 1 0 7 13A9 9 0 0 1 14 3Z" fill="#94abc7"/><path d="M19 4v5m-2.5-2.5h5M16 10v1m-.5-.5h1"/></svg>夜晚</label></div>
+<div class="jl-frames" data-style-gallery><a class="picture" data-light href="品牌/核心画风定位/母图/A04_清晨掀起布帘.png" aria-label="放大清晨原画"><img loading="lazy" decoding="async" width="1296" height="864" src="board/art/light-343-01-morning.webp" alt="海边饭馆的一天 · 清晨"></a>
+<a class="picture" data-light href="品牌/五个时段的光影/02_中午.png" aria-label="放大中午原画"><img loading="lazy" decoding="async" width="1296" height="864" src="board/art/light-343-02-noon.webp" alt="海边饭馆的一天 · 中午"></a>
+<a class="picture" data-light href="品牌/五个时段的光影/03_午后.png" aria-label="放大午后原画"><img loading="lazy" decoding="async" width="1296" height="864" src="board/art/light-343-03-afternoon.webp" alt="海边饭馆的一天 · 午后"></a>
+<a class="picture" data-light href="品牌/五个时段的光影/04_黄昏.png" aria-label="放大黄昏原画"><img loading="lazy" decoding="async" width="1296" height="864" src="board/art/light-343-04-dusk.webp" alt="海边饭馆的一天 · 黄昏"></a>
+<a class="picture" data-light href="品牌/五个时段的光影/05_夜晚.png" aria-label="放大夜晚原画"><img loading="lazy" decoding="async" width="1296" height="864" src="board/art/light-343-05-night.webp" alt="海边饭馆的一天 · 夜晚"></a></div>
+<div class="jl-notes" aria-live="polite"><div class="jl-desc"><div><strong>太阳刚露头，海面上多了一条金色的小路。</strong><p>淡粉晨霞，浅金色的光贴着海面。远岸和屋檐的阴影都很轻。</p></div><a href="品牌/核心画风定位/母图/A04_清晨掀起布帘.png" download>下载清晨 PNG ↓</a></div>
+<div class="jl-desc"><div><strong>日头正高，影子躲在木凳底下。</strong><p>蓝天和海水清透，白墙明亮。屋檐、花槽和木凳下留短而清楚的凉灰色影子。</p></div><a href="品牌/五个时段的光影/02_中午.png" download>下载中午 PNG ↓</a></div>
+<div class="jl-desc"><div><strong>树影爬上白墙，木凳的影子慢慢变长。</strong><p>斜光照亮瓦沿和羽尖，树影落在墙上。木凳和花盆的影子朝同一侧拉长。</p></div><a href="品牌/五个时段的光影/03_午后.png" download>下载午后 PNG ↓</a></div>
+<div class="jl-desc"><div><strong>晚霞还没散，门口的纸灯已经亮了。</strong><p>粉紫色晚霞还映在海上，街面渐凉。门灯和窗灯刚亮，暖光留在近处。</p></div><a href="品牌/五个时段的光影/04_黄昏.png" download>下载黄昏 PNG ↓</a></div>
+<div class="jl-desc"><div><strong>窗里的灯照着汤锅，门口的灯照着啾啾。</strong><p>深蓝夜色里留一小片月光。灯光照亮眼神、翅尖和门槛，远处的灯塔只剩一点亮。</p></div><a href="品牌/五个时段的光影/05_夜晚.png" download>下载夜晚 PNG ↓</a></div></div>
+</div>
+<footer class="br-returns"><a href="#style-A04">清晨原画 · A04</a><a href="#brand-style">3.4.1 核心画风定位</a><a href="#brand-art">回到 IP 与美术体系 ↑</a></footer>
+</div></section>
+<!--/brand-light-->
+
 
 
 <div class="bm-tiles" id="brand-art-gallery"><a class="unit bm-tile" href="#character-card-post" data-search="啾啾角色卡 从角色图卡查看外形、比例和配色。"><div class="bm-picture fit"><img loading="lazy" src="board/art/post-card-proof.webp?v=20261229f" alt=""></div><div class="bm-caption"><strong>啾啾角色卡</strong><p>从角色图卡查看外形、比例和配色。</p></div></a>

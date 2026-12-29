@@ -16749,6 +16749,104 @@
       "format": "WEBP",
       "width": 180,
       "height": 180
+    },
+    {
+      "src": "品牌/五个时段的光影/00_五个时段的光影.md",
+      "source": "品牌/五个时段的光影/00_五个时段的光影.md",
+      "master": "品牌/五个时段的光影/00_五个时段的光影.md",
+      "title": "啾啾岛 · 五个时段的光影",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.4.3 光影参考",
+      "line": "",
+      "status": "定稿",
+      "bytes": 2187,
+      "sha256": "9d13359e4fbee2b894d365dfaa156e5e92f2a8cdf04ced6cf032481a1776702f",
+      "format": "MD"
+    },
+    {
+      "src": "品牌/五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg",
+      "source": "品牌/五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg",
+      "master": "品牌/五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg",
+      "title": "海边饭馆的一天 · 光影对照",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.4.3 五个时段总览",
+      "line": "",
+      "status": "定稿",
+      "bytes": 5705469,
+      "sha256": "9f104573f7ef5c4e414c82f099d2577194b4c7804ffcc047c421a7286ab75883",
+      "format": "JPG",
+      "width": 3328,
+      "height": 3840
+    },
+    {
+      "src": "品牌/五个时段的光影/02_中午.png",
+      "source": "品牌/五个时段的光影/02_中午.png",
+      "master": "品牌/五个时段的光影/02_中午.png",
+      "title": "海边饭馆 · 中午",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.4.3 光影 · 中午",
+      "line": "蓝天和海水清透，白墙明亮。屋檐、花槽和木凳下留短而清楚的凉灰色影子。",
+      "status": "定稿",
+      "preview": "board/art/light-343-02-noon.webp",
+      "bytes": 3428759,
+      "sha256": "0adf11263e0bd304887747b315e2ae30c43ca06ebba8ea16989929e1b302a255",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "src": "品牌/五个时段的光影/03_午后.png",
+      "source": "品牌/五个时段的光影/03_午后.png",
+      "master": "品牌/五个时段的光影/03_午后.png",
+      "title": "海边饭馆 · 午后",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.4.3 光影 · 午后",
+      "line": "斜光照亮瓦沿和羽尖，树影落在墙上。木凳和花盆的影子朝同一侧拉长。",
+      "status": "定稿",
+      "preview": "board/art/light-343-03-afternoon.webp",
+      "bytes": 3517731,
+      "sha256": "ac8ab079348e4b12fa1d33afa1f8aebc524f9b360507f74b08d61a8268818c56",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "src": "品牌/五个时段的光影/04_黄昏.png",
+      "source": "品牌/五个时段的光影/04_黄昏.png",
+      "master": "品牌/五个时段的光影/04_黄昏.png",
+      "title": "海边饭馆 · 黄昏",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.4.3 光影 · 黄昏",
+      "line": "粉紫色晚霞还映在海上，街面渐凉。门灯和窗灯刚亮，暖光留在近处。",
+      "status": "定稿",
+      "preview": "board/art/light-343-04-dusk.webp",
+      "bytes": 3268316,
+      "sha256": "e559bdec6ef3c616d7653aed724484e88c04b30273004b97450d83421312a15a",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "src": "品牌/五个时段的光影/05_夜晚.png",
+      "source": "品牌/五个时段的光影/05_夜晚.png",
+      "master": "品牌/五个时段的光影/05_夜晚.png",
+      "title": "海边饭馆 · 夜晚",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.4.3 光影 · 夜晚",
+      "line": "深蓝夜色里留一小片月光。灯光照亮眼神、翅尖和门槛，远处的灯塔只剩一点亮。",
+      "status": "定稿",
+      "preview": "board/art/light-343-05-night.webp",
+      "bytes": 3286102,
+      "sha256": "894784bb1f4d29ba5e0dd28cd92c32c137a495e8d641501a3d75ffe2db140a00",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024
     }
   ],
   "screens": [
@@ -39070,8 +39168,8 @@
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2445009,
-      "sha256": "54a0a224316a01f605dc29ea19c29d907f989748f47b6c9a36235bb6ca577580",
+      "bytes": 2467721,
+      "sha256": "43f6b48838e4e6be0ce8843dba14b8489ce86977ebee04aad921cfaadd646815",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -46416,8 +46514,8 @@
       "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
     },
     "品牌/README.md": {
-      "bytes": 12241,
-      "sha256": "9f05e2493c55ca12d2fdc596ff269175a82b3409e0df583b64c58c3af599e076",
+      "bytes": 12637,
+      "sha256": "0dd362fbfb7e3c51ab98c8ee48c484086a71810758fdd06119c0783d4028aada",
       "format": "MD"
     },
     "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
@@ -48513,6 +48611,102 @@
       "format": "WEBP",
       "width": 180,
       "height": 180
+    },
+    "品牌/五个时段的光影/00_五个时段的光影.md": {
+      "bytes": 2187,
+      "sha256": "9d13359e4fbee2b894d365dfaa156e5e92f2a8cdf04ced6cf032481a1776702f",
+      "format": "MD",
+      "master": "品牌/五个时段的光影/00_五个时段的光影.md"
+    },
+    "品牌/五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg": {
+      "bytes": 5705469,
+      "sha256": "9f104573f7ef5c4e414c82f099d2577194b4c7804ffcc047c421a7286ab75883",
+      "format": "JPG",
+      "width": 3328,
+      "height": 3840,
+      "master": "品牌/五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg"
+    },
+    "board/art/light-343-01-morning.webp": {
+      "bytes": 361156,
+      "sha256": "acb3aef9087e6601ed578edf8d54c8869c2a318a6055001411fb71e219f642b8",
+      "format": "WEBP",
+      "master": "品牌/核心画风定位/母图/A04_清晨掀起布帘.png",
+      "derivedFrom": "品牌/核心画风定位/母图/A04_清晨掀起布帘.png",
+      "use": "3.4.3 光影网页预览 · 清晨",
+      "width": 1296,
+      "height": 864
+    },
+    "品牌/五个时段的光影/02_中午.png": {
+      "bytes": 3428759,
+      "sha256": "0adf11263e0bd304887747b315e2ae30c43ca06ebba8ea16989929e1b302a255",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "master": "品牌/五个时段的光影/02_中午.png"
+    },
+    "board/art/light-343-02-noon.webp": {
+      "bytes": 399360,
+      "sha256": "9641307d1fb1efc42154f620d7fe4e1b57302dea1adbd9c2aefa707b79730ce9",
+      "format": "WEBP",
+      "master": "品牌/五个时段的光影/02_中午.png",
+      "derivedFrom": "品牌/五个时段的光影/02_中午.png",
+      "use": "3.4.3 光影网页预览 · 中午",
+      "width": 1296,
+      "height": 864
+    },
+    "品牌/五个时段的光影/03_午后.png": {
+      "bytes": 3517731,
+      "sha256": "ac8ab079348e4b12fa1d33afa1f8aebc524f9b360507f74b08d61a8268818c56",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "master": "品牌/五个时段的光影/03_午后.png"
+    },
+    "board/art/light-343-03-afternoon.webp": {
+      "bytes": 389388,
+      "sha256": "cde2124277c96b056c65f2f3147121a784129ada2887335793306fcd499ad148",
+      "format": "WEBP",
+      "master": "品牌/五个时段的光影/03_午后.png",
+      "derivedFrom": "品牌/五个时段的光影/03_午后.png",
+      "use": "3.4.3 光影网页预览 · 午后",
+      "width": 1296,
+      "height": 864
+    },
+    "品牌/五个时段的光影/04_黄昏.png": {
+      "bytes": 3268316,
+      "sha256": "e559bdec6ef3c616d7653aed724484e88c04b30273004b97450d83421312a15a",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "master": "品牌/五个时段的光影/04_黄昏.png"
+    },
+    "board/art/light-343-04-dusk.webp": {
+      "bytes": 325420,
+      "sha256": "07ae52401c6f784f07ea1f8b03e31c76091881b66ff29da18c24ef1e1e0cb3a7",
+      "format": "WEBP",
+      "master": "品牌/五个时段的光影/04_黄昏.png",
+      "derivedFrom": "品牌/五个时段的光影/04_黄昏.png",
+      "use": "3.4.3 光影网页预览 · 黄昏",
+      "width": 1296,
+      "height": 864
+    },
+    "品牌/五个时段的光影/05_夜晚.png": {
+      "bytes": 3286102,
+      "sha256": "894784bb1f4d29ba5e0dd28cd92c32c137a495e8d641501a3d75ffe2db140a00",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "master": "品牌/五个时段的光影/05_夜晚.png"
+    },
+    "board/art/light-343-05-night.webp": {
+      "bytes": 321854,
+      "sha256": "efc159cfebff7cb68b6add373b147629e8fddf4d08ba4b274bca15eec77b1ecb",
+      "format": "WEBP",
+      "master": "品牌/五个时段的光影/05_夜晚.png",
+      "derivedFrom": "品牌/五个时段的光影/05_夜晚.png",
+      "use": "3.4.3 光影网页预览 · 夜晚",
+      "width": 1296,
+      "height": 864
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217",
@@ -50534,6 +50728,55 @@
         "native": "品牌/核心画风定位/咔哒邮票画心_1254.png",
         "size": 1024,
         "alpha": false
+      }
+    ]
+  },
+  "lightStudy": {
+    "chapter": "3.4.3",
+    "anchor": "#brand-light",
+    "confirmed": "2026-12-30",
+    "standard": "品牌/五个时段的光影/00_五个时段的光影.md",
+    "overview": "品牌/五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg",
+    "stages": [
+      {
+        "id": "01-morning",
+        "name": "清晨",
+        "line": "太阳刚露头，海面上多了一条金色的小路。",
+        "note": "淡粉晨霞，浅金色的光贴着海面。远岸和屋檐的阴影都很轻。",
+        "src": "品牌/核心画风定位/母图/A04_清晨掀起布帘.png",
+        "preview": "board/art/light-343-01-morning.webp"
+      },
+      {
+        "id": "02-noon",
+        "name": "中午",
+        "line": "日头正高，影子躲在木凳底下。",
+        "note": "蓝天和海水清透，白墙明亮。屋檐、花槽和木凳下留短而清楚的凉灰色影子。",
+        "src": "品牌/五个时段的光影/02_中午.png",
+        "preview": "board/art/light-343-02-noon.webp"
+      },
+      {
+        "id": "03-afternoon",
+        "name": "午后",
+        "line": "树影爬上白墙，木凳的影子慢慢变长。",
+        "note": "斜光照亮瓦沿和羽尖，树影落在墙上。木凳和花盆的影子朝同一侧拉长。",
+        "src": "品牌/五个时段的光影/03_午后.png",
+        "preview": "board/art/light-343-03-afternoon.webp"
+      },
+      {
+        "id": "04-dusk",
+        "name": "黄昏",
+        "line": "晚霞还没散，门口的纸灯已经亮了。",
+        "note": "粉紫色晚霞还映在海上，街面渐凉。门灯和窗灯刚亮，暖光留在近处。",
+        "src": "品牌/五个时段的光影/04_黄昏.png",
+        "preview": "board/art/light-343-04-dusk.webp"
+      },
+      {
+        "id": "05-night",
+        "name": "夜晚",
+        "line": "窗里的灯照着汤锅，门口的灯照着啾啾。",
+        "note": "深蓝夜色里留一小片月光。灯光照亮眼神、翅尖和门槛，远处的灯塔只剩一点亮。",
+        "src": "品牌/五个时段的光影/05_夜晚.png",
+        "preview": "board/art/light-343-05-night.webp"
       }
     ]
   }
