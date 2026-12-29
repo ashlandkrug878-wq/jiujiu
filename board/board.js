@@ -129,7 +129,7 @@ function display(){
   viewer.dataset.micro=a.dataset.micro||'';
   large.src=a.getAttribute('href');
   large.style.backgroundColor=a.dataset.set==='actions'?'#FDF9F0':'';
-  const title=(a.closest('#brand-heights')?'岛民相对身高 · C 版':'') || (a.classList.contains('ja-large')?(a.closest('.ja-story')?.querySelector('h3')?.textContent||'')+a.textContent:'') || a.querySelector('img')?.alt || a.closest('.art')?.querySelector('h5')?.textContent || '初见卡';
+  const title=a.dataset.styleTitle || (a.closest('#brand-heights')?'岛民相对身高 · C 版':'') || (a.classList.contains('ja-large')?(a.closest('.ja-story')?.querySelector('h3')?.textContent||'')+a.textContent:'') || a.querySelector('img')?.alt || a.closest('.art')?.querySelector('h5')?.textContent || '初见卡';
   large.alt=title;one('#caption').textContent=a.dataset.set==='actions'?title+' · '+a.closest('figure').querySelector('p').textContent:title+' · '+large.getAttribute('src').split('/').pop().split('?')[0];
   one('#counter').textContent=(index+1)+' / '+gallery.length;
   viewer.classList.remove('zoomed');one('#zoom').setAttribute('aria-pressed','false');
@@ -139,7 +139,7 @@ document.addEventListener('click',async ev=>{
   const a=ev.target.closest('a[data-light]');
   if(a && !ev.metaKey && !ev.ctrlKey){
     ev.preventDefault();
-    const local=a.dataset.set==='actions' ? a.closest('#ja-tiles') : a.closest('[data-set]') ? a.closest('#ac-gallery') : (a.closest('table') || a.closest('article'));
+    const local=a.closest('[data-style-gallery]') || (a.dataset.set==='actions' ? a.closest('#ja-tiles') : a.closest('[data-set]') ? a.closest('#ac-gallery') : (a.closest('table') || a.closest('article')));
     const links=a.classList.contains('ja-large') ? [a] : all(a.dataset.set ? 'a[data-set="'+a.dataset.set+'"]' : (local.matches('table')?'a[data-light]':'a.picture:not([data-set])'),local).filter(el=>el.checkVisibility ? el.checkVisibility() : el.getClientRects().length>0);
     gallery=[...new Map([...links,a].map(el=>[el.getAttribute('href'),el])).values()];
     index=gallery.findIndex(el=>el.getAttribute('href')===a.getAttribute('href'));
