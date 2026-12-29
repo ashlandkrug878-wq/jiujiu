@@ -862,3 +862,55 @@ h1{font-size:19px}
 #brand-actions .ja-story p{font-family:var(--br-face)}
 #brand-actions .ja-slots button{gap:3px}
 @media (min-width:601px) and (max-width:1300px){#brand-actions .ja-slots button small{margin-right:4px}}
+
+/* 3.3.2 · 啾啾专属飞行动作 */
+#actions-flight{display:grid;grid-column:1/-1;grid-template-columns:repeat(2,minmax(130px,230px)) minmax(200px,1fr);align-items:center;gap:clamp(12px,2vw,30px);border-bottom:1px solid var(--br-rule);padding:0 0 20px;scroll-margin-top:calc(var(--offset) + 15px)}
+#actions-flight .ja-pic img{width:100%;height:100%;top:0;left:0}
+#actions-flight .ja-pic:before{padding-top:78%}
+#actions-flight .ja-pic img{height:auto;top:-14.10256%}
+#actions-flight .ja-code{color:#884b30}
+.jf-note{padding:10px clamp(6px,1.5vw,22px);max-width:46em}
+.jf-note p{margin:8px 0 0}
+.jf-note b{color:var(--br-terra)}
+#actions-flight.jf-search{display:contents}
+#brand-actions .ja-story .ja-mini .jf-link{color:var(--br-terra);font-weight:600}
+#brand-actions .ja-flight-msg{font-size:13px}
+@media(max-width:760px){
+ #actions-flight{grid-template-columns:1fr 1fr;gap:12px}
+ #actions-flight .jf-note{grid-column:1/-1;padding:0}
+ #actions-flight .ja-pic:before{padding-top:80%}
+ #actions-flight .ja-pic img{top:-12.5%}
+ #brand-actions .jf-note h3{font-size:18px}
+}
+#actions-flight.jf-search .ja-pic::before{padding-top:100%}
+#actions-flight.jf-search .ja-pic img{top:0}
+/* 3.3.3 · C 版相对身高 */
+#brand-heights{--br-rule:#e6ddcc;--br-cream:#f8f1e4;--br-terra:#91452f;--br-face:'Songti SC',STSong,'Noto Serif CJK SC',serif;--br-pad:clamp(14px,2.2vw,30px);line-height:1.7}
+#brand-heights .bc-tools{flex-wrap:wrap}#brand-heights .bc-tools span{margin-left:7px}#brand-heights .br-returns{padding:16px var(--br-pad)}#brand-heights .bc-tools a{margin-right:4px}
+#brand-heights .jh-map{overflow-x:auto;overscroll-behavior-inline:contain;background:#fdf9f0}
+#brand-heights .jh-map a{display:block;cursor:zoom-in;min-width:920px}
+#brand-heights .jh-map img{width:100%;height:auto}
+#brand-heights .jh-tip{font-size:13px;color:#685440;background:#fdf9f0;padding:8px var(--br-pad);border-top:1px solid var(--br-rule);display:none}
+#brand-heights .jh-body{display:grid;grid-template-columns:minmax(350px,40%) 1fr;border-top:1px solid var(--br-rule)}
+#brand-heights h3{font:700 21px/1.4 var(--br-face);margin:0 0 12px}
+#brand-heights .jh-pair,#brand-heights .jh-notes{padding:22px var(--br-pad)}
+#brand-heights .jh-pair{background:#fbf8ee;border-right:1px solid var(--br-rule)}
+.jh-picks,.jh-illustration{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px;margin:auto}
+.jh-picks{gap:10px}
+.jh-picks select{display:block;width:100%;line-height:1.5;font-family:inherit;font-size:15px;font-weight:600;color:var(--green);background:#fffefa;border:1px solid #d4c5ae;border-radius:7px;padding:7px 8px;cursor:pointer}
+.jh-illustration{position:relative;isolation:isolate;background:#fbf8ee}
+.jh-illustration:before,.jh-illustration:after{content:"";position:absolute;left:0;width:100%;border-top:1px dashed #cbb99d;top:29.524%}
+.jh-illustration:after{top:93.81%;border-top:1px solid #bfa989}
+.jh-illustration a{display:block;position:relative;z-index:1;overflow:hidden;mix-blend-mode:multiply}
+.jh-illustration a:before{content:"";display:block;padding-bottom:100%}
+#brand-heights .jh-illustration img{width:400%;max-width:none;position:absolute;top:0;left:0;height:300%}
+#brand-heights .jh-diff{display:block;text-align:center;color:var(--br-terra);font-size:16px;font-weight:600;margin-top:6px}
+.jh-hint{color:#76634e;text-align:center;font-size:13px;margin:5px 0}
+#brand-heights .jh-notes p{margin:8px 0 0;max-width:52em}
+.jh-notes b{font-weight:650;color:var(--green);margin-right:10px}
+#brand-heights .jh-notes .jh-main{padding-bottom:13px;margin:0 0 13px;border-bottom:1px dashed var(--br-rule);color:#815437}
+#brand-heights .jh-links{margin-top:14px;font-size:13px}
+#brand-heights a:focus-visible,#brand-heights select:focus-visible{outline:2px solid #a25b38;outline-offset:-2px}
+@media(max-width:1210px){#brand-heights .jh-tip{display:block}}
+@media(max-width:840px){#brand-heights .jh-body{grid-template-columns:1fr}#brand-heights .jh-pair{border-right:0;border-bottom:1px solid var(--br-rule)}}
+@media(max-width:600px){#brand-heights .bc-tools h2{flex-basis:100%}#brand-heights h3{font-size:18px}#brand-heights .bc-tools a{padding:6px 8px}#brand-heights .jh-pair,#brand-heights .jh-notes{padding-block:16px}.jh-picks select{font-size:14px;padding:6px 3px}}

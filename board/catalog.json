@@ -13532,9 +13532,9 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md",
-      "bytes": 19008,
+      "bytes": 19014,
       "format": "MD",
-      "sha256": "abbfcd14867de9cf5bab5250b93f1c9cf435be31b40fbefa016ef68e713b3f7e"
+      "sha256": "90340eed9fc5664841cb667ddbe75f737711ec33f71c3254fa058da870b1e9ca"
     },
     {
       "title": "十二位岛民图卡与头像合册",
@@ -13831,8 +13831,8 @@
       "use": "3.3.2 绘制与使用规范",
       "line": "",
       "status": "定稿",
-      "bytes": 31885,
-      "sha256": "95fd4a321bfcf3dc5de93796631c87fa68d75ec4b6d2a358cac255b5a800add1",
+      "bytes": 32858,
+      "sha256": "cc8ca38fcfaf86eabe80ff16b17d46d667322c9df3ab7d2d38981c9477bdedbf",
       "format": "MD"
     },
     {
@@ -13845,8 +13845,8 @@
       "use": "3.3.2 按格号查找原图、类型和说明",
       "line": "",
       "status": "定稿",
-      "bytes": 21395,
-      "sha256": "148329ae0906f85382687ff1614e72b3e796d7aae25c47e599d0fbeff69977d1",
+      "bytes": 21540,
+      "sha256": "200751e4b382a04737b567884f8a5d232d13500ed50a0b21a036f91b25cd230d",
       "format": "CSV"
     },
     {
@@ -13859,8 +13859,8 @@
       "use": "3.3.2 可跳转的全员图册",
       "line": "",
       "status": "定稿",
-      "bytes": 12408477,
-      "sha256": "11901e5d8d75c7d4ba8d6e0e1536870e3117d1a34fb0721b5eef304d95f0e062",
+      "bytes": 12364335,
+      "sha256": "d9e751b14bf8d860fa5175d5113b3e3c1eea4311d02ac42978cf67fed8852b58",
       "format": "PDF"
     },
     {
@@ -13873,8 +13873,8 @@
       "use": "3.3.2 对照与应用示例",
       "line": "",
       "status": "定稿",
-      "bytes": 7756827,
-      "sha256": "7481074fca4f2e439ab5248dd8a59b1062b4d1f0c35502ac3f1c6929a228de4f",
+      "bytes": 7760358,
+      "sha256": "399d9f8959b7ae50948adcbdba5b01c1413329d8d1881454c1c07d470731e1eb",
       "format": "PNG",
       "width": 2880,
       "height": 4320
@@ -13889,8 +13889,8 @@
       "use": "3.3.2 对照与应用示例",
       "line": "",
       "status": "定稿",
-      "bytes": 5617225,
-      "sha256": "4425875e1d829b2e5a998941cd8e7d480edfe3fa8533f978c1cd1c2a1e671f31",
+      "bytes": 5770918,
+      "sha256": "2998a512032a56e98172b4926338fd3e1c5c6f4b710eaa16c79a920030815deb",
       "format": "PNG",
       "width": 2880,
       "height": 4320
@@ -13905,8 +13905,8 @@
       "use": "3.3.2 对照与应用示例",
       "line": "",
       "status": "定稿",
-      "bytes": 2136863,
-      "sha256": "3826aa2aedff9afae0194b80642da453fc9b40832f1503f994095bb3ba9ac965",
+      "bytes": 2380851,
+      "sha256": "821d9bbb868352e97a6393df6ebcf5e0acf27b48789814a2c15cb37023bd4d11",
       "format": "PNG",
       "width": 2160,
       "height": 3240
@@ -13915,14 +13915,14 @@
       "src": "品牌/岛民表情与经典动作/02_岛民十二格/01_啾啾.png",
       "source": "品牌/岛民表情与经典动作/02_岛民十二格/01_啾啾.png",
       "master": "品牌/岛民表情与经典动作/02_岛民十二格/01_啾啾.png",
-      "title": "01 啾啾 · 表情与动作十二格",
+      "title": "01 啾啾 · 表情与动作十三格",
       "category": "品牌",
       "group": "IP与美术体系",
       "use": "3.3.2 岛民个人图册",
       "line": "信风邮局",
       "status": "定稿",
-      "bytes": 2855290,
-      "sha256": "04211163a4c3853d77e9f0ea83043894be6084b941e6b6663653b74df8f6a332",
+      "bytes": 3048897,
+      "sha256": "d76266a21894795cf03d3ea84f9cc30fa36b2e5e9773a664e4fb3455013fa5e9",
       "format": "PNG",
       "width": 2160,
       "height": 3240
@@ -14104,17 +14104,33 @@
       "height": 512
     },
     {
-      "src": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-D3_实地考察.png",
-      "source": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-D3_实地考察.png",
-      "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-D3_实地考察.png",
-      "title": "啾啾 · 01-D3 实地考察",
+      "src": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FB_悬停递信.png",
+      "source": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FB_悬停递信.png",
+      "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FB_悬停递信.png",
+      "title": "啾啾 · 01-FB 悬停递信",
       "category": "品牌",
       "group": "IP与美术体系",
-      "use": "3.3.2 日常 · 透明底 · 午睡地图才翻了两页，就睡着了",
+      "use": "3.3.2 飞行 · 奶油纸底 · 稳稳停在窗前，等对方接信",
       "line": "信风邮局",
       "status": "定稿",
-      "bytes": 378737,
-      "sha256": "2ed72635b743a8f265b0e883d880f260d8c48091663fdbd99dff584c96474ce8",
+      "bytes": 420367,
+      "sha256": "c9b7e9424f4773c55ce14680a66dfd23ffa7c020cb406eb9089a0ae5653e6ad5",
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "src": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FD_前飞送信.png",
+      "source": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FD_前飞送信.png",
+      "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FD_前飞送信.png",
+      "title": "啾啾 · 01-FD 前飞送信",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.3.2 飞行 · 奶油纸底 · 双翼向后扬，小脚轻轻收起",
+      "line": "信风邮局",
+      "status": "定稿",
+      "bytes": 387636,
+      "sha256": "5aa9c83185514c1e0cd211e81066a8881d2a3aa20c482ec849fd7759e0934f5e",
       "format": "PNG",
       "width": 512,
       "height": 512
@@ -16406,6 +16422,50 @@
       "format": "PNG",
       "width": 512,
       "height": 512
+    },
+    {
+      "src": "品牌/岛民相对身高与群像/00_相对身高与群像规范.md",
+      "source": "品牌/岛民相对身高与群像/00_相对身高与群像规范.md",
+      "master": "品牌/岛民相对身高与群像/00_相对身高与群像规范.md",
+      "title": "啾啾岛 · 相对身高与群像规范",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.3.3 同框站姿、动作与透视",
+      "line": "",
+      "status": "定稿",
+      "bytes": 3627,
+      "sha256": "be415eee2f865a228f9257c1569423d7a7f88d32bca2703f38a1d75ab2471a71",
+      "format": "MD"
+    },
+    {
+      "src": "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png",
+      "source": "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png",
+      "master": "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png",
+      "title": "岛民相对身高 · C 版品牌平衡型",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.3.3 以啾啾为 100 的站姿对照",
+      "line": "",
+      "status": "定稿",
+      "bytes": 2254212,
+      "sha256": "f8dc5f9df7a902080882da0620342893f31c57969155d66eea1936cdba3ab0a1",
+      "format": "PNG",
+      "width": 4260,
+      "height": 1050
+    },
+    {
+      "src": "品牌/岛民相对身高与群像/岛民相对身高_C版.csv",
+      "source": "品牌/岛民相对身高与群像/岛民相对身高_C版.csv",
+      "master": "品牌/岛民相对身高与群像/岛民相对身高_C版.csv",
+      "title": "岛民相对身高 · C 版数据表",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "use": "3.3.3 相对身高、倍数和标准图卡",
+      "line": "",
+      "status": "定稿",
+      "bytes": 1090,
+      "sha256": "fed561bd533cb376eb7c18595bed9f83f18cf0705eade6cb654d2414bfc00654",
+      "format": "CSV"
     }
   ],
   "screens": [
@@ -38055,8 +38115,8 @@
       "height": 320
     },
     "board/board.js": {
-      "bytes": 14887,
-      "sha256": "02e74731dd7d217108f281dc1479eaa6019f60e2565f29b1ce962730d9f00384",
+      "bytes": 16641,
+      "sha256": "045b841e3063207029f5d4817c3a75363fabe83c89761c4345809f3f1ad7e1e1",
       "format": "JS"
     },
     "board/originals/abu-2.png": {
@@ -38722,13 +38782,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 57690,
-      "sha256": "a962dda04e8b9b06280cf2c0b48b321a30ace078feb7e70a8a25c6305265d6cd",
+      "bytes": 61979,
+      "sha256": "f73646b2bcead8107de417b28121d3e0cd20c12bc2864d2e04e2a4badef37011",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2409686,
-      "sha256": "7ded848cdca2c72a293dfef2b6cfd24223c95c8b496c654b845a310aa1eb6eec",
+      "bytes": 2417573,
+      "sha256": "e5cd59b5844972bdb2f69fb0de531827905d0aa061ed1cb066fe9c1337780ae4",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -46073,8 +46133,8 @@
       "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
     },
     "品牌/README.md": {
-      "bytes": 10147,
-      "sha256": "ee995958f69658f96e6bc9a8c454e180ae655b7402c56136d62561510702b670",
+      "bytes": 11191,
+      "sha256": "85450f1cf7ae8ecc37ae78e637d3c220de33f8cc6975108c72b52fd4535be643",
       "format": "MD"
     },
     "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
@@ -46168,9 +46228,9 @@
       "height": 854
     },
     "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md": {
-      "bytes": 19008,
+      "bytes": 19014,
       "format": "MD",
-      "sha256": "abbfcd14867de9cf5bab5250b93f1c9cf435be31b40fbefa016ef68e713b3f7e",
+      "sha256": "90340eed9fc5664841cb667ddbe75f737711ec33f71c3254fa058da870b1e9ca",
       "master": "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md"
     },
     "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf": {
@@ -46458,62 +46518,62 @@
       "use": "头像预览"
     },
     "品牌/岛民表情与经典动作/00_使用与绘制规范.md": {
-      "bytes": 31885,
-      "sha256": "95fd4a321bfcf3dc5de93796631c87fa68d75ec4b6d2a358cac255b5a800add1",
+      "bytes": 32858,
+      "sha256": "cc8ca38fcfaf86eabe80ff16b17d46d667322c9df3ab7d2d38981c9477bdedbf",
       "format": "MD",
       "master": "品牌/岛民表情与经典动作/00_使用与绘制规范.md"
     },
     "品牌/岛民表情与经典动作/04_素材索引.csv": {
-      "bytes": 21395,
-      "sha256": "148329ae0906f85382687ff1614e72b3e796d7aae25c47e599d0fbeff69977d1",
+      "bytes": 21540,
+      "sha256": "200751e4b382a04737b567884f8a5d232d13500ed50a0b21a036f91b25cd230d",
       "format": "CSV",
       "master": "品牌/岛民表情与经典动作/04_素材索引.csv"
     },
     "品牌/岛民表情与经典动作/啾啾岛_3.3.2_岛民表情与经典动作体系.pdf": {
-      "bytes": 12408477,
-      "sha256": "11901e5d8d75c7d4ba8d6e0e1536870e3117d1a34fb0721b5eef304d95f0e062",
+      "bytes": 12364335,
+      "sha256": "d9e751b14bf8d860fa5175d5113b3e3c1eea4311d02ac42978cf67fed8852b58",
       "format": "PDF",
       "master": "品牌/岛民表情与经典动作/啾啾岛_3.3.2_岛民表情与经典动作体系.pdf"
     },
     "品牌/岛民表情与经典动作/01_全岛对照/表情总览.png": {
-      "bytes": 7756827,
-      "sha256": "7481074fca4f2e439ab5248dd8a59b1062b4d1f0c35502ac3f1c6929a228de4f",
+      "bytes": 7760358,
+      "sha256": "399d9f8959b7ae50948adcbdba5b01c1413329d8d1881454c1c07d470731e1eb",
       "format": "PNG",
       "width": 2880,
       "height": 4320,
       "master": "品牌/岛民表情与经典动作/01_全岛对照/表情总览.png"
     },
     "品牌/岛民表情与经典动作/01_全岛对照/动作总览.png": {
-      "bytes": 5617225,
-      "sha256": "4425875e1d829b2e5a998941cd8e7d480edfe3fa8533f978c1cd1c2a1e671f31",
+      "bytes": 5770918,
+      "sha256": "2998a512032a56e98172b4926338fd3e1c5c6f4b710eaa16c79a920030815deb",
       "format": "PNG",
       "width": 2880,
       "height": 4320,
       "master": "品牌/岛民表情与经典动作/01_全岛对照/动作总览.png"
     },
     "品牌/岛民表情与经典动作/01_全岛对照/使用说明.png": {
-      "bytes": 2136863,
-      "sha256": "3826aa2aedff9afae0194b80642da453fc9b40832f1503f994095bb3ba9ac965",
+      "bytes": 2380851,
+      "sha256": "821d9bbb868352e97a6393df6ebcf5e0acf27b48789814a2c15cb37023bd4d11",
       "format": "PNG",
       "width": 2160,
       "height": 3240,
       "master": "品牌/岛民表情与经典动作/01_全岛对照/使用说明.png"
     },
     "品牌/岛民表情与经典动作/02_岛民十二格/01_啾啾.png": {
-      "bytes": 2855290,
-      "sha256": "04211163a4c3853d77e9f0ea83043894be6084b941e6b6663653b74df8f6a332",
+      "bytes": 3048897,
+      "sha256": "d76266a21894795cf03d3ea84f9cc30fa36b2e5e9773a664e4fb3455013fa5e9",
       "format": "PNG",
       "width": 2160,
       "height": 3240,
       "master": "品牌/岛民表情与经典动作/02_岛民十二格/01_啾啾.png"
     },
     "board/art/post-actions-332.webp": {
-      "bytes": 232372,
-      "sha256": "5fcc50a5b34d71d40203bb2d1b90cab283819f4b7e13c14c6fa1a9252ecfb583",
+      "bytes": 209222,
+      "sha256": "67f48b552bf1f8cde14015adb4d099ed3e7377f9379cf48941c01dca326e24a3",
       "format": "WEBP",
       "width": 1144,
       "height": 858,
-      "use": "3.3.2 十二格预览",
+      "use": "3.3.2 啾啾表情、经典与日常动作预览",
       "derivedFrom": "品牌/岛民表情与经典动作/02_岛民十二格/01_啾啾.png",
       "master": "品牌/岛民表情与经典动作/02_岛民十二格/01_啾啾.png"
     },
@@ -46604,14 +46664,6 @@
       "width": 512,
       "height": 512,
       "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-D2_今天逆风.png"
-    },
-    "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-D3_实地考察.png": {
-      "bytes": 378737,
-      "sha256": "2ed72635b743a8f265b0e883d880f260d8c48091663fdbd99dff584c96474ce8",
-      "format": "PNG",
-      "width": 512,
-      "height": 512,
-      "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-D3_实地考察.png"
     },
     "品牌/岛民表情与经典动作/02_岛民十二格/02_阿饱.png": {
       "bytes": 3113427,
@@ -47866,6 +47918,62 @@
       "width": 512,
       "height": 512,
       "master": "品牌/岛民表情与经典动作/03_单图/12_咔哒/12-D3_谁要搬家.png"
+    },
+    "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FB_悬停递信.png": {
+      "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FB_悬停递信.png",
+      "bytes": 420367,
+      "sha256": "c9b7e9424f4773c55ce14680a66dfd23ffa7c020cb406eb9089a0ae5653e6ad5",
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FD_前飞送信.png": {
+      "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FD_前飞送信.png",
+      "bytes": 387636,
+      "sha256": "5aa9c83185514c1e0cd211e81066a8881d2a3aa20c482ec849fd7759e0934f5e",
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "品牌/岛民相对身高与群像/00_相对身高与群像规范.md": {
+      "master": "品牌/岛民相对身高与群像/00_相对身高与群像规范.md",
+      "bytes": 3627,
+      "sha256": "be415eee2f865a228f9257c1569423d7a7f88d32bca2703f38a1d75ab2471a71",
+      "format": "MD"
+    },
+    "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png": {
+      "master": "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png",
+      "bytes": 2254212,
+      "sha256": "f8dc5f9df7a902080882da0620342893f31c57969155d66eea1936cdba3ab0a1",
+      "format": "PNG",
+      "width": 4260,
+      "height": 1050
+    },
+    "品牌/岛民相对身高与群像/岛民相对身高_C版.csv": {
+      "master": "品牌/岛民相对身高与群像/岛民相对身高_C版.csv",
+      "bytes": 1090,
+      "sha256": "fed561bd533cb376eb7c18595bed9f83f18cf0705eade6cb654d2414bfc00654",
+      "format": "CSV"
+    },
+    "board/art/heights-333.webp": {
+      "use": "3.3.3 身高对照预览",
+      "derivedFrom": "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png",
+      "master": "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png",
+      "bytes": 148842,
+      "sha256": "da12a2e46ed2f0d445233158d6ef7413ec96d9131522cb35bb38d0eddaf14b5c",
+      "format": "WEBP",
+      "width": 2130,
+      "height": 525
+    },
+    "board/art/heights-pair-333.webp": {
+      "use": "3.3.3 任意两位岛民站姿对照",
+      "derivedFrom": "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png",
+      "master": "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png",
+      "bytes": 265240,
+      "sha256": "e94b935532b072f6defcc80c7b8d1eeef7656813cbfbca3231304b72cf3c2a6f",
+      "format": "WEBP",
+      "width": 1680,
+      "height": 1260
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217",
@@ -48302,12 +48410,20 @@
             "anchor": "#action-01-D2"
           },
           {
-            "id": "01-D3",
-            "title": "实地考察",
-            "kind": "日常",
-            "src": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-D3_实地考察.png",
-            "background": "透明底",
-            "anchor": "#action-01-D3"
+            "id": "01-FB",
+            "title": "悬停递信",
+            "kind": "飞行",
+            "src": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FB_悬停递信.png",
+            "background": "奶油纸底",
+            "anchor": "#action-01-FB"
+          },
+          {
+            "id": "01-FD",
+            "title": "前飞送信",
+            "kind": "飞行",
+            "src": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-FD_前飞送信.png",
+            "background": "奶油纸底",
+            "anchor": "#action-01-FD"
           }
         ]
       },
@@ -49498,6 +49614,108 @@
             "anchor": "#action-12-D3"
           }
         ]
+      }
+    ],
+    "updated": "2026-12-30",
+    "flightAnchor": "#actions-flight"
+  },
+  "residentHeights": {
+    "chapter": "3.3.3",
+    "anchor": "#brand-heights",
+    "confirmed": "2026-12-30",
+    "scheme": "C",
+    "title": "品牌平衡型",
+    "reference": "post",
+    "unit": 100,
+    "standard": "品牌/岛民相对身高与群像/00_相对身高与群像规范.md",
+    "chart": "品牌/岛民相对身高与群像/啾啾岛_岛民相对身高_C版.png",
+    "index": "品牌/岛民相对身高与群像/岛民相对身高_C版.csv",
+    "preview": "board/art/heights-333.webp",
+    "sprite": "board/art/heights-pair-333.webp",
+    "residents": [
+      {
+        "number": "01",
+        "key": "post",
+        "name": "啾啾",
+        "height": 100,
+        "card": "#character-card-post"
+      },
+      {
+        "number": "02",
+        "key": "food",
+        "name": "阿饱",
+        "height": 120,
+        "card": "#character-card-food"
+      },
+      {
+        "number": "03",
+        "key": "movie",
+        "name": "阿影",
+        "height": 101,
+        "card": "#character-card-movie"
+      },
+      {
+        "number": "04",
+        "key": "money",
+        "name": "小铜板",
+        "height": 112,
+        "card": "#character-card-money"
+      },
+      {
+        "number": "05",
+        "key": "people",
+        "name": "年年",
+        "height": 96,
+        "card": "#character-card-people"
+      },
+      {
+        "number": "06",
+        "key": "notes",
+        "name": "墨墨",
+        "height": 86,
+        "card": "#character-card-notes"
+      },
+      {
+        "number": "07",
+        "key": "health",
+        "name": "呦呦",
+        "height": 132,
+        "card": "#character-card-health"
+      },
+      {
+        "number": "08",
+        "key": "fun",
+        "name": "小卡",
+        "height": 110,
+        "card": "#character-card-fun"
+      },
+      {
+        "number": "09",
+        "key": "vault",
+        "name": "松松",
+        "height": 92,
+        "card": "#character-card-vault"
+      },
+      {
+        "number": "10",
+        "key": "cycles",
+        "name": "笃笃",
+        "height": 98,
+        "card": "#character-card-cycles"
+      },
+      {
+        "number": "11",
+        "key": "someday",
+        "name": "阿兜",
+        "height": 130,
+        "card": "#character-card-someday"
+      },
+      {
+        "number": "12",
+        "key": "belongings",
+        "name": "咔哒",
+        "height": 82,
+        "card": "#character-card-belongings"
       }
     ]
   }

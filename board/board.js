@@ -129,7 +129,7 @@ function display(){
   viewer.dataset.micro=a.dataset.micro||'';
   large.src=a.getAttribute('href');
   large.style.backgroundColor=a.dataset.set==='actions'?'#FDF9F0':'';
-  const title=(a.classList.contains('ja-large')?(a.closest('.ja-story')?.querySelector('h3')?.textContent||'')+a.textContent:'') || a.querySelector('img')?.alt || a.closest('.art')?.querySelector('h5')?.textContent || '初见卡';
+  const title=(a.closest('#brand-heights')?'岛民相对身高 · C 版':'') || (a.classList.contains('ja-large')?(a.closest('.ja-story')?.querySelector('h3')?.textContent||'')+a.textContent:'') || a.querySelector('img')?.alt || a.closest('.art')?.querySelector('h5')?.textContent || '初见卡';
   large.alt=title;one('#caption').textContent=a.dataset.set==='actions'?title+' · '+a.closest('figure').querySelector('p').textContent:title+' · '+large.getAttribute('src').split('/').pop().split('?')[0];
   one('#counter').textContent=(index+1)+' / '+gallery.length;
   viewer.classList.remove('zoomed');one('#zoom').setAttribute('aria-pressed','false');
@@ -238,6 +238,10 @@ function startActions(){
    show(q('.ja-people'),viaPerson);
    show(q('.ja-slots'),viaSlot);
    show(q('.ja-collection'),mode!=='rules'||find);
+   const flight=q('#actions-flight');
+   show(flight,find||(viaPerson&&resident==='01'));
+   flight.classList.toggle('jf-search',find);
+   show(q('.jf-note'),!find);
    show(q('.ja-rules'),mode==='rules'||find);
    for(const b of modes)pressed(b,b.dataset.mode===mode);
    for(const b of names)pressed(b,b.dataset.person===resident);
@@ -255,7 +259,7 @@ function startActions(){
    const st=q('.ja-same');
    show(st,viaSlot);if(viaSlot)st.querySelector('h3').textContent=key+'　'+slots.find(s=>s.dataset.slot===key).innerText.replace(key,'').trim();
    const mini=q('.ja-current');
-   mini.textContent=viaPerson?names.find(x=>x.dataset.person===resident).dataset.name+' · 十二格':viaSlot?'全岛对照 · '+key:find?'搜索结果':'绘制与使用规范';
+   mini.textContent=viaPerson?names.find(x=>x.dataset.person===resident).dataset.name+(resident==='01'?' · 十三格':' · 十二格'):viaSlot?'全岛对照 · '+key:find?'搜索结果':'绘制与使用规范';
  }
  function update(m,n,k,link=true){
    mode=m;resident=n;key=k;view();
@@ -274,9 +278,10 @@ function startActions(){
   if(hash==='actions-guide')update('rules',resident,key,false);
   else if(d.dataset.person)update('people',d.dataset.person,key,false);
   else if(d.dataset.slot)update('slots',resident,d.dataset.slot,false);
-  else if(d.classList.contains('ja-item'))update('people',d.dataset.number,d.dataset.act,false);
-  else if(hash==='brand-actions')update('people','01',key,false);
-  if(d.classList.contains('ja-item'))d.scrollIntoView({block:'center'});
+  else if(d.classList.contains('ja-item'))update('people',d.dataset.number,d.dataset.act.startsWith('F')?'E1':d.dataset.act,false);
+  else if(hash==='brand-actions'||hash==='actions-flight')update('people','01',key,false);
+  if(hash==='actions-flight')d.scrollIntoView({block:'center'});
+  else if(d.classList.contains('ja-item'))d.scrollIntoView({block:'center'});
   else if(hash.startsWith('actions-')||hash==='brand-actions')root.scrollIntoView();
  }
  root.addEventListener('click',ev=>{
@@ -288,3 +293,34 @@ function startActions(){
  view();follow();
 }
 startActions();
+
+// 3.3.3 · 两位岛民共享一条脚底线，站高由同一张比例图决定。
+function startHeights(){
+ const root=one('#brand-heights');
+ if(!root)return;
+ const picks=all('.jh-picks select',root), figures=all('.jh-illustration a',root);
+ function compare(){
+   const [a,b]=picks.map(p=>p.selectedOptions[0]);
+   if(a.value===b.value){
+     picks[1].selectedIndex=a.index===0?1:0;
+     return compare();
+   }
+   for(const [i,el] of picks.entries()){
+     const opt=el.selectedOptions[0],other=picks[1-i].value;
+     for(const o of el.options)o.disabled=o.value===other;
+     const link=figures[i],pic=link.querySelector('img');
+     link.href='#character-card-'+opt.value;
+     link.setAttribute('aria-label','打开'+opt.dataset.name+'的标准图卡');
+     pic.style.left=-100*(opt.index%4)+'%';
+     pic.style.top=-100*Math.floor(opt.index/4)+'%';
+   }
+   const [hi,lo]=+a.dataset.height>+b.dataset.height?[a,b]:[b,a];
+   const delta=+hi.dataset.height- +lo.dataset.height,rate=100*delta/+lo.dataset.height;
+   const rounded=Number(rate.toFixed(1));
+   const prefix=Math.abs(rate-rounded)<0.00001?'':'约 ';
+   root.querySelector('.jh-diff').textContent=delta===0?'两位岛民一样高':hi.dataset.name+'比'+lo.dataset.name+'高'+prefix+rounded+'%';
+ }
+ for(const p of picks)p.addEventListener('change',compare);
+ compare();
+}
+startHeights();
