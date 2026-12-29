@@ -2,7 +2,7 @@
 const all=(s,root=document)=>Array.from(root.querySelectorAll(s));
 const one=s=>document.querySelector(s);
 const articles=all('article'), search=one('.search input'), gaps=one('#gaps'), menu=one('#menu');
-let tab='houses', width='440', state='全部';
+let tab='houses', width='390', state='全部';
 const text=s=>(s||'').toLowerCase().trim();
 const brandCopy=one('#brand-copy .unit');
 const brandPanels=all('#brand [data-brand-panel]');
@@ -30,7 +30,9 @@ function filter(auto=false){
   const counts={};
   one('#brand-actions')?.dispatchEvent(new Event('apply-search'));
   for(const el of units){
-    let hit=matches(terms.get(el),words);
+    const area=el.closest('article')?.id;
+    const separate=area==='reserve'||area==='review';
+    let hit=(!separate||tab===area) && matches(terms.get(el),words);
     if(el.classList.contains('scene')){
       let visible=false;
       for(const shot of all('.shot',el)){
@@ -59,8 +61,8 @@ function filter(auto=false){
     node.hidden=!all('.unit:not([hidden])',node).some(el=>!el.closest('.house[hidden]'));
   }
   for(const a of articles)counts[a.id]=all('.unit:not([hidden])',a).filter(el=>!el.closest('.house[hidden]')).length;
-  if(auto && words.length && !counts[tab]){
-    const target=articles.find(a=>counts[a.id]);
+  if(auto && !['reserve','review'].includes(tab) && words.length && !counts[tab]){
+    const target=articles.find(a=>!['reserve','review'].includes(a.id)&&counts[a.id]);
     if(target){tab=target.id;history.replaceState(null,'','#'+tab)}
   }
   for(const a of articles)a.hidden=a.id!==tab;
@@ -90,14 +92,18 @@ function filter(auto=false){
 function navigate(){
   if(location.hash==='#public-0')history.replaceState(null,'','#brand');
   const target=document.getElementById(location.hash.slice(1));
+  const lastTab=tab;
   tab=target?.closest('article')?.id || 'houses';
+  if(tab!==lastTab&&[lastTab,tab].some(x=>x==='reserve'||x==='review'))search.value='';
+  search.placeholder=tab==='reserve'?'只查备用素材':tab==='review'?'只查待核':'搜索品牌、建筑、岛民或页面';
+  if(tab==='atlas'&&target.id!=='atlas'&&target.hidden)state='全部';
   if(tab==='brand')activeBrand=target?.closest('[data-brand-panel]')||brandPanels[0];
   if(tab==='brand'||target?.classList.contains('art')){
     search.value='';
     if(target.closest('.house')?.dataset.gap==='0')gaps.checked=false;
   }
   drawer(false);filter();
-  if(target?.closest('details'))target.closest('details').open=true;
+  for(let d=target?.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;
   if(target && !target.matches('article,[data-brand-panel]'))target.scrollIntoView();
   else window.scrollTo(0,0);
 }
@@ -324,3 +330,12 @@ function startHeights(){
  compare();
 }
 startHeights();
+
+const springPanel=one('#theme-spring');
+const springButtons=all('[data-spring-sky]',springPanel);
+springButtons.forEach((b,i)=>b.addEventListener('click',()=>{
+  springButtons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  springPanel.querySelector('.th-sky').src=b.dataset.springSky;
+  springPanel.querySelector('.th-street strong').textContent=['早上好','中午好','下午好','晚上好','夜深了'][i]+'，岛主';
+  springPanel.querySelector('.th-street').classList.toggle('th-night',i>=3);
+}));
