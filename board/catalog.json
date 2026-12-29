@@ -13500,8 +13500,8 @@
       "line": "每位岛民都替岛主保管一部分生活，也有一本只属于自己的手帐。",
       "status": "定稿",
       "master": "品牌/啾啾岛_岛民角色设定体系_确认版.md",
-      "bytes": 96189,
-      "sha256": "eec9a4cb6f62ba5e3c6bae3a885d1c7d5678f391e6489a485ffdd00796cfb06c",
+      "bytes": 96732,
+      "sha256": "2c445fbd8b6ffa55b00821af48d1609e8812df19ace0385c218e0920ddbb0a24",
       "format": "MD"
     }
   ],
@@ -35824,8 +35824,8 @@
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2177772,
-      "sha256": "65417526400cc60eac269a5310bae66d341a7b4815e64930cbf7a61dd3ed755f",
+      "bytes": 2179071,
+      "sha256": "d79bd4aa075e8fc81fa0f13ae135d9403f768683f8336a83bfaf2c860c751a62",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -43246,9 +43246,23 @@
       "format": "MD"
     },
     "品牌/啾啾岛_岛民角色设定体系_确认版.md": {
-      "bytes": 96189,
-      "sha256": "eec9a4cb6f62ba5e3c6bae3a885d1c7d5678f391e6489a485ffdd00796cfb06c",
+      "bytes": 96732,
+      "sha256": "2c445fbd8b6ffa55b00821af48d1609e8812df19ace0385c218e0920ddbb0a24",
       "format": "MD"
+    },
+    "board/art/kada-acorn-avatar.webp": {
+      "bytes": 20752,
+      "sha256": "835a1d905a4fd267e220b5a061db0d531cc1319d5e5b9461e1ae899540eb6928",
+      "format": "WEBP",
+      "width": 250,
+      "height": 250
+    },
+    "board/art/kada-acorn-detail.webp": {
+      "bytes": 103280,
+      "sha256": "d6feb20df05fbcf94c89df200c000daa94188be1c95f90c28e90043601ec230e",
+      "format": "WEBP",
+      "width": 480,
+      "height": 854
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217",
