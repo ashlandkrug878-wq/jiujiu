@@ -35,7 +35,7 @@ function filter(auto=false){
       for(const shot of all('.shot',el)){
         const within=matches(terms.get(el)+' '+text(shot.dataset.search),words);
         shot.hidden=!within || (width!=='both' && shot.dataset.width!==width) || (state!=='全部' && !shot.dataset.state.split(' ').includes(state));
-        visible ||= !shot.hidden;
+        visible = visible || !shot.hidden;
       }
       hit=visible;
     }
@@ -128,7 +128,7 @@ function display(){
   viewer.dataset.micro=a.dataset.micro||'';
   large.src=a.getAttribute('href');
   const title=a.querySelector('img')?.alt || a.closest('.art')?.querySelector('h5')?.textContent || '初见卡';
-  large.alt=title;one('#caption').textContent=title+' · '+large.getAttribute('src').split('/').pop();
+  large.alt=title;one('#caption').textContent=title+' · '+large.getAttribute('src').split('/').pop().split('?')[0];
   one('#counter').textContent=(index+1)+' / '+gallery.length;
   viewer.classList.remove('zoomed');one('#zoom').setAttribute('aria-pressed','false');
 }
@@ -137,8 +137,8 @@ document.addEventListener('click',async ev=>{
   const a=ev.target.closest('a[data-light]');
   if(a && !ev.metaKey && !ev.ctrlKey){
     ev.preventDefault();
-    const local=a.closest('table') || a.closest('article');
-    const links=all(local.matches('table')?'a[data-light]':'a.picture',local).filter(el=>el.checkVisibility ? el.checkVisibility() : el.getClientRects().length>0);
+    const local=a.closest('[data-set]') ? a.closest('#ac-gallery') : (a.closest('table') || a.closest('article'));
+    const links=all(a.dataset.set ? 'a[data-set="'+a.dataset.set+'"]' : (local.matches('table')?'a[data-light]':'a.picture:not([data-set])'),local).filter(el=>el.checkVisibility ? el.checkVisibility() : el.getClientRects().length>0);
     gallery=[...new Map([...links,a].map(el=>[el.getAttribute('href'),el])).values()];
     index=gallery.findIndex(el=>el.getAttribute('href')===a.getAttribute('href'));
     display();viewer.showModal();return;
@@ -146,7 +146,7 @@ document.addEventListener('click',async ev=>{
   const copyButton=ev.target.closest('#brand [data-copy-id]');
   if(copyButton){
     const key=copyButton.dataset.copyId;
-    copyButton.dataset.label ??= copyButton.textContent;
+    if(copyButton.dataset.label == null)copyButton.dataset.label = copyButton.textContent;
     const nodes=key==='core'?all('[data-core]',brandCopy):[document.getElementById(key)];
     const value=nodes.map(el=>el.textContent).join('\n');
     let ok=false;
@@ -203,3 +203,20 @@ new ResizeObserver(sizeMast).observe(one('.mast'));
 navigate();
 
 new ResizeObserver(([entry])=>{if(entry.target.offsetHeight)document.documentElement.style.setProperty('--filters',entry.target.offsetHeight+'px')}).observe(one('.filters'));
+
+// The card and portrait reviews each have their own sequence in the lightbox.
+const cardFaces=one('#ac-faces');
+if(cardFaces){
+  const bg=one('#ac-bg'),size=one('#ac-size'),round=one('#ac-round');
+  function updateFaces(){
+    const custom = size.value!=='auto';
+    cardFaces.classList.toggle('compact',custom);
+    cardFaces.classList.toggle('round',round.checked);
+    if(custom)cardFaces.style.setProperty('--face',size.value+'px');
+    else cardFaces.style.removeProperty('--face');
+    const tones={paper:'#F7F0E2',white:'#fff',forest:'#1F5044',alpha:'repeating-conic-gradient(#e3e0da 0% 25%, #fff 25% 50%) 50%/16px 16px'};
+    cardFaces.style.setProperty('--face-bg',tones[bg.value]);
+  }
+  for(const field of [bg,size,round])field.addEventListener('change',updateFaces);
+  updateFaces();
+}

@@ -5379,19 +5379,21 @@
       "height": 540
     },
     {
-      "bytes": 2646704,
-      "sha256": "351b25f624ba17af8f3697d9eb040dbd280cbe3723710192ba2746e3437d7471",
+      "bytes": 2680831,
+      "sha256": "06bf182781d58bfcce07b5c52ff6b8e05585716853bbca5869b28fb5eab524c9",
       "format": "PNG",
       "width": 2896,
       "height": 2172,
       "master": "board/originals/post-card.png",
-      "title": "角色图卡",
+      "title": "01 啾啾 · 标准角色图卡",
       "src": "board/originals/post-card.png",
       "preview": "board/art/post-card-proof.webp",
-      "source": "tools/asset-board/originals/post-card.png",
-      "use": "动物出图参考",
-      "line": "",
-      "status": "定稿"
+      "source": "board/originals/post-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "信风邮局",
+      "status": "定稿",
+      "category": "品牌",
+      "group": "IP与美术体系"
     },
     {
       "bytes": 603810,
@@ -5571,49 +5573,55 @@
       "status": "定稿"
     },
     {
-      "bytes": 2549138,
-      "sha256": "3ae77665a793eed1843e77716747ee0b7ae6bc419dbbfe3064ed066e501adb06",
+      "bytes": 3776226,
+      "sha256": "73bda8a266f9321fbbe5054eb50eaf71095bbfbb42253ba0ad0f06c4f11edec8",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/food-card.png",
-      "title": "角色图卡",
+      "title": "02 阿饱 · 标准角色图卡",
       "src": "board/originals/food-card.png",
       "preview": "board/art/food-card-proof.webp",
-      "source": "tools/asset-board/originals/food-card.png",
-      "use": "动物出图参考",
-      "line": "",
-      "status": "定稿"
+      "source": "board/originals/food-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "海边饭馆",
+      "status": "定稿",
+      "category": "品牌",
+      "group": "IP与美术体系"
     },
     {
-      "bytes": 2255516,
-      "sha256": "877e316591992a5167212f18622fb77d12d23d01fca0073fd3a271146e01c173",
+      "bytes": 4221556,
+      "sha256": "7e69f04645bf24d3e26c3fb054cf45420602a08669edfc99a02424cf58bbdac7",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/movie-card.png",
-      "title": "角色图卡",
+      "title": "03 阿影 · 标准角色图卡",
       "src": "board/originals/movie-card.png",
       "preview": "board/art/movie-card-proof.webp",
-      "source": "tools/asset-board/originals/movie-card.png",
-      "use": "动物出图参考",
-      "line": "",
-      "status": "定稿"
+      "source": "board/originals/movie-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "晚风剧场",
+      "status": "定稿",
+      "category": "品牌",
+      "group": "IP与美术体系"
     },
     {
-      "bytes": 2372703,
-      "sha256": "ae0a2f6797465edd9ff81d48240ef8da0b328529542a43dbd6c76919971a345d",
+      "bytes": 3561047,
+      "sha256": "580616073023fb6fbc6b01f2935a8bd270c8fc8429420ab2d3d26b422bde84e6",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/money-card.png",
-      "title": "角色图卡",
+      "title": "04 小铜板 · 标准角色图卡",
       "src": "board/originals/money-card.png",
       "preview": "board/art/money-card-proof.webp",
-      "source": "tools/asset-board/originals/money-card.png",
-      "use": "动物出图参考",
-      "line": "",
-      "status": "定稿"
+      "source": "board/originals/money-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "铜板账房",
+      "status": "定稿",
+      "category": "品牌",
+      "group": "IP与美术体系"
     },
     {
       "bytes": 2334856,
@@ -5622,13 +5630,13 @@
       "width": 1448,
       "height": 1086,
       "master": "board/originals/abu-card.png",
-      "title": "角色图卡",
+      "title": "阿卜 · 旧版角色图卡",
       "src": "board/originals/abu-card.png",
       "preview": "board/art/abu-card-proof.webp",
       "source": "tools/asset-board/originals/abu-card.png",
       "use": "动物出图参考",
       "line": "",
-      "status": "定稿"
+      "status": "旧版留档"
     },
     {
       "bytes": 2511517,
@@ -5636,89 +5644,99 @@
       "format": "PNG",
       "width": 1448,
       "height": 1086,
-      "master": "board/originals/notes-card.png",
-      "title": "角色图卡",
-      "src": "board/originals/notes-card.png",
-      "preview": "board/art/notes-card-proof.webp",
-      "source": "tools/asset-board/originals/notes-card.png",
+      "master": "board/originals/archive/notes-card.png",
+      "title": "阿鼠 · 旧版角色图卡",
+      "src": "board/originals/archive/notes-card.png",
+      "preview": "board/art/archive/notes-card-proof.webp",
+      "source": "board/originals/archive/notes-card.png",
       "use": "动物出图参考",
-      "line": "",
-      "status": "定稿"
+      "line": "旧版记事小亭",
+      "status": "旧版留档"
     },
     {
-      "bytes": 2312281,
-      "sha256": "e4c77ac388bef5d0f3d0d2119a83fe49d48f3a1048a70a5d750ba3cab6a5ddce",
+      "bytes": 2864954,
+      "sha256": "95050a80dbf4c792b63539276099289440223513e90a1e4971f92077cc54c5c2",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/health-card.png",
-      "title": "角色图卡",
+      "title": "07 呦呦 · 标准角色图卡",
       "src": "board/originals/health-card.png",
       "preview": "board/art/health-card-proof.webp",
-      "source": "tools/asset-board/originals/health-card.png",
-      "use": "动物出图参考",
-      "line": "",
-      "status": "待定"
+      "source": "board/originals/health-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "元气氧吧",
+      "status": "定稿",
+      "category": "品牌",
+      "group": "IP与美术体系"
     },
     {
-      "bytes": 2132561,
-      "sha256": "2e12a9b9aed4b84f4475a31b605997fce6ac63da18a96d57e6b9824a3cb32ac9",
+      "bytes": 3754322,
+      "sha256": "5eb35bd609c91b877d55c9742e9e2805faa6b2037fce4f01a8d76ad7912b26e3",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/fun-card.png",
-      "title": "角色图卡",
+      "title": "08 小卡 · 标准角色图卡",
       "src": "board/originals/fun-card.png",
       "preview": "board/art/fun-card-proof.webp",
-      "source": "tools/asset-board/originals/fun-card.png",
-      "use": "动物出图参考",
-      "line": "",
-      "status": "定稿"
+      "source": "board/originals/fun-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "温泉旅舍",
+      "status": "定稿",
+      "category": "品牌",
+      "group": "IP与美术体系"
     },
     {
-      "bytes": 2456143,
-      "sha256": "f11dd124478db0db0b3abb13ef564679ddfaba9b5743abddc7495bc37a00a6d6",
+      "bytes": 3925744,
+      "sha256": "87d1f04f2b8e8af9a52237e3bd376918c2f283cfbf59c963f6dbaaf31d6c6da3",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/vault-card.png",
-      "title": "角色图卡",
+      "title": "09 松松 · 标准角色图卡",
       "src": "board/originals/vault-card.png",
       "preview": "board/art/vault-card-proof.webp",
-      "source": "tools/asset-board/originals/vault-card.png",
-      "use": "动物出图参考",
-      "line": "",
-      "status": "定稿"
+      "source": "board/originals/vault-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "松林树洞",
+      "status": "定稿",
+      "category": "品牌",
+      "group": "IP与美术体系"
     },
     {
-      "bytes": 2494354,
-      "sha256": "05a41165e1484173d269cd7ec677bb65a5d255d75b33f37e00841efb19205906",
+      "bytes": 3594270,
+      "sha256": "badae48abd39954fb28571fef4d2a602e9db27ef8dae13ba2581470952d3ae81",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/cycles-card.png",
-      "title": "角色图卡",
+      "title": "10 笃笃 · 标准角色图卡",
       "src": "board/originals/cycles-card.png",
       "preview": "board/art/cycles-card-proof.webp",
-      "source": "tools/asset-board/originals/cycles-card.png",
-      "use": "动物出图参考",
-      "line": "",
-      "status": "定稿"
+      "source": "board/originals/cycles-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "滴答钟楼",
+      "status": "定稿",
+      "category": "品牌",
+      "group": "IP与美术体系"
     },
     {
-      "bytes": 2273626,
-      "sha256": "50df7d13419f3410779209a7a1167f6162260018dbdb9af43ec288fec7c0ff5d",
+      "bytes": 2608600,
+      "sha256": "2f04dda37e4f6c8f1a80975b2102b0f0e1ae99e0ee612e504f66b99455e177e7",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/someday-card.png",
-      "title": "角色图卡",
+      "title": "11 阿兜 · 标准角色图卡",
       "src": "board/originals/someday-card.png",
       "preview": "board/art/someday-card-proof.webp",
-      "source": "tools/asset-board/originals/someday-card.png",
-      "use": "动物出图参考",
-      "line": "",
-      "status": "定稿"
+      "source": "board/originals/someday-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "守望灯塔",
+      "status": "定稿",
+      "category": "品牌",
+      "group": "IP与美术体系"
     },
     {
       "title": "北美洲",
@@ -13500,9 +13518,308 @@
       "line": "每位岛民都替岛主保管一部分生活，也有一本只属于自己的手帐。",
       "status": "定稿",
       "master": "品牌/啾啾岛_岛民角色设定体系_确认版.md",
-      "bytes": 96732,
-      "sha256": "2c445fbd8b6ffa55b00821af48d1609e8812df19ace0385c218e0920ddbb0a24",
+      "bytes": 101208,
+      "sha256": "46464d8707dadc9f030bd6d953202e3fe16017a83aecb0c14ca98dc50145e9df",
       "format": "MD"
+    },
+    {
+      "title": "啾啾岛 · 角色标准图卡与头像规范",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md",
+      "source": "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md",
+      "use": "3.3.1 图卡、配饰、招牌动作、数字参考色与透明头像。",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md",
+      "bytes": 18653,
+      "format": "MD",
+      "sha256": "cbc331be576cda5fa18406a8e525135463319b5870d7ce8199e2612bebddc5ff"
+    },
+    {
+      "title": "十二位岛民图卡与头像合册",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf",
+      "source": "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf",
+      "use": "3.3.1 全员与逐位对照",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf",
+      "bytes": 7347497,
+      "format": "PDF",
+      "sha256": "b8bd4a2c35e4557b61e10dfdb26efd962f6e3b4e379ad3c7ab9f3cfb77707d2f"
+    },
+    {
+      "title": "十二位岛民造型与头像总览",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "品牌/岛民图卡/啾啾岛_十二位岛民造型与头像总览.png",
+      "source": "品牌/岛民图卡/啾啾岛_十二位岛民造型与头像总览.png",
+      "use": "3.3.1 角色立绘与头像并排预览",
+      "line": "",
+      "status": "定稿",
+      "master": "品牌/岛民图卡/啾啾岛_十二位岛民造型与头像总览.png",
+      "bytes": 6522262,
+      "format": "PNG",
+      "sha256": "e1b17027d08b4dea05f42740ff2888f5c59f03d88d86aa07b69eef07d7cffb42",
+      "width": 3180,
+      "height": 3114
+    },
+    {
+      "title": "01 啾啾 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/post-avatar.png",
+      "source": "board/originals/v33/post-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "信风邮局",
+      "status": "定稿",
+      "master": "board/originals/v33/post-avatar.png",
+      "preview": "board/art/post-avatar-v33.webp",
+      "bytes": 351253,
+      "format": "PNG",
+      "sha256": "34ec438d8adb29cd8a85f6a4e57a3eabd1f09faa0461616fae3fdc117a54c852",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "02 阿饱 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/food-avatar.png",
+      "source": "board/originals/v33/food-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "海边饭馆",
+      "status": "定稿",
+      "master": "board/originals/v33/food-avatar.png",
+      "preview": "board/art/food-avatar-v33.webp",
+      "bytes": 376706,
+      "format": "PNG",
+      "sha256": "e19054a358d91b9aca293f10f8dce0454d911dca57a7b93beba7ba862f6b4fa5",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "03 阿影 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/movie-avatar.png",
+      "source": "board/originals/v33/movie-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "晚风剧场",
+      "status": "定稿",
+      "master": "board/originals/v33/movie-avatar.png",
+      "preview": "board/art/movie-avatar-v33.webp",
+      "bytes": 354526,
+      "format": "PNG",
+      "sha256": "136e905489484526631e3d42aa06fb3b1e635065a52c0e20d27d6ec7633e6791",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "04 小铜板 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/money-avatar.png",
+      "source": "board/originals/v33/money-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "铜板账房",
+      "status": "定稿",
+      "master": "board/originals/v33/money-avatar.png",
+      "preview": "board/art/money-avatar-v33.webp",
+      "bytes": 344588,
+      "format": "PNG",
+      "sha256": "5a5728e59bdbb3e8d6f1a4267e9279af77bbc856d272245d2b22993766665561",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "05 年年 · 标准角色图卡",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/people-card.png",
+      "source": "board/originals/people-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "暖阳小院",
+      "status": "定稿",
+      "master": "board/originals/people-card.png",
+      "preview": "board/art/people-card-proof.webp",
+      "bytes": 3730449,
+      "format": "PNG",
+      "sha256": "00fae6c6fa10c6d7e70ff26c7a49661ccf7b0e629aa815579c616cb83a8a1250",
+      "width": 2896,
+      "height": 2172
+    },
+    {
+      "title": "05 年年 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/people-avatar.png",
+      "source": "board/originals/v33/people-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "暖阳小院",
+      "status": "定稿",
+      "master": "board/originals/v33/people-avatar.png",
+      "preview": "board/art/people-avatar-v33.webp",
+      "bytes": 362870,
+      "format": "PNG",
+      "sha256": "fd8b91d0622a60b9240c1e71280f427c55da212b328dd748c6ad4733e38a5fdc",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "06 墨墨 · 标准角色图卡",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/notes-card.png",
+      "source": "board/originals/notes-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "林间书房",
+      "status": "定稿",
+      "master": "board/originals/notes-card.png",
+      "preview": "board/art/notes-card-proof.webp",
+      "bytes": 3789811,
+      "format": "PNG",
+      "sha256": "c80dffa3b48e0044a951e9c0a503184559f8af03692407e25bede4793cb338cb",
+      "width": 2896,
+      "height": 2172
+    },
+    {
+      "title": "06 墨墨 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/notes-avatar.png",
+      "source": "board/originals/v33/notes-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "林间书房",
+      "status": "定稿",
+      "master": "board/originals/v33/notes-avatar.png",
+      "preview": "board/art/notes-avatar-v33.webp",
+      "bytes": 346195,
+      "format": "PNG",
+      "sha256": "1cb9a45dbcf4fbd11bc1308f49f6ddc2c454974529239d97c8b3fc474104f093",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "07 呦呦 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/health-avatar.png",
+      "source": "board/originals/v33/health-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "元气氧吧",
+      "status": "定稿",
+      "master": "board/originals/v33/health-avatar.png",
+      "preview": "board/art/health-avatar-v33.webp",
+      "bytes": 368496,
+      "format": "PNG",
+      "sha256": "ae8405b3ce74a5a7a30f3f5d669262178a3cae1e38d45f0acbdef396b8e3c9c0",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "08 小卡 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/fun-avatar.png",
+      "source": "board/originals/v33/fun-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "温泉旅舍",
+      "status": "定稿",
+      "master": "board/originals/v33/fun-avatar.png",
+      "preview": "board/art/fun-avatar-v33.webp",
+      "bytes": 348811,
+      "format": "PNG",
+      "sha256": "8988f1ebc965f181046e9064a57ce0a7bf5d33b5984e2a711080308385ffcec7",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "09 松松 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/vault-avatar.png",
+      "source": "board/originals/v33/vault-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "松林树洞",
+      "status": "定稿",
+      "master": "board/originals/v33/vault-avatar.png",
+      "preview": "board/art/vault-avatar-v33.webp",
+      "bytes": 369264,
+      "format": "PNG",
+      "sha256": "4db4243a46ce2e31ef426e6b4846f828d020ddd6e595dc48d8eb56f5ba0151db",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "10 笃笃 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/cycles-avatar.png",
+      "source": "board/originals/v33/cycles-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "滴答钟楼",
+      "status": "定稿",
+      "master": "board/originals/v33/cycles-avatar.png",
+      "preview": "board/art/cycles-avatar-v33.webp",
+      "bytes": 354109,
+      "format": "PNG",
+      "sha256": "47340e86962f29097ac31d2027dcd8c7df0fbbb11c82a6116414b0980878c3eb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "11 阿兜 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/someday-avatar.png",
+      "source": "board/originals/v33/someday-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "守望灯塔",
+      "status": "定稿",
+      "master": "board/originals/v33/someday-avatar.png",
+      "preview": "board/art/someday-avatar-v33.webp",
+      "bytes": 356345,
+      "format": "PNG",
+      "sha256": "c9c258a08f1cae6e569b2e3fd8997bafc6aa63a8bfc8c3ec2ef30b89f18ba204",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "title": "12 咔哒 · 标准角色图卡",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/belongings-card.png",
+      "source": "board/originals/belongings-card.png",
+      "use": "3.3.1 角色造型与动作参考",
+      "line": "橡果小仓",
+      "status": "定稿",
+      "master": "board/originals/belongings-card.png",
+      "preview": "board/art/belongings-card-proof.webp",
+      "bytes": 3012187,
+      "format": "PNG",
+      "sha256": "a6c738f1ec04d974860fae8473e751e2c023aca48a591de3d397af68a26aa9ed",
+      "width": 2896,
+      "height": 2172
+    },
+    {
+      "title": "12 咔哒 · 透明头像",
+      "category": "品牌",
+      "group": "IP与美术体系",
+      "src": "board/originals/v33/belongings-avatar.png",
+      "source": "board/originals/v33/belongings-avatar.png",
+      "use": "3.3.1 名册、回执与角色详情",
+      "line": "橡果小仓",
+      "status": "定稿",
+      "master": "board/originals/v33/belongings-avatar.png",
+      "preview": "board/art/belongings-avatar-v33.webp",
+      "bytes": 352852,
+      "format": "PNG",
+      "sha256": "f70792f9c69d33ee806eabd1cc0f5d63e9b403713cfeb989ea1163bd5924f23f",
+      "width": 512,
+      "height": 512
     }
   ],
   "screens": [
@@ -35152,8 +35469,8 @@
       "height": 320
     },
     "board/board.js": {
-      "bytes": 10125,
-      "sha256": "db0ef46b35d3ab8d684d5a992b3fd7031277d427a98bc39ca7fab3020139df6c",
+      "bytes": 11107,
+      "sha256": "5571b5583fde98d81a75eea375dacc5991af01558191825cc567fb01bba3755a",
       "format": "JS"
     },
     "board/originals/abu-2.png": {
@@ -35819,13 +36136,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 43935,
-      "sha256": "d06fd77f7a92f19232a55595e75f266e9beb281c92b533490d6a70254e8a3199",
+      "bytes": 50137,
+      "sha256": "5d9bb9acfb485129c4536ba4f0e4e620baf519cdff4942074501d1111deef646",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2179071,
-      "sha256": "d79bd4aa075e8fc81fa0f13ae135d9403f768683f8336a83bfaf2c860c751a62",
+      "bytes": 2244701,
+      "sha256": "205d1b044648f83b369bd20128c67f4c22d95a231777a8d9088dabd4e85df2f6",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -38827,76 +39144,76 @@
       "master": "board/originals/onboard-post-jj.png"
     },
     "board/originals/post-card.png": {
-      "bytes": 2646704,
-      "sha256": "351b25f624ba17af8f3697d9eb040dbd280cbe3723710192ba2746e3437d7471",
+      "bytes": 2680831,
+      "sha256": "06bf182781d58bfcce07b5c52ff6b8e05585716853bbca5869b28fb5eab524c9",
       "format": "PNG",
       "width": 2896,
       "height": 2172,
       "master": "board/originals/post-card.png"
     },
     "board/art/post-card-proof.webp": {
-      "bytes": 19880,
-      "sha256": "edc7b854ca07dbf6a38e71652a6dc8e06615757bbdd46c04e7e40c55fd868854",
+      "bytes": 58038,
+      "sha256": "efc0a1557a3354e053d03166653f73108fa733db9a4f375df28587b08496d3c3",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/post-card.png",
       "derivedFrom": "board/originals/post-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "board/originals/food-card.png": {
-      "bytes": 2549138,
-      "sha256": "3ae77665a793eed1843e77716747ee0b7ae6bc419dbbfe3064ed066e501adb06",
+      "bytes": 3776226,
+      "sha256": "73bda8a266f9321fbbe5054eb50eaf71095bbfbb42253ba0ad0f06c4f11edec8",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/food-card.png"
     },
     "board/art/food-card-proof.webp": {
-      "bytes": 31008,
-      "sha256": "0b8704c6902c58008356a77f9035e924affae8681ac0df6a55eb0ac855d3d25f",
+      "bytes": 74714,
+      "sha256": "439604104fb51e28959d9002711762f62f05f18a290745d0bd0919843ae58046",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/food-card.png",
       "derivedFrom": "board/originals/food-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "board/originals/movie-card.png": {
-      "bytes": 2255516,
-      "sha256": "877e316591992a5167212f18622fb77d12d23d01fca0073fd3a271146e01c173",
+      "bytes": 4221556,
+      "sha256": "7e69f04645bf24d3e26c3fb054cf45420602a08669edfc99a02424cf58bbdac7",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/movie-card.png"
     },
     "board/art/movie-card-proof.webp": {
-      "bytes": 31462,
-      "sha256": "a7fade53d0b27c87c850e00c20ba70fa5b62fed56693f12340195f9c3e5cac32",
+      "bytes": 82078,
+      "sha256": "bb27ca9d9e6f7064cdff82ab2cc5f8c8bc4a11d65927a8a1c3b99ad87d157e78",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/movie-card.png",
       "derivedFrom": "board/originals/movie-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "board/originals/money-card.png": {
-      "bytes": 2372703,
-      "sha256": "ae0a2f6797465edd9ff81d48240ef8da0b328529542a43dbd6c76919971a345d",
+      "bytes": 3561047,
+      "sha256": "580616073023fb6fbc6b01f2935a8bd270c8fc8429420ab2d3d26b422bde84e6",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/money-card.png"
     },
     "board/art/money-card-proof.webp": {
-      "bytes": 29066,
-      "sha256": "71bce3e740dd37f2f784fb4df6d5dde1e4f2200ecef1bb25998bc41211694866",
+      "bytes": 72274,
+      "sha256": "dc1d98ddf0ee9c18830ef39b4d2d5721b3e6960d10cff4f47844b43f48da6138",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/money-card.png",
       "derivedFrom": "board/originals/money-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "board/originals/abu-card.png": {
       "bytes": 2334856,
@@ -38917,112 +39234,112 @@
       "use": "看板预览"
     },
     "board/originals/notes-card.png": {
-      "bytes": 2511517,
-      "sha256": "5060737cd8ebddbccb62d0bb70273614198e793e58917ed41dcfe0c65b09360d",
+      "bytes": 3789811,
+      "sha256": "c80dffa3b48e0044a951e9c0a503184559f8af03692407e25bede4793cb338cb",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/notes-card.png"
     },
     "board/art/notes-card-proof.webp": {
-      "bytes": 27606,
-      "sha256": "8511aff321b159575239f141d955d0374004e4d484fa9c690bc4edcb48505b1a",
+      "bytes": 64888,
+      "sha256": "47ed425332afff67661a849fbb2bc951cc10318ec659f965bbfc5c254006eda1",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/notes-card.png",
       "derivedFrom": "board/originals/notes-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "board/originals/health-card.png": {
-      "bytes": 2312281,
-      "sha256": "e4c77ac388bef5d0f3d0d2119a83fe49d48f3a1048a70a5d750ba3cab6a5ddce",
+      "bytes": 2864954,
+      "sha256": "95050a80dbf4c792b63539276099289440223513e90a1e4971f92077cc54c5c2",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/health-card.png"
     },
     "board/art/health-card-proof.webp": {
-      "bytes": 30650,
-      "sha256": "c8efb3b7dea340c664309c2c348821b65a40c639d35a24c9093b686259757a72",
+      "bytes": 67702,
+      "sha256": "f32589f1fdf7ea06708444851a493d9295a26c45662961953d7278049978bb25",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/health-card.png",
       "derivedFrom": "board/originals/health-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "board/originals/fun-card.png": {
-      "bytes": 2132561,
-      "sha256": "2e12a9b9aed4b84f4475a31b605997fce6ac63da18a96d57e6b9824a3cb32ac9",
+      "bytes": 3754322,
+      "sha256": "5eb35bd609c91b877d55c9742e9e2805faa6b2037fce4f01a8d76ad7912b26e3",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/fun-card.png"
     },
     "board/art/fun-card-proof.webp": {
-      "bytes": 26218,
-      "sha256": "ca04b1206259894e34ae55ba47c273007ac7870a8926b83d65ee4f35fa62970d",
+      "bytes": 65854,
+      "sha256": "4c0fec19ecc682f30cf395095aa0ed45140dc03d9a53669e52553e318aaa411d",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/fun-card.png",
       "derivedFrom": "board/originals/fun-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "board/originals/vault-card.png": {
-      "bytes": 2456143,
-      "sha256": "f11dd124478db0db0b3abb13ef564679ddfaba9b5743abddc7495bc37a00a6d6",
+      "bytes": 3925744,
+      "sha256": "87d1f04f2b8e8af9a52237e3bd376918c2f283cfbf59c963f6dbaaf31d6c6da3",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/vault-card.png"
     },
     "board/art/vault-card-proof.webp": {
-      "bytes": 30836,
-      "sha256": "8494f6b355b3174412aabecdfd2ebe0d4ed4f6786692bdd20fd82175fb8d210f",
+      "bytes": 80610,
+      "sha256": "d442418b77d28c7566521d461da050a762def3979d3988034c02f3c45fcf7bfe",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/vault-card.png",
       "derivedFrom": "board/originals/vault-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "board/originals/cycles-card.png": {
-      "bytes": 2494354,
-      "sha256": "05a41165e1484173d269cd7ec677bb65a5d255d75b33f37e00841efb19205906",
+      "bytes": 3594270,
+      "sha256": "badae48abd39954fb28571fef4d2a602e9db27ef8dae13ba2581470952d3ae81",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/cycles-card.png"
     },
     "board/art/cycles-card-proof.webp": {
-      "bytes": 32436,
-      "sha256": "351b7698d2570ac81f29ea066310ee29ead350b536ddb24d060b717bd551e59b",
+      "bytes": 76072,
+      "sha256": "f2d589d34bb2bf59e9e47d076ec1fbf9c92c89f2e48d4db88dbe1dcdca2cfe0d",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/cycles-card.png",
       "derivedFrom": "board/originals/cycles-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "board/originals/someday-card.png": {
-      "bytes": 2273626,
-      "sha256": "50df7d13419f3410779209a7a1167f6162260018dbdb9af43ec288fec7c0ff5d",
+      "bytes": 2608600,
+      "sha256": "2f04dda37e4f6c8f1a80975b2102b0f0e1ae99e0ee612e504f66b99455e177e7",
       "format": "PNG",
-      "width": 1448,
-      "height": 1086,
+      "width": 2896,
+      "height": 2172,
       "master": "board/originals/someday-card.png"
     },
     "board/art/someday-card-proof.webp": {
-      "bytes": 26766,
-      "sha256": "c85aadd4e41d63b80eaa5d25d1dad8fa18971472de3bffd2575d60661ae0c0cb",
+      "bytes": 62118,
+      "sha256": "b46311eebd2170bae53b30191a1cf007511711951a8914e8071a8610ca2f60cd",
       "format": "WEBP",
-      "width": 420,
-      "height": 315,
+      "width": 860,
+      "height": 645,
       "master": "board/originals/someday-card.png",
       "derivedFrom": "board/originals/someday-card.png",
-      "use": "看板预览"
+      "use": "图卡预览"
     },
     "足迹/预览/dazhou_beimeizhou-2a0920df781b.webp": {
       "bytes": 86472,
@@ -43170,8 +43487,8 @@
       "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
     },
     "品牌/README.md": {
-      "bytes": 8087,
-      "sha256": "d53691c92315425287dc87e6406351bc35d41bf3e69a7f1fb73b6c54f94fe94f",
+      "bytes": 9141,
+      "sha256": "9cbabf01fda600a41766904b515327592d21529b276b7429087451fd5340d503",
       "format": "MD"
     },
     "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
@@ -43246,8 +43563,8 @@
       "format": "MD"
     },
     "品牌/啾啾岛_岛民角色设定体系_确认版.md": {
-      "bytes": 96732,
-      "sha256": "2c445fbd8b6ffa55b00821af48d1609e8812df19ace0385c218e0920ddbb0a24",
+      "bytes": 101208,
+      "sha256": "46464d8707dadc9f030bd6d953202e3fe16017a83aecb0c14ca98dc50145e9df",
       "format": "MD"
     },
     "board/art/kada-acorn-avatar.webp": {
@@ -43263,6 +43580,296 @@
       "format": "WEBP",
       "width": 480,
       "height": 854
+    },
+    "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md": {
+      "bytes": 18653,
+      "format": "MD",
+      "sha256": "cbc331be576cda5fa18406a8e525135463319b5870d7ce8199e2612bebddc5ff",
+      "master": "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md"
+    },
+    "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf": {
+      "bytes": 7347497,
+      "format": "PDF",
+      "sha256": "b8bd4a2c35e4557b61e10dfdb26efd962f6e3b4e379ad3c7ab9f3cfb77707d2f",
+      "master": "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf"
+    },
+    "品牌/岛民图卡/啾啾岛_十二位岛民造型与头像总览.png": {
+      "bytes": 6522262,
+      "format": "PNG",
+      "sha256": "e1b17027d08b4dea05f42740ff2888f5c59f03d88d86aa07b69eef07d7cffb42",
+      "width": 3180,
+      "height": 3114,
+      "master": "品牌/岛民图卡/啾啾岛_十二位岛民造型与头像总览.png"
+    },
+    "board/originals/archive/notes-card.png": {
+      "bytes": 2511517,
+      "format": "PNG",
+      "sha256": "5060737cd8ebddbccb62d0bb70273614198e793e58917ed41dcfe0c65b09360d",
+      "width": 1448,
+      "height": 1086,
+      "master": "board/originals/archive/notes-card.png"
+    },
+    "board/art/archive/notes-card-proof.webp": {
+      "bytes": 27606,
+      "format": "WEBP",
+      "sha256": "8511aff321b159575239f141d955d0374004e4d484fa9c690bc4edcb48505b1a",
+      "width": 420,
+      "height": 315,
+      "master": "board/originals/archive/notes-card.png",
+      "derivedFrom": "board/originals/archive/notes-card.png",
+      "use": "旧版图卡预览"
+    },
+    "board/originals/v33/post-avatar.png": {
+      "bytes": 351253,
+      "format": "PNG",
+      "sha256": "34ec438d8adb29cd8a85f6a4e57a3eabd1f09faa0461616fae3fdc117a54c852",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/post-avatar.png"
+    },
+    "board/art/post-avatar-v33.webp": {
+      "bytes": 28292,
+      "format": "WEBP",
+      "sha256": "eec3bee3ca2cfcae935521b56f8930e3e36a75bd1f8d885d1590ea37e5fd9973",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/post-avatar.png",
+      "derivedFrom": "board/originals/v33/post-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/v33/food-avatar.png": {
+      "bytes": 376706,
+      "format": "PNG",
+      "sha256": "e19054a358d91b9aca293f10f8dce0454d911dca57a7b93beba7ba862f6b4fa5",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/food-avatar.png"
+    },
+    "board/art/food-avatar-v33.webp": {
+      "bytes": 37608,
+      "format": "WEBP",
+      "sha256": "4b271eb3b79377824a367e2d07b490ca89ccdc25e9ed2860b640ee37e4bf1138",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/food-avatar.png",
+      "derivedFrom": "board/originals/v33/food-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/v33/movie-avatar.png": {
+      "bytes": 354526,
+      "format": "PNG",
+      "sha256": "136e905489484526631e3d42aa06fb3b1e635065a52c0e20d27d6ec7633e6791",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/movie-avatar.png"
+    },
+    "board/art/movie-avatar-v33.webp": {
+      "bytes": 35144,
+      "format": "WEBP",
+      "sha256": "e5c5a79126cfbdcf03c1a9e349a7d4958b2b234b1063db612c53adad8da2836c",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/movie-avatar.png",
+      "derivedFrom": "board/originals/v33/movie-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/v33/money-avatar.png": {
+      "bytes": 344588,
+      "format": "PNG",
+      "sha256": "5a5728e59bdbb3e8d6f1a4267e9279af77bbc856d272245d2b22993766665561",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/money-avatar.png"
+    },
+    "board/art/money-avatar-v33.webp": {
+      "bytes": 38840,
+      "format": "WEBP",
+      "sha256": "0ffb0fa4a799b222e15362a89d6e17a3f03139e11ad0b829e8414031031bb600",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/money-avatar.png",
+      "derivedFrom": "board/originals/v33/money-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/people-card.png": {
+      "bytes": 3730449,
+      "format": "PNG",
+      "sha256": "00fae6c6fa10c6d7e70ff26c7a49661ccf7b0e629aa815579c616cb83a8a1250",
+      "width": 2896,
+      "height": 2172,
+      "master": "board/originals/people-card.png"
+    },
+    "board/originals/v33/people-avatar.png": {
+      "bytes": 362870,
+      "format": "PNG",
+      "sha256": "fd8b91d0622a60b9240c1e71280f427c55da212b328dd748c6ad4733e38a5fdc",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/people-avatar.png"
+    },
+    "board/art/people-card-proof.webp": {
+      "bytes": 75348,
+      "format": "WEBP",
+      "sha256": "8ed4269c3f29ae4815ec961ddecc953a1e52cdfc7354039a349ba080a1cb2d44",
+      "width": 860,
+      "height": 645,
+      "master": "board/originals/people-card.png",
+      "derivedFrom": "board/originals/people-card.png",
+      "use": "图卡预览"
+    },
+    "board/art/people-avatar-v33.webp": {
+      "bytes": 33220,
+      "format": "WEBP",
+      "sha256": "978e56293131d361f1b6424d415b207a10e93c09706d04751ded8d922ea9543d",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/people-avatar.png",
+      "derivedFrom": "board/originals/v33/people-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/v33/notes-avatar.png": {
+      "bytes": 346195,
+      "format": "PNG",
+      "sha256": "1cb9a45dbcf4fbd11bc1308f49f6ddc2c454974529239d97c8b3fc474104f093",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/notes-avatar.png"
+    },
+    "board/art/notes-avatar-v33.webp": {
+      "bytes": 32632,
+      "format": "WEBP",
+      "sha256": "ffb765ab7458eb34c84108d7b57df0f2dcefccc64cf20c1e3c896f28dd6d9b46",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/notes-avatar.png",
+      "derivedFrom": "board/originals/v33/notes-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/v33/health-avatar.png": {
+      "bytes": 368496,
+      "format": "PNG",
+      "sha256": "ae8405b3ce74a5a7a30f3f5d669262178a3cae1e38d45f0acbdef396b8e3c9c0",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/health-avatar.png"
+    },
+    "board/art/health-avatar-v33.webp": {
+      "bytes": 40050,
+      "format": "WEBP",
+      "sha256": "393e072ee7d7618d4361f0866f1bdb760e7ea685ad59581709fa67ba67e161fd",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/health-avatar.png",
+      "derivedFrom": "board/originals/v33/health-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/v33/fun-avatar.png": {
+      "bytes": 348811,
+      "format": "PNG",
+      "sha256": "8988f1ebc965f181046e9064a57ce0a7bf5d33b5984e2a711080308385ffcec7",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/fun-avatar.png"
+    },
+    "board/art/fun-avatar-v33.webp": {
+      "bytes": 37452,
+      "format": "WEBP",
+      "sha256": "7214f7abc3c789b46dd26b73869e4316e6e7fbf0c17b6d3e686640a4a2e0ad9f",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/fun-avatar.png",
+      "derivedFrom": "board/originals/v33/fun-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/v33/vault-avatar.png": {
+      "bytes": 369264,
+      "format": "PNG",
+      "sha256": "4db4243a46ce2e31ef426e6b4846f828d020ddd6e595dc48d8eb56f5ba0151db",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/vault-avatar.png"
+    },
+    "board/art/vault-avatar-v33.webp": {
+      "bytes": 39466,
+      "format": "WEBP",
+      "sha256": "09d3f9cd071c39d31103c867bf3bd902295d3cf3d2e43fd689a0e3433e4abac3",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/vault-avatar.png",
+      "derivedFrom": "board/originals/v33/vault-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/v33/cycles-avatar.png": {
+      "bytes": 354109,
+      "format": "PNG",
+      "sha256": "47340e86962f29097ac31d2027dcd8c7df0fbbb11c82a6116414b0980878c3eb",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/cycles-avatar.png"
+    },
+    "board/art/cycles-avatar-v33.webp": {
+      "bytes": 33796,
+      "format": "WEBP",
+      "sha256": "c33e324bfcf04e3e35a46067916a8f0b0712ddb9c5b39ebd4f7c962c0f654446",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/cycles-avatar.png",
+      "derivedFrom": "board/originals/v33/cycles-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/v33/someday-avatar.png": {
+      "bytes": 356345,
+      "format": "PNG",
+      "sha256": "c9c258a08f1cae6e569b2e3fd8997bafc6aa63a8bfc8c3ec2ef30b89f18ba204",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/someday-avatar.png"
+    },
+    "board/art/someday-avatar-v33.webp": {
+      "bytes": 39132,
+      "format": "WEBP",
+      "sha256": "07e2884244cb7566b44f79e75287f6aa92281e10d589698fc4e93f00cf62d635",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/someday-avatar.png",
+      "derivedFrom": "board/originals/v33/someday-avatar.png",
+      "use": "头像预览"
+    },
+    "board/originals/belongings-card.png": {
+      "bytes": 3012187,
+      "format": "PNG",
+      "sha256": "a6c738f1ec04d974860fae8473e751e2c023aca48a591de3d397af68a26aa9ed",
+      "width": 2896,
+      "height": 2172,
+      "master": "board/originals/belongings-card.png"
+    },
+    "board/originals/v33/belongings-avatar.png": {
+      "bytes": 352852,
+      "format": "PNG",
+      "sha256": "f70792f9c69d33ee806eabd1cc0f5d63e9b403713cfeb989ea1163bd5924f23f",
+      "width": 512,
+      "height": 512,
+      "master": "board/originals/v33/belongings-avatar.png"
+    },
+    "board/art/belongings-card-proof.webp": {
+      "bytes": 64678,
+      "format": "WEBP",
+      "sha256": "4040f6ce9458e12d4e2f5f6ffd2484be1f31797f3e5287e5f4f9049ab5ba6733",
+      "width": 860,
+      "height": 645,
+      "master": "board/originals/belongings-card.png",
+      "derivedFrom": "board/originals/belongings-card.png",
+      "use": "图卡预览"
+    },
+    "board/art/belongings-avatar-v33.webp": {
+      "bytes": 37954,
+      "format": "WEBP",
+      "sha256": "93bb4dbfa0dca9c2c02649f8d94c2d601e8d287238b1cecbb873bc55d8d72255",
+      "width": 320,
+      "height": 320,
+      "master": "board/originals/v33/belongings-avatar.png",
+      "derivedFrom": "board/originals/v33/belongings-avatar.png",
+      "use": "头像预览"
     }
   },
   "screenSignature": "faa29634afd0d64753685abf24c3ff6256e430a0faa0514352dcde84ebcae217",
@@ -43299,5 +43906,280 @@
       "name": "品牌资产管理",
       "anchor": "#brand-assets"
     }
-  ]
+  ],
+  "residentArt": {
+    "chapter": "3.3.1",
+    "anchor": "#brand-cards",
+    "confirmed": "2026-12-29",
+    "standard": "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md",
+    "profiles": "品牌/啾啾岛_岛民角色设定体系_确认版.md",
+    "overview": "品牌/岛民图卡/啾啾岛_十二位岛民造型与头像总览.png",
+    "pdf": "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf",
+    "residents": [
+      {
+        "number": "01",
+        "key": "post",
+        "name": "啾啾",
+        "house": "信风邮局",
+        "profile": "#br-post",
+        "anchor": "#character-card-post",
+        "card": "board/originals/post-card.png",
+        "avatar": "board/originals/v33/post-avatar.png",
+        "views": 6,
+        "actions": [
+          "招手迎接",
+          "执笔写字",
+          "认真盖戳"
+        ],
+        "identifiers": [
+          "圆润羽片",
+          "珊瑚围巾",
+          "细长尖喙",
+          "信封邮包"
+        ]
+      },
+      {
+        "number": "02",
+        "key": "food",
+        "name": "阿饱",
+        "house": "海边饭馆",
+        "profile": "#br-food",
+        "anchor": "#character-card-food",
+        "card": "board/originals/food-card.png",
+        "avatar": "board/originals/v33/food-avatar.png",
+        "views": 5,
+        "actions": [
+          "等第一口",
+          "认真掌勺",
+          "满足尝味"
+        ],
+        "identifiers": [
+          "粉圆鼻头",
+          "一对小獠牙",
+          "翘鬃毛与颊纹",
+          "条纹毛巾"
+        ]
+      },
+      {
+        "number": "03",
+        "key": "movie",
+        "name": "阿影",
+        "house": "晚风剧场",
+        "profile": "#br-movie",
+        "anchor": "#character-card-movie",
+        "card": "board/originals/movie-card.png",
+        "avatar": "board/originals/v33/movie-avatar.png",
+        "views": 5,
+        "actions": [
+          "悄悄摸纸巾",
+          "捧书细读",
+          "闲暇听乐"
+        ],
+        "identifiers": [
+          "奶白心形脸盘",
+          "上翘眉羽",
+          "层叠翼羽",
+          "酒红小领结"
+        ]
+      },
+      {
+        "number": "04",
+        "key": "money",
+        "name": "小铜板",
+        "house": "铜板账房",
+        "profile": "#br-money",
+        "anchor": "#character-card-money",
+        "card": "board/originals/money-card.png",
+        "avatar": "board/originals/v33/money-avatar.png",
+        "views": 5,
+        "actions": [
+          "哪摞多一枚",
+          "认真记账",
+          "存下一枚"
+        ],
+        "identifiers": [
+          "一立一折耳",
+          "半睁笑眼",
+          "奶白颊毛",
+          "翻领与铜板扣"
+        ]
+      },
+      {
+        "number": "05",
+        "key": "people",
+        "name": "年年",
+        "house": "暖阳小院",
+        "profile": "#br-people",
+        "anchor": "#character-card-people",
+        "card": "board/originals/people-card.png",
+        "avatar": "board/originals/v33/people-avatar.png",
+        "views": 5,
+        "actions": [
+          "等你拆",
+          "扶镜思考",
+          "再添一杯茶"
+        ],
+        "identifiers": [
+          "圆框眼镜",
+          "星星围巾",
+          "星月龟甲",
+          "浅绿圆斑"
+        ]
+      },
+      {
+        "number": "06",
+        "key": "notes",
+        "name": "墨墨",
+        "house": "林间书房",
+        "profile": "#br-notes",
+        "anchor": "#character-card-notes",
+        "card": "board/originals/notes-card.png",
+        "avatar": "board/originals/v33/notes-avatar.png",
+        "views": 5,
+        "actions": [
+          "鼻尖多写一格",
+          "贴签整理",
+          "抱好笔记"
+        ],
+        "identifiers": [
+          "小尖鼻",
+          "小圆眼",
+          "宽短前爪",
+          "毡帽与短铅笔"
+        ]
+      },
+      {
+        "number": "07",
+        "key": "health",
+        "name": "呦呦",
+        "house": "元气氧吧",
+        "profile": "#br-health",
+        "anchor": "#character-card-health",
+        "card": "board/originals/health-card.png",
+        "avatar": "board/originals/v33/health-avatar.png",
+        "views": 5,
+        "actions": [
+          "鼻子也要投票",
+          "从耳尖伸到后蹄",
+          "小跑两步"
+        ],
+        "identifiers": [
+          "短枝鹿角",
+          "右耳白花",
+          "深棕杏眼",
+          "花形背斑"
+        ]
+      },
+      {
+        "number": "08",
+        "key": "fun",
+        "name": "小卡",
+        "house": "温泉旅舍",
+        "profile": "#br-fun",
+        "anchor": "#character-card-fun",
+        "card": "board/originals/fun-card.png",
+        "avatar": "board/originals/v33/fun-avatar.png",
+        "views": 5,
+        "actions": [
+          "水温刚刚好",
+          "背包出发",
+          "地图看反了"
+        ],
+        "identifiers": [
+          "圆钝口鼻",
+          "贴头小耳",
+          "金棕圆身",
+          "带叶小橘"
+        ]
+      },
+      {
+        "number": "09",
+        "key": "vault",
+        "name": "松松",
+        "house": "松林树洞",
+        "profile": "#br-vault",
+        "anchor": "#character-card-vault",
+        "card": "board/originals/vault-card.png",
+        "avatar": "board/originals/v33/vault-avatar.png",
+        "views": 5,
+        "actions": [
+          "抱信守密",
+          "嘘，听见了",
+          "今天的蓝"
+        ],
+        "identifiers": [
+          "棕色蓬羽",
+          "深棕亮眼",
+          "双道颊纹",
+          "蓝灰格纹飞羽"
+        ]
+      },
+      {
+        "number": "10",
+        "key": "cycles",
+        "name": "笃笃",
+        "house": "滴答钟楼",
+        "profile": "#br-cycles",
+        "anchor": "#character-card-cycles",
+        "card": "board/originals/cycles-card.png",
+        "avatar": "board/originals/v33/cycles-avatar.png",
+        "views": 5,
+        "actions": [
+          "听完最后一声",
+          "歪头听钟",
+          "衔签提醒"
+        ],
+        "identifiers": [
+          "珊瑚红冠羽",
+          "苔绿背羽",
+          "条纹双翼",
+          "短尖硬喙"
+        ]
+      },
+      {
+        "number": "11",
+        "key": "someday",
+        "name": "阿兜",
+        "house": "守望灯塔",
+        "profile": "#br-someday",
+        "anchor": "#character-card-someday",
+        "card": "board/originals/someday-card.png",
+        "avatar": "board/originals/v33/someday-avatar.png",
+        "views": 5,
+        "actions": [
+          "迎光捡瓶",
+          "把心愿抱稳",
+          "迎风望海"
+        ],
+        "identifiers": [
+          "奶白冠羽",
+          "橙黄长嘴",
+          "灰绿双翼",
+          "格纹围巾"
+        ]
+      },
+      {
+        "number": "12",
+        "key": "belongings",
+        "name": "咔哒",
+        "house": "橡果小仓",
+        "profile": "#br-belongings",
+        "anchor": "#character-card-belongings",
+        "card": "board/originals/belongings-card.png",
+        "avatar": "board/originals/v33/belongings-avatar.png",
+        "views": 5,
+        "actions": [
+          "侧耳听「咔哒」",
+          "认真抹平标签",
+          "举起新藏品"
+        ],
+        "identifiers": [
+          "暖棕白花色",
+          "圆圆鼓脸颊",
+          "小巧圆耳朵",
+          "橡果钥匙"
+        ]
+      }
+    ]
+  }
 }

@@ -673,3 +673,76 @@ h1{font-size:19px}
  .br-part summary strong{font-size:15px}
  .br-file>summary .br-person small{font-size:11px}
 }
+
+/* 3.3.1 · 图卡与头像 */
+#brand-cards{--br-rule:#e6ddcc;--br-cream:#f8f1e4;--br-terra:#95482e;--br-face:'Songti SC',STSong,'Noto Serif CJK SC',serif;--br-pad:clamp(14px,2.2cqi,30px);line-height:1.75}
+#brand-cards [id]{scroll-margin-top:calc(var(--offset) + 14px)}
+#brand-cards .bc-tools{flex-wrap:wrap}
+#brand-cards .bc-tools h2{min-width:235px}
+#brand-cards .ac-top{background:var(--br-cream);padding:var(--br-pad);display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+#brand-cards h3{margin:0;font:700 21px/1.55 var(--br-face);color:var(--green)}
+#brand-cards .ac-top p{font-size:13px;margin-top:4px;color:#6f614e}
+.ac-controls,.ac-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.ac-controls select{font:inherit;color:var(--green);background:#fffdf9;padding:5px 8px;border:1px solid #d3ccb9;border-radius:6px}
+.ac-controls label{display:flex;align-items:center;gap:6px;font-weight:500;color:var(--green);cursor:pointer}
+.ac-controls input{width:16px;height:16px;accent-color:var(--green)}
+.ac-faces{--face:clamp(76px,9cqi,145px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));place-items:center;gap:18px 10px;margin:var(--br-pad);text-align:center}
+.ac-faces.compact{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(58px,var(--face))),1fr))}
+.ac-faces a{display:flex;flex-direction:column;align-items:center;max-width:100%;text-decoration:none;font-weight:600;gap:3px}
+.ac-faces img{width:var(--face);max-width:100%;height:auto;aspect-ratio:1;display:block;background:var(--face-bg,#f7f0e2)}
+#brand-cards .round img{border-radius:50%}
+.ac-faces a:hover img{outline:1px solid #b98a62;outline-offset:2px}
+#brand-cards .ac-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding:var(--br-pad);border-block:1px solid var(--br-rule);background:#faf6ed}
+#brand-cards .ac-pair{background:#fffefa;border-radius:9px;border:1px solid #dfd6c5;overflow:hidden;display:flex;flex-direction:column}
+#brand-cards .ac-pair:target{box-shadow:0 0 0 2px #49796d}
+#brand-cards .ac-pair :is(h4,p){margin:0}
+#brand-cards .ac-pair h4{font:700 21px/1.5 var(--br-face)}
+#brand-cards .ac-pair small{font-size:13px;color:#786346}
+#brand-cards .ac-name{display:flex;align-items:center;gap:13px;padding:9px 13px}
+#brand-cards .ac-name span{font-size:14px;color:#9b5335;font-weight:600;margin-left:auto;letter-spacing:.06em}
+#brand-cards .ac-name a.picture{width:76px;flex:0 0 76px}
+#brand-cards .ac-pair .picture{display:block;background:none;cursor:zoom-in;height:auto}
+#brand-cards .ac-pair .picture img{width:100%;height:auto;padding:0}
+#brand-cards .ac-card{border-block:1px solid #ede4d6}
+#brand-cards .ac-foot{display:flex;gap:6px 15px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:12px 16px;font-size:13px;font-weight:550}
+#brand-cards .ac-foot a{white-space:nowrap;text-decoration:underline}
+#brand-cards .ac-caption{padding:19px var(--br-pad) 8px}
+#brand-cards details.archive{margin:0;border-bottom:1px solid var(--br-rule)}
+#brand-cards details summary{color:var(--green);font-size:16px;font-weight:600;padding:16px var(--br-pad);cursor:pointer}
+#brand-cards summary:hover,#brand-cards details[open] summary{background:#eef4e9}
+#brand-cards .br-body{padding-bottom:18px}
+#brand-cards .br-table th{white-space:nowrap}
+#brand-cards .br-cols5 table{min-width:600px}
+#brand-cards .br-body h3{font-size:17px;margin:14px 0 8px}
+#brand-cards code{color:#483a2c;white-space:nowrap;font-family:ui-monospace,monospace;background:none;padding:0}
+#brand-cards code i{display:inline-block;width:1em;height:1em;vertical-align:-.12em;border-radius:3px;margin-right:5px;border:1px solid #765e4b29}
+#brand-cards .br-returns{padding-inline:var(--br-pad)}
+#brand-residents .br-file>summary img{aspect-ratio:1;height:auto}
+#brand-residents .br-card-ref img{width:min(100%,240px)}
+#brand .br-faces img{height:auto;aspect-ratio:1}
+@container brand (max-width:1040px){#brand-cards .ac-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}}
+@container brand (max-width:675px){#brand-cards .ac-list{grid-template-columns:1fr}#brand-cards .bc-tools h2{flex:1 1 100%}#brand-cards .ac-faces:not(.compact){grid-template-columns:repeat(4,minmax(0,1fr));--face:clamp(54px,18cqi,92px)}.ac-faces{font-size:13px;gap:12px 5px}.ac-controls{font-size:13px;gap:10px}.ac-controls select{max-width:120px}#brand-cards .ac-list{padding:10px}}
+@supports not (width:1cqi){
+ #brand-cards,#brand-residents{--br-pad:22px}
+ #brand-cards .ac-faces{--face:104px}
+ @media(max-width:1250px){#brand-cards .ac-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ @media(max-width:800px){
+ #brand-cards,#brand-residents{--br-pad:14px}
+ #brand-cards .ac-list{grid-template-columns:1fr;padding:10px}
+ #brand-cards .ac-faces:not(.compact){grid-template-columns:repeat(4,minmax(0,1fr));--face:clamp(50px,16vw,86px)}
+ #brand-cards .bc-tools h2{flex:1 1 100%}
+ #brand-residents .br-faces{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #brand-residents .br-hero{grid-template-columns:1fr}
+ #brand-residents .br-file>summary{grid-template-columns:56px 1fr 16px}
+ #brand-residents .br-file>summary::after{grid-column:3;grid-row:1/3}
+ #brand-residents .br-file>summary img{width:56px;grid-row:1/3}
+ #brand-residents .br-bday{display:none}
+ #brand-residents .br-bio{grid-template-columns:1fr}
+ }}
+/* Resident side notes belong to the open profile, never to the floating directory. */
+#brand-residents .br-bio aside{position:static;inset:auto;height:auto;max-height:none;overflow:visible;z-index:auto;box-shadow:none;border:0}
+#brand-cards .ac-controls select{max-width:100%}
+#brand-cards .ac-pair a.picture:hover img{transform:none}
+#brand-cards .ac-card:hover{outline:2px solid #74937d;outline-offset:-2px}
+@media(max-width:700px){#brand-cards .bc-tools a{padding:6px 7px}#brand-cards .ac-top{padding:14px;gap:9px}#brand-cards .bc-tools{gap:5px}#brand-cards .ac-controls{font-size:13px;gap:8px}#brand-cards .ac-controls select{padding:6px 4px}#brand-cards .br-returns{font-size:13px}}
+.ac-route{background:#edf2e8;line-height:1.8;font-size:14px;padding:14px 18px;margin:20px 0;color:var(--green);border-radius:8px}.ac-route a{font-weight:650}
