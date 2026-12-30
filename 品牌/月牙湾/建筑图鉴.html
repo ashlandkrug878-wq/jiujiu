@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6efdf">
+<title>月牙湾 · 逐级解锁互动图鉴｜啾啾岛 Jotbird</title>
+<link rel="preload" as="image" href="./03_逐级局部/04_铜板账房/3级.png" fetchpriority="high">
+<link rel="preload" as="image" href="./04_透明配饰/04_铜板账房/3级_算盘招牌.png">
+<style>
+:root{--paper:#f6efdf;--ink:#4c3828;--dusk:#78634e;--leaf:#315f51;--rust:#9c4728;--rule:#d7c7ad;--cream:#fffbf1}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:15px/1.5 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+button,a{color:inherit;text-decoration:none;background:none;display:inline-flex;align-items:center;justify-content:center;font:inherit;cursor:pointer;white-space:nowrap;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+button{border:0;padding:0}button:focus-visible,a:focus-visible{outline:2px solid var(--rust);outline-offset:2px;border-radius:5px}
+svg{display:block;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+main{--pad:clamp(18px,2.2vw,52px);display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);height:100vh;height:100dvh;min-height:345px;max-width:3840px;margin:auto;padding:max(0px,env(safe-area-inset-top)) max(var(--pad),env(safe-area-inset-right)) max(0px,env(safe-area-inset-bottom)) max(var(--pad),env(safe-area-inset-left))}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;column-gap:14px;padding:clamp(9px,1.75vh,23px) 0}
+.brand{display:flex;align-items:center;white-space:nowrap;gap:10px}
+.brand svg{width:36px;height:29px;stroke-width:1.55}
+h1{font-weight:650;font-size:clamp(19px,1.55vw,26px);line-height:1.3;letter-spacing:.02em;margin:0}
+#index{font-family:Georgia,serif;font-size:15px;color:var(--dusk);white-space:nowrap;letter-spacing:.045em;font-variant-numeric:tabular-nums;align-self:center}
+#views{display:flex;align-items:center;border:1px solid var(--rule);border-radius:24px;padding:3px;gap:1px}
+#views button{font-size:14px;height:34px;min-width:57px;border-radius:24px;padding:0 clamp(13px,1.13vw,20px)}
+#views button[aria-pressed=true]{background:var(--leaf);color:var(--cream);font-weight:600}
+#save{gap:6px;justify-self:end;color:var(--leaf);font-size:14px;font-weight:600;min-height:42px}
+#save svg{width:19px;height:19px}
+#stage{display:grid;place-items:center;position:relative;min-height:0;min-width:0;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+#frame{position:relative;overflow:hidden;box-shadow:0 2px 6px #66451f18,0 8px 24px -14px #66451f36;background:var(--cream);border-radius:2px}
+#photo{position:absolute;top:0;height:100%;max-width:none;display:block;user-select:none;-webkit-user-select:none}
+footer{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(10px,1.1vw,24px);width:100%;max-width:1570px;margin:auto;padding:clamp(10px,1.9vh,26px) 0}
+.arrow{background:#fffaf0b0;border:1px solid var(--rule);color:var(--leaf);width:43px;height:43px;border-radius:50%}
+.arrow svg{width:22px;height:22px}
+#names{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+#names button{font-size:clamp(14px,1.05vw,16px);min-height:40px;position:relative;color:#634f3e;border-radius:6px}
+#names [aria-current=true]{color:var(--rust);font-weight:700}
+#names [aria-current=true]:after{position:absolute;content:"";display:block;bottom:2px;background:#b95e37;height:2px;width:2.25em;border-radius:8px}
+#failure{display:none;position:absolute;text-align:center;color:var(--rust);background:var(--cream);padding:15px}
+#failure.open{display:block}
+@media(hover:hover){
+ .arrow:hover,#names button:hover,#views button[aria-pressed=false]:hover{background:#eee2ca}
+ #save:hover{color:var(--rust)}
+}
+@media(max-width:1100px){
+ #names{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:1px}
+ #names button{min-height:35px;font-size:14px}
+ #views button{padding:0 12px;min-width:52px}
+ .brand{gap:7px}.brand svg{width:30px}
+}
+@media(min-width:761px) and (max-width:935px){
+ header{grid-template-columns:1fr auto auto;column-gap:20px}
+ #views button{padding:0 10px;min-width:50px}
+}
+@media(max-width:760px){
+ main{--pad:12px}
+ header{grid-template-columns:1fr auto;row-gap:10px;padding:10px 1px}
+ h1{font-size:19px}.brand{gap:7px}.brand svg{width:31px;height:26px}#index{font-size:14px}
+ #save{font-size:13px;min-height:36px;gap:4px}#save svg{width:17px}
+ #views{grid-row:2;grid-column:1/-1;width:100%;max-width:445px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1.45fr 1.7fr}
+ #views button{font-size:14px;min-width:0;height:36px;padding:0 4px}
+ footer{padding:10px 0;gap:6px}
+ .arrow{width:36px;height:36px}.arrow svg{width:19px;height:19px}
+ #names{grid-template-columns:repeat(4,minmax(0,1fr));gap:1px}
+ #names button{min-height:39px}
+}
+@media(max-width:359px){
+ main{--pad:8px}h1{font-size:17px}.brand{gap:4px}.brand svg{width:24px}#index,#save,#views button,#names button{font-size:13px}
+ .arrow{width:31px;height:35px}footer{gap:3px}
+}
+@media(max-height:670px) and (orientation:portrait){
+ header{padding-block:4px;row-gap:5px}#views button{height:31px}footer{padding-block:5px}#names button{min-height:34px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ main{--pad:12px;min-height:258px}
+ header{display:flex;justify-content:space-between;gap:8px;padding:5px 0}
+ .brand{gap:5px}.brand svg{width:24px;height:24px}h1{font-size:16px}#index{font-size:13px}
+ #views{display:flex;width:auto;margin:0;padding:2px}
+ #views button{font-size:13px;height:28px;padding:0 9px;min-width:42px}
+ #save{font-size:13px;min-height:34px}
+ footer{padding:5px 0;gap:6px}
+ .arrow{width:34px;height:34px}
+ #names{grid-template-columns:repeat(12,minmax(0,1fr));gap:0}
+ #names button{font-size:13px;min-height:34px}
+}
+@media(max-height:520px) and (orientation:landscape) and (max-width:770px){
+ #names{grid-template-columns:repeat(6,minmax(0,1fr))}
+ #names button{min-height:29px;font-size:12px}
+ #save span,.brand svg{display:none}#save{width:33px}
+ #views button{font-size:12px;min-width:34px;padding:0 6px}
+}
+@media(max-height:520px) and (orientation:landscape) and (max-width:530px){
+ #index{display:none}h1{font-size:14px}#views button{padding:0 4px}
+ #names button{font-size:11px}
+}
+[hidden]{display:none!important}
+#steps{display:grid;grid-template-columns:minmax(0,1fr) clamp(335px,30vw,435px);width:100%;max-width:1450px;height:100%;min-height:0;align-items:center;column-gap:clamp(26px,4vw,76px);grid-template-rows:minmax(0,1fr)}
+#art{width:100%;height:100%;display:grid;place-items:center;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+#scene{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 6px #553e211a);user-select:none}
+.info{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.heading{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed var(--rule);padding-bottom:16px}
+h2,h3,p{margin:0}
+h2{font:700 clamp(28px,2.6vw,39px)/1.25 "Songti SC","Noto Serif CJK SC","STSong",serif;letter-spacing:.07em}
+#play{color:var(--leaf);font-size:14px;border:1px solid #a4ad90;border-radius:32px;gap:5px;min-width:107px;height:39px}
+#play svg{width:15px;fill:currentColor;stroke:none}
+#play[aria-pressed=true]{background:var(--leaf);border-color:var(--leaf);color:var(--cream)}
+#play[aria-pressed=true] .go,#play[aria-pressed=false] .pause{display:none}
+#feature{display:grid;grid-template-columns:31% 1fr;gap:5%;align-items:center;margin:24px 0;min-height:145px}
+.seal{border-radius:50%;aspect-ratio:1;background:#fcf8ed;display:grid;place-items:center;box-shadow:inset 0 0 0 4px #fcf8ed,inset 0 0 0 5px #e5d8c0}
+.seal img{width:83%;height:83%;object-fit:contain}.seal svg{width:58%}
+#which{color:var(--rust);font-weight:650;font-size:14px;letter-spacing:.04em}
+h3{font-size:clamp(22px,1.8vw,29px);line-height:1.3;margin:4px 0 7px}
+#caption{font-size:15px;color:#68543f;line-height:1.6;min-height:3.2em}
+#choices{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+#choices button{flex-direction:column;padding:8px 2px 6px;font-size:14px;gap:6px;color:#73563b;border:1px solid transparent;border-radius:9px}
+#choices button[aria-pressed=true]{border-color:#869b78;background:#fffaf0;color:var(--leaf);font-weight:700}
+#choices img,#choices svg{width:100%;height:clamp(37px,3.5vw,54px);object-fit:contain}
+@media(hover:hover){#choices button:hover,#play[aria-pressed=false]:hover{background:#fff8e7}}
+@media(min-width:761px) and (max-width:1080px){header{grid-template-columns:1fr auto auto;column-gap:12px}#views button{padding-inline:9px;min-width:44px}}
+@media(max-width:760px){
+ #views{grid-template-columns:1.22fr .88fr .88fr 1.48fr 1.76fr}
+ #views button{padding:0;font-size:13px}
+}
+@media(max-width:900px) and (orientation:portrait),(max-width:680px){
+ #steps{display:flex;flex-direction:column;justify-content:center;max-width:580px;gap:9px}
+ #art{height:auto;flex:0 1 auto;min-height:0;aspect-ratio:1.59}
+ .info{width:100%;flex-shrink:0}
+ h2{font-size:24px}.heading{padding:0 0 7px}
+ #play{font-size:13px;height:35px;min-width:98px}
+ #feature{grid-template-columns:74px 1fr;gap:12px;min-height:88px;margin:10px 0}
+ h3{font-size:20px;margin:1px 0 3px}#which{font-size:12px}#caption{font-size:13px;line-height:1.4;min-height:2.8em}
+ #choices{gap:3px}#choices button{padding:5px 2px;gap:3px;font-size:13px}
+ #choices img,#choices svg{height:34px}
+ main{min-height:642px}
+}
+@media(max-height:740px) and (orientation:portrait){
+ #steps{gap:5px}#feature{margin:5px 0;min-height:77px;grid-template-columns:65px 1fr}
+ .heading{padding-bottom:4px}h2{font-size:21px}h3{font-size:18px}#caption{font-size:12px}
+ #choices img,#choices svg{height:29px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #steps{display:grid;grid-template-columns:minmax(0,1fr) min(41vw,328px);gap:14px;max-width:none}
+ #art{height:100%;aspect-ratio:auto}
+ .heading{padding:0 0 5px}h2{font-size:20px}h3{font-size:17px;margin:1px 0 2px}
+ #feature{margin:6px 0;min-height:70px;grid-template-columns:22% 1fr;gap:8px}
+ #caption{font-size:12px;line-height:1.3;min-height:2.6em}#which{font-size:11px}
+ #play{min-width:85px;font-size:12px;height:28px}#choices button{font-size:12px;padding:3px 1px;gap:1px}
+ #choices img,#choices svg{height:27px}#choices{gap:1px}
+ #views{grid-template-columns:none}main{min-height:328px}#index{display:none}
+}
+@media(max-width:620px) and (orientation:landscape){
+ header{flex-wrap:wrap;justify-content:center}#save{width:24px}#steps{grid-template-columns:minmax(0,1fr) min(48vw,275px)}main{min-height:370px}
+}
+.seal{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);width:100%;min-width:0}
+#scene,#art,#choices button{min-width:0;min-height:0}
+@media(min-width:761px) and (max-width:825px){#index{display:none}}
+@media(max-width:480px) and (orientation:portrait){#views button{font-size:clamp(12px,3.34vw,14px)}}
+@media(max-width:350px){.brand svg{display:none}}
+
+#art{position:relative}
+#failure{z-index:2;border-radius:8px;box-shadow:0 3px 17px #6948291c}
+#retry{margin-left:1em;color:var(--leaf);text-decoration:underline;text-underline-offset:4px}
+#stage img[aria-busy=true]{opacity:0}
+#art:has(>img[aria-busy=true])::before,#frame:has(>img[aria-busy=true])::before{content:"正在载入…";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:14px;color:var(--dusk);opacity:0;animation:hint .15s ease .22s forwards}
+@keyframes hint{to{opacity:1}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">
+<svg aria-hidden="true" viewBox="0 0 44 35"><g transform="rotate(-11 23 20)" stroke="#825638"><rect x="5" y="11" width="28" height="19" rx="2" fill="#fffaf1"/><path d="m6 29 11-10m14 10L21 19"/><path d="M6 12 18 22q1 1 2 0l12-10" fill="#ffebca"/><circle cx="19" cy="21" r="3" fill="#d87752"/></g><path d="M33 15q0-5 6-10m-5 6q-5-2-3-9 5 3 3 9Zm0 3q5-7 9-4-3 5-9 4Z" stroke="#57774e" fill="#91b378"/></svg>
+<h1>月牙湾 · 建筑图鉴</h1><span id="index">04 / 12</span></div>
+<div id="views" role="group" aria-label="查看范围"><button>逐级看</button><button>全图</button><button>全景</button><button>六级局部</button><button>升级与配饰</button></div>
+<a id="save" download><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>下载图板</span></a>
+</header>
+<div id="stage" aria-live="polite">
+<section id="steps" aria-label="逐级看">
+  <div id="art"><img id="scene" fetchpriority="high" draggable="false" alt=""></div>
+  <div class="info">
+    <div class="heading">
+      <h2 id="building"></h2>
+      <button id="play" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path class="go" d="M6 3.8 20 12 6 20.2z"/><path class="pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+        <span id="playlabel">自动播放</span>
+      </button>
+    </div>
+    <div id="feature">
+      <div class="seal">
+        <img id="newItem" alt="">
+        <svg id="bud" viewBox="0 0 64 64" aria-hidden="true"><path d="M33 54C32 33 40 27 43 22M32 44 19 28" stroke="#78613f" stroke-width="3"/><path d="M33 42Q9 45 5 21Q30 18 33 42Z" fill="#b5c985" stroke="#70905b"/><path d="M34 34Q29 8 59 7 59 32 34 34Z" fill="#94b379" stroke="#63824d"/><path d="M36 32 49 18M30 40 14 28" stroke="#f5edc5" stroke-width="2"/></svg>
+      </div>
+      <div class="copy">
+        <div id="which"></div>
+        <h3 id="item"></h3>
+        <p id="caption"></p>
+      </div>
+    </div>
+    <div id="choices" role="group" aria-label="选择建筑等级"></div>
+  </div>
+</section>
+
+<div id="frame" hidden><img id="photo" draggable="false" alt=""></div>
+<span id="failure" role="alert">图片未能载入。<button id="retry">重试</button></span>
+<noscript>请用支持 JavaScript 的浏览器打开图鉴。</noscript>
+</div>
+<footer>
+<button class="arrow" id="prev" aria-label="上一栋建筑" title="上一栋建筑 (←)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></svg></button>
+<nav id="names" aria-label="选择建筑"></nav>
+<button class="arrow" id="next" aria-label="下一栋建筑" title="下一栋建筑 (→)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></svg></button>
+</footer>
+</main>
+
+<script id="main">
+'use strict';
+const pages=[{"file":"01_信风邮局.jpg","name":"信风邮局","board":"./01_三栏图板/01_信风邮局.jpg","crops":["./03_逐级局部/01_信风邮局/1级.png","./03_逐级局部/01_信风邮局/2级.png","./03_逐级局部/01_信风邮局/3级.png","./03_逐级局部/01_信风邮局/4级.png","./03_逐级局部/01_信风邮局/5级.png","./03_逐级局部/01_信风邮局/6级.png"],"captions":["海边的小邮局","门边立起红邮筒","摆上四季明信片架","竖起红白风向袋","拉起彩色晾信绳","在四季明信片下，挂上啾啾的午睡地图"],"items":[{"title":"红邮筒","src":"./04_透明配饰/01_信风邮局/2级_红邮筒.png"},{"title":"四季卡架","src":"./04_透明配饰/01_信风邮局/3级_四季卡架.png"},{"title":"风向袋","src":"./04_透明配饰/01_信风邮局/4级_风向袋.png"},{"title":"晾信绳","src":"./04_透明配饰/01_信风邮局/5级_晾信绳.png"},{"title":"午睡地图","src":"./04_透明配饰/01_信风邮局/6级_午睡地图.png"}]},{"file":"02_海边饭馆.jpg","name":"海边饭馆","board":"./01_三栏图板/02_海边饭馆.jpg","crops":["./03_逐级局部/02_海边饭馆/1级.png","./03_逐级局部/02_海边饭馆/2级.png","./03_逐级局部/02_海边饭馆/3级.png","./03_逐级局部/02_海边饭馆/4级.png","./03_逐级局部/02_海边饭馆/5级.png","./03_逐级局部/02_海边饭馆/6级.png"],"captions":["临海的空木台","摆好海景圆桌和藤椅","添双人餐具和第二把椅子","桌旁撑起条纹遮阳伞","端上热汤和蜂蜜吐司","从屋檐到木台，挂起一串小圆灯"],"items":[{"title":"海景圆桌","src":"./04_透明配饰/02_海边饭馆/2级_海景圆桌.png"},{"title":"双人餐具","src":"./04_透明配饰/02_海边饭馆/3级_双人餐具.png"},{"title":"遮阳伞","src":"./04_透明配饰/02_海边饭馆/4级_遮阳伞.png"},{"title":"汤和吐司","src":"./04_透明配饰/02_海边饭馆/5级_汤和吐司.png"},{"title":"木台串灯","src":"./04_透明配饰/02_海边饭馆/6级_木台串灯.png"}]},{"file":"03_晚风剧场.jpg","name":"晚风剧场","board":"./01_三栏图板/03_晚风剧场.jpg","crops":["./03_逐级局部/03_晚风剧场/1级.png","./03_逐级局部/03_晚风剧场/2级.png","./03_逐级局部/03_晚风剧场/3级.png","./03_逐级局部/03_晚风剧场/4级.png","./03_逐级局部/03_晚风剧场/5级.png","./03_逐级局部/03_晚风剧场/6级.png"],"captions":["剧场两侧的草坪","搬来一台放映机","拉起露天白幕","排好两列弧形木凳","推来爆米花车","挂上彩旗灯串，银幕映出月光下的小帆船"],"items":[{"title":"放映机","src":"./04_透明配饰/03_晚风剧场/2级_放映机.png"},{"title":"露天白幕","src":"./04_透明配饰/03_晚风剧场/3级_露天白幕.png"},{"title":"弧形木凳","src":"./04_透明配饰/03_晚风剧场/4级_弧形木凳.png"},{"title":"爆米花车","src":"./04_透明配饰/03_晚风剧场/5级_爆米花车.png"},{"title":"彩旗灯串","src":"./04_透明配饰/03_晚风剧场/6级_彩旗灯串.png"}]},{"file":"04_铜板账房.jpg","name":"铜板账房","board":"./01_三栏图板/04_铜板账房.jpg","crops":["./03_逐级局部/04_铜板账房/1级.png","./03_逐级局部/04_铜板账房/2级.png","./03_逐级局部/04_铜板账房/3级.png","./03_逐级局部/04_铜板账房/4级.png","./03_逐级局部/04_铜板账房/5级.png","./03_逐级局部/04_铜板账房/6级.png"],"captions":["门前的两级石阶","左侧木墩放上玻璃罐","左檐挂起算盘招牌","右侧草地摆上包装台","支起条纹篷，包好礼盒","屋顶系上铜钱结，和礼盒上的金色吊牌呼应"],"items":[{"title":"玻璃罐","src":"./04_透明配饰/04_铜板账房/2级_玻璃罐.png"},{"title":"算盘招牌","src":"./04_透明配饰/04_铜板账房/3级_算盘招牌.png"},{"title":"包装台","src":"./04_透明配饰/04_铜板账房/4级_包装台.png"},{"title":"条纹篷","src":"./04_透明配饰/04_铜板账房/5级_条纹篷.png"},{"title":"铜钱结","src":"./04_透明配饰/04_铜板账房/6级_铜钱结.png"}]},{"file":"05_暖阳小院.jpg","name":"暖阳小院","board":"./01_三栏图板/05_暖阳小院.jpg","crops":["./03_逐级局部/05_暖阳小院/1级.png","./03_逐级局部/05_暖阳小院/2级.png","./03_逐级局部/05_暖阳小院/3级.png","./03_逐级局部/05_暖阳小院/4级.png","./03_逐级局部/05_暖阳小院/5级.png","./03_逐级局部/05_暖阳小院/6级.png"],"captions":["院里晾着两件衣服","种下一畦草莓苗","围起小木栅栏","添把洒水壶，草莓熟了","门边放一篮草莓","屋顶竖起草莓招牌，窗前撑开红格雨篷"],"items":[{"title":"草莓苗","src":"./04_透明配饰/05_暖阳小院/2级_草莓苗.png"},{"title":"木栅栏","src":"./04_透明配饰/05_暖阳小院/3级_木栅栏.png"},{"title":"洒水壶","src":"./04_透明配饰/05_暖阳小院/4级_洒水壶.png"},{"title":"草莓篮","src":"./04_透明配饰/05_暖阳小院/5级_草莓篮.png"},{"title":"草莓招牌","src":"./04_透明配饰/05_暖阳小院/6级_草莓招牌.png"}]},{"file":"06_林间书房.jpg","name":"林间书房","board":"./01_三栏图板/06_林间书房.jpg","crops":["./03_逐级局部/06_林间书房/1级.png","./03_逐级局部/06_林间书房/2级.png","./03_逐级局部/06_林间书房/3级.png","./03_逐级局部/06_林间书房/4级.png","./03_逐级局部/06_林间书房/5级.png","./03_逐级局部/06_林间书房/6级.png"],"captions":["书房前的草地","铺开红格野餐毯","放下装书的藤篮","撑起米白色天幕","摊开书，搁一支铅笔","天幕下挂起阅读提灯，风翻出书里夹的叶子"],"items":[{"title":"野餐毯","src":"./04_透明配饰/06_林间书房/2级_野餐毯.png"},{"title":"书篮","src":"./04_透明配饰/06_林间书房/3级_书篮.png"},{"title":"天幕","src":"./04_透明配饰/06_林间书房/4级_天幕.png"},{"title":"书和铅笔","src":"./04_透明配饰/06_林间书房/5级_书和铅笔.png"},{"title":"阅读提灯","src":"./04_透明配饰/06_林间书房/6级_阅读提灯.png"}]},{"file":"07_元气氧吧.jpg","name":"元气氧吧","board":"./01_三栏图板/07_元气氧吧.jpg","crops":["./03_逐级局部/07_元气氧吧/1级.png","./03_逐级局部/07_元气氧吧/2级.png","./03_逐级局部/07_元气氧吧/3级.png","./03_逐级局部/07_元气氧吧/4级.png","./03_逐级局部/07_元气氧吧/5级.png","./03_逐级局部/07_元气氧吧/6级.png"],"captions":["叶顶小屋旁的草地","草地上放一卷软垫","添张木矮凳，展开软垫","挂上叶旗，备好柠檬水","竖起叶片风车","白色雏菊和绿藤绕成一扇花拱门"],"items":[{"title":"软垫卷","src":"./04_透明配饰/07_元气氧吧/2级_软垫卷.png"},{"title":"木矮凳","src":"./04_透明配饰/07_元气氧吧/3级_木矮凳.png"},{"title":"树叶旗","src":"./04_透明配饰/07_元气氧吧/4级_树叶旗.png"},{"title":"叶片风车","src":"./04_透明配饰/07_元气氧吧/5级_叶片风车.png"},{"title":"藤蔓拱门","src":"./04_透明配饰/07_元气氧吧/6级_藤蔓拱门.png"}]},{"file":"08_温泉旅舍.jpg","name":"温泉旅舍","board":"./01_三栏图板/08_温泉旅舍.jpg","crops":["./03_逐级局部/08_温泉旅舍/1级.png","./03_逐级局部/08_温泉旅舍/2级.png","./03_逐级局部/08_温泉旅舍/3级.png","./03_逐级局部/08_温泉旅舍/4级.png","./03_逐级局部/08_温泉旅舍/5级.png","./03_逐级局部/08_温泉旅舍/6级.png"],"captions":["旅舍旁的空地","摆好木盆和毛巾","添木汤池，浮一颗橘子","架起竹筒引泉","门楣挂上蓝布短帘","左檐外挂起橘子吊牌，汤池里升起白汽"],"items":[{"title":"木盆毛巾","src":"./04_透明配饰/08_温泉旅舍/2级_木盆毛巾.png"},{"title":"木汤池","src":"./04_透明配饰/08_温泉旅舍/3级_木汤池.png"},{"title":"竹筒引泉","src":"./04_透明配饰/08_温泉旅舍/4级_竹筒引泉.png"},{"title":"蓝布短帘","src":"./04_透明配饰/08_温泉旅舍/5级_蓝布短帘.png"},{"title":"橘子吊牌","src":"./04_透明配饰/08_温泉旅舍/6级_橘子吊牌.png"}]},{"file":"09_松林树洞.jpg","name":"松林树洞","board":"./01_三栏图板/09_松林树洞.jpg","crops":["./03_逐级局部/09_松林树洞/1级.png","./03_逐级局部/09_松林树洞/2级.png","./03_逐级局部/09_松林树洞/3级.png","./03_逐级局部/09_松林树洞/4级.png","./03_逐级局部/09_松林树洞/5级.png","./03_逐级局部/09_松林树洞/6级.png"],"captions":["橘树下的空地","挂起一卷米白吊床","挂橡果提灯，展开吊床","树根旁放下火漆盒","挂火漆章，打开蜡盒","树梢挂起星星灯串，吊床换上红白条纹"],"items":[{"title":"吊床卷","src":"./04_透明配饰/09_松林树洞/2级_吊床卷.png"},{"title":"橡果提灯","src":"./04_透明配饰/09_松林树洞/3级_橡果提灯.png"},{"title":"火漆盒","src":"./04_透明配饰/09_松林树洞/4级_火漆盒.png"},{"title":"火漆章","src":"./04_透明配饰/09_松林树洞/5级_火漆章.png"},{"title":"星星灯串","src":"./04_透明配饰/09_松林树洞/6级_星星灯串.png"}]},{"file":"10_滴答钟楼.jpg","name":"滴答钟楼","board":"./01_三栏图板/10_滴答钟楼.jpg","crops":["./03_逐级局部/10_滴答钟楼/1级.png","./03_逐级局部/10_滴答钟楼/2级.png","./03_逐级局部/10_滴答钟楼/3级.png","./03_逐级局部/10_滴答钟楼/4级.png","./03_逐级局部/10_滴答钟楼/5级.png","./03_逐级局部/10_滴答钟楼/6级.png"],"captions":["钟楼前的石阶","种下向日葵苗","花丛里安放黄铜日晷","搭起木架，挂一枚铜铃","檐下添花环，挂齐三枚铃","塔顶竖起向日葵风轮，三枚铜铃随风摇动"],"items":[{"title":"向日葵苗","src":"./04_透明配饰/10_滴答钟楼/2级_向日葵苗.png"},{"title":"黄铜日晷","src":"./04_透明配饰/10_滴答钟楼/3级_黄铜日晷.png"},{"title":"铜铃架","src":"./04_透明配饰/10_滴答钟楼/4级_铜铃架.png"},{"title":"檐下花环","src":"./04_透明配饰/10_滴答钟楼/5级_檐下花环.png"},{"title":"花朵风轮","src":"./04_透明配饰/10_滴答钟楼/6级_花朵风轮.png"}]},{"file":"11_守望灯塔.jpg","name":"守望灯塔","board":"./01_三栏图板/11_守望灯塔.jpg","crops":["./03_逐级局部/11_守望灯塔/1级.png","./03_逐级局部/11_守望灯塔/2级.png","./03_逐级局部/11_守望灯塔/3级.png","./03_逐级局部/11_守望灯塔/4级.png","./03_逐级局部/11_守望灯塔/5级.png","./03_逐级局部/11_守望灯塔/6级.png"],"captions":["海边的红白灯塔","放下旅行箱","用指南针压住航线图","架起黄铜望远镜","挂上红白救生圈","升起船锚旗和三面信号旗，镜头映着海光"],"items":[{"title":"旅行箱","src":"./04_透明配饰/11_守望灯塔/2级_旅行箱.png"},{"title":"指南针","src":"./04_透明配饰/11_守望灯塔/3级_指南针.png"},{"title":"望远镜","src":"./04_透明配饰/11_守望灯塔/4级_望远镜.png"},{"title":"救生圈","src":"./04_透明配饰/11_守望灯塔/5级_救生圈.png"},{"title":"航海旗组","src":"./04_透明配饰/11_守望灯塔/6级_航海旗组.png"}]},{"file":"12_橡果小仓.jpg","name":"橡果小仓","board":"./01_三栏图板/12_橡果小仓.jpg","crops":["./03_逐级局部/12_橡果小仓/1级.png","./03_逐级局部/12_橡果小仓/2级.png","./03_逐级局部/12_橡果小仓/3级.png","./03_逐级局部/12_橡果小仓/4级.png","./03_逐级局部/12_橡果小仓/5级.png","./03_逐级局部/12_橡果小仓/6级.png"],"captions":["窗台下的空地","摆上橡木匣","匣边挂一把黄铜钥匙","挂橡果招牌，换上矮柜","檐下串起橡果灯","屋顶立起金色的钥匙风向标，橡果指向来风"],"items":[{"title":"橡木匣","src":"./04_透明配饰/12_橡果小仓/2级_橡木匣.png"},{"title":"黄铜钥匙","src":"./04_透明配饰/12_橡果小仓/3级_黄铜钥匙.png"},{"title":"橡果招牌","src":"./04_透明配饰/12_橡果小仓/4级_橡果招牌.png"},{"title":"橡果灯串","src":"./04_透明配饰/12_橡果小仓/5级_橡果灯串.png"},{"title":"风向标","src":"./04_透明配饰/12_橡果小仓/6级_风向标.png"}]}];
+const W=3782,H=1616,sections=[null,[0,W],[16,1118],[1126,1344],[2462,1304]];
+const $=id=>document.getElementById(id),buttons=Array.from($('views').children);
+const stage=$('stage'),frame=$('frame'),photo=$('photo'),save=$('save');
+const choices=[],levels=['一级','二级','三级','四级','五级','六级'];
+let active=3,section=0,level=2,timer=null;
+const scene=$('scene'),feature=$('newItem'),ahead=new Image();
+ahead.fetchPriority='low';
+function picture(el,url){
+  if(el.getAttribute('src')===url&&(!el.complete||el.naturalWidth>0))return;
+  el.setAttribute('aria-busy','true');
+  el.onload=()=>el.removeAttribute('aria-busy');
+  el.onerror=()=>{
+    el.removeAttribute('aria-busy');
+    if(!el.complete||el.naturalWidth)return;
+    if((el===photo)!==Boolean(section)||el.hidden)return;
+    play(false);$('failure').classList.add('open');
+  };
+  el.src=url;
+}
+function prepare(){
+  if(timer!==null)ahead.src=pages[active].crops[(level+1)%6];
+}
+function fit(){
+  if(!section)return;
+  const [x,w]=sections[section],s=Math.min(stage.clientWidth/w,stage.clientHeight/H,1);
+  frame.style.width=w*s+'px';frame.style.height=H*s+'px';
+  photo.style.width=W/w*100+'%';photo.style.left=-x/w*100+'%';
+}
+function play(on){
+  if(timer!==null)clearInterval(timer);
+  timer=on?setInterval(()=>{
+    if(scene.complete)setLevel((level+1)%6);
+  },2350):null;
+  prepare();
+  $('playlabel').textContent=on?'暂停播放':'自动播放';
+  $('play').setAttribute('aria-pressed',String(on));
+}
+function setLevel(j){
+  level=j;
+  const page=pages[active],item=page.items[j-1];
+  $('failure').classList.remove('open');
+  picture(scene,page.crops[j]);
+  $('scene').alt=page.name+' · '+levels[j];
+  $('building').textContent=page.name;
+  $('which').textContent=levels[j]+' · '+(item?'新配饰':'基础');
+  $('item').textContent=item?item.title:'初始模样';
+  $('caption').textContent=page.captions[j];
+  $('newItem').hidden=!item;$('bud').toggleAttribute('hidden',!!item);
+  if(item){
+    picture(feature,item.src);
+    $('newItem').alt=item.title;
+  }
+  choices.forEach(({b,icon},n)=>{
+    b.setAttribute('aria-pressed',String(j===n));
+    const name=levels[n]+' · '+(n?page.items[n-1].title:'基础');
+    b.setAttribute('aria-label',name);b.title=name;
+    if(n)picture(icon,page.items[n-1].src);
+  });
+  prepare();
+}
+function selectView(i){
+  section=i;play(false);
+  buttons.forEach((button,j)=>button.setAttribute('aria-pressed',String(j===i)));
+  $('steps').hidden=i!==0;frame.hidden=i===0;
+  photo.alt=pages[active].name+' · '+buttons[section].textContent;
+  $('failure').classList.remove('open');
+  if(i===0)setLevel(level);
+  else{fit();picture(photo,pages[active].board)}
+}
+function show(i){
+  active=(i+pages.length)%pages.length;
+  const page=pages[active];
+  $('index').textContent=String(active+1).padStart(2,'0')+' / '+pages.length;
+  pages.forEach((p,j)=>p.button.setAttribute('aria-current',String(j===active)));
+  $('failure').classList.remove('open');
+  save.download=page.file;save.href=page.board;save.title=page.file;
+  save.setAttribute('aria-label','下载 '+page.file);
+  selectView(section);
+}
+$('retry').onclick=()=>selectView(section);
+buttons.forEach((b,i)=>b.onclick=()=>selectView(i));
+levels.forEach((name,j)=>{
+  const b=document.createElement('button'),icon=j?document.createElement('img'):$('bud').cloneNode(true);
+  if(j){icon.alt='';icon.fetchPriority='low';}else icon.removeAttribute('id');
+  const text=document.createElement('span');text.textContent=name;
+  b.appendChild(icon);b.appendChild(text);$('choices').appendChild(b);
+  b.onclick=()=>{play(false);setLevel(j)};choices.push({b,icon});
+});
+pages.forEach((p,i)=>{
+  const b=document.createElement('button');
+  b.textContent=p.name;b.onclick=()=>show(i);
+  $('names').appendChild(b);p.button=b;
+});
+$('prev').onclick=()=>show(active-1);
+$('next').onclick=()=>show(active+1);
+$('play').onclick=()=>play(timer===null);
+window.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+  if(!section&&/^[1-6]$/.test(e.key)){play(false);setLevel(Number(e.key)-1);return}
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();show(active+(e.key==='ArrowLeft'?-1:1));
+    if(pages.some(p=>p.button===e.target))pages[active].button.focus();
+  }
+});
+window.addEventListener('resize',fit);
+window.addEventListener('pagehide',()=>play(false));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)});
+if(typeof ResizeObserver!=='undefined')new ResizeObserver(fit).observe(stage);
+show(3);
+
+</script>
+</body>
+</html>

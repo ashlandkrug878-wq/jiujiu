@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8f3e8">
+<title>月牙湾的一天 · 插画光影对照 · 啾啾岛 Jotbird</title>
+<style>
+:root{--text:#443c31;--muted:#736959;--paper:#f8f3e8;--deep:#2e6259;--ink:#a85633;--line:#ccbfa9;--sub:#e6deca;--active:#efe0c6;--track:#d4c9b5}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{min-height:100%;color:var(--text);font:15px/1.5 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:var(--paper);transition:background-color 2s}
+body[data-season="1"]{--paper:#f1f4e8;--active:#f3e4c0}
+body[data-season="2"]{--paper:#faf3e5;--active:#f5dfc2}
+body[data-season="3"]{--paper:#f7e9dc;--active:#f7d3b7}
+body[data-season="4"]{--paper:#e5e9ec;--active:#cedae7;--deep:#34526a;--ink:#394d72;--text:#283842;--muted:#4e6271;--track:#b1bdc9;--line:#a7b5bf}
+button,input{font:inherit;color:inherit;appearance:none;-webkit-appearance:none;cursor:pointer}
+button{border:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0;background:none;min-height:38px;white-space:nowrap;touch-action:manipulation;transition:color .15s,background-color .2s}
+button:disabled{opacity:.45;cursor:default}
+button:active:not(:disabled){transform:translateY(1px)}
+button:focus-visible,input:focus-visible,.stage:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+svg{display:block;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;fill:none;width:19px;height:19px}
+main{--aside:clamp(330px,31vw,430px);--gap:clamp(28px,5.1vw,96px);--width:min(calc(100vw - var(--gap) - var(--aside) - 64px),calc(75vh - 38px),900px);display:grid;grid-template-columns:var(--width) var(--aside);column-gap:var(--gap);grid-template-rows:1fr auto auto auto 1fr;grid-template-areas:"art ." "art header" "art times" "art actions" "art .";padding:24px 0;align-items:center}
+.stage{grid-area:art;position:relative;aspect-ratio:3/4;width:100%;overflow:hidden;isolation:isolate;box-shadow:0 2px 5px #46301c16, 0 15px 45px -18px #49392155;touch-action:manipulation;user-select:none;-webkit-user-select:none;background:#eee1cd;cursor:zoom-in;border-radius:4px}
+#layer{position:absolute;inset:0;transform-origin:center;will-change:transform}
+.stage img,.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none}
+.stage video::-webkit-media-controls{display:none!important}
+.stage.zoomed{cursor:grab;touch-action:none}
+.stage.moving{cursor:grabbing}
+#loading{position:absolute;inset:45% 0 auto;text-align:center;color:#605541;font-size:14px}
+header{grid-area:header}
+.brand{display:flex;align-items:center;gap:9px;color:var(--deep);margin-bottom:14px;font-size:16px;font-weight:600;letter-spacing:.065em}
+.brand em{font-family:Georgia,serif;font-size:17px;font-weight:500;letter-spacing:.025em}
+.brand svg{width:37px;height:36px;stroke-width:1.6}
+h1{font-size:clamp(32px,3vw,46px);line-height:1.23;margin:0 0 11px;font-weight:650;letter-spacing:.065em;font-family:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif}
+.sub,.tip{color:var(--muted);margin:0;font-size:14px}
+.times{grid-area:times;margin:30px 0 18px}
+#slots{display:flex;justify-content:space-between;gap:4px}
+.slot{flex:1;position:relative;flex-direction:column;gap:5px;font-size:14px;border-radius:12px;height:80px;min-width:0}
+.slot svg{width:30px;height:30px;stroke-width:1.5}
+.slot[aria-current="true"]{background:var(--active);color:var(--ink);font-weight:600}
+.slot[aria-pressed="true"]::before{content:"";position:absolute;top:8px;right:9px;width:6px;height:6px;border-radius:50%;background:currentColor}
+.actions{grid-area:actions}
+.playback,.optics,.mini,.segment{display:flex;align-items:center}
+.playback{justify-content:space-between;gap:14px;margin-bottom:19px}
+.playback button{font-size:14px;border-radius:100px;min-height:42px}
+#play{padding:0 22px;background:var(--deep);color:#fffefa}
+#all{color:var(--deep);padding:0 13px}
+#all svg{width:18px;height:18px}
+#all[aria-pressed="true"]{border:1px solid var(--deep)}
+#state{font-size:12px;color:var(--muted);min-width:4em;text-align:right}
+.segment{justify-content:space-between;font-size:12px;font-variant-numeric:tabular-nums;gap:14px;color:var(--muted);margin-top:10px}
+input[type=range]{margin:0;border-radius:6px;background:linear-gradient(to right,var(--deep) 0%,var(--deep) var(--fraction,0%),var(--track) var(--fraction,0%),var(--track) 100%);height:4px;min-width:0;flex:1;width:100%;touch-action:none}
+input[type=range]::-webkit-slider-thumb{appearance:none;background:var(--deep);width:13px;height:13px;border:2px solid var(--paper);border-radius:50%;box-shadow:0 0 0 1px var(--deep)}
+input[type=range]::-moz-range-thumb{background:var(--deep);width:10px;height:10px;border-radius:50%;border:2px solid var(--paper);box-shadow:0 0 0 1px var(--deep)}
+#clock{min-width:68px;display:inline-block;white-space:nowrap;text-align:right}
+.optics{gap:9px;justify-content:space-between;border-top:1px dashed var(--line);padding-top:17px}
+.mini{gap:3px}
+.mini button{min-width:33px;border-radius:6px}
+.mini #reset{min-width:47px;font-size:13px;color:var(--deep);font-variant-numeric:tabular-nums}
+#save{font-size:14px;color:var(--deep)}
+#message{font-size:13px;color:var(--muted);margin-top:9px;height:22px}
+dialog{border:0;box-shadow:0 22px 90px #1b10076b;max-height:90vh;width:min(90vw,560px);padding:14px;background:var(--paper);border-radius:11px}
+dialog::backdrop{background:#0c1119b0}
+dialog img{width:100%;max-height:69vh;object-fit:contain}
+dialog section{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}
+dialog section a{text-decoration:underline;text-underline-offset:.22em;color:var(--deep)}
+@media(hover:hover){.slot:hover,.mini button:hover:not(:disabled),#all:hover{background:#899a741f}.slot[aria-current="true"]:hover{background:var(--active)}#save:hover{text-decoration:underline;text-underline-offset:5px}#play:hover{filter:brightness(1.14)}}
+@media(max-width:819px) and (min-aspect-ratio:1/1){main{--aside:min(46vw,335px);--gap:20px;--width:min(calc(100vw - 48px - var(--aside)),calc(75svh - 20px));padding:10px 0}h1{font-size:26px;margin:0}.brand{margin-bottom:4px}.brand svg{height:28px}.sub{display:none}.times{margin:10px 0}.slot{height:60px;font-size:13px}.slot svg{height:24px}.playback{margin:0 0 8px;gap:2px}#play{padding:0 14px}.optics{padding-top:6px}#message{margin:0;font-size:12px}}
+@media(max-aspect-ratio:1/1),(max-width:550px){
+main{--width:min(calc(100vw - 26px),max(244px,calc(75vh - 178px)));--width:min(calc(100vw - 26px),max(244px,calc(75svh - 178px)));display:flex;flex-direction:column;gap:0;width:min(640px,calc(100vw - 26px));padding:8px 0 9px}
+header{display:flex;align-items:center;justify-content:space-between;width:100%;margin:0 0 7px}
+h1{font-size:23px;line-height:1.55;margin:0;letter-spacing:.05em}.brand{margin:0;gap:5px;font-size:13px}.brand em{font-size:14px}.brand svg{width:28px;height:29px}
+.sub{display:none}.stage{order:2;width:var(--width);max-width:100%;align-self:center;border-radius:3px}
+.times,.actions{order:3;width:100%;max-width:500px}
+.times{margin:10px 0 5px}
+.slot{height:55px;gap:1px;font-size:13px;border-radius:9px}.slot svg{width:25px;height:25px}
+.segment{margin-top:5px;gap:13px}
+.actions{position:relative;display:flex;flex-direction:row;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px}
+.playback{margin:0;gap:4px}.playback button{font-size:13px;min-height:37px}
+#play{padding:0 13px}#all{padding:0 9px}
+.optics{border:none;margin:0;padding:0;gap:4px}
+.mini{gap:0}.mini button{min-width:33px}.mini #reset{min-width:40px}#save{min-width:35px;font-size:13px}
+#state{display:none}#message{width:100%;font-size:12px;text-align:center;margin:2px 0 0;height:18px}
+}
+@media(max-width:549px),(max-width:680px) and (orientation:landscape){#save span{display:none}#save{min-width:32px}#all svg{display:none}}
+@media(max-width:370px){.brand em{display:none}h1{font-size:20px}#play{padding:0 10px}#all{padding:0 6px}.mini button{min-width:28px}.mini #reset{min-width:35px}.optics{gap:0}}
+.comp{width:100%;margin:15px 0 0;padding:15px 0 0;border-top:1px dashed var(--line)}
+.comp .info{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;gap:5px;margin-bottom:7px}
+.comp strong{font-weight:550;letter-spacing:.06em}
+.comp #switchpic{font-size:12px;min-height:25px;color:var(--deep);text-decoration:underline;text-underline-offset:3px}
+.comp img{display:block;border-radius:5px;aspect-ratio:3/2;width:100%;height:auto;box-shadow:0 2px 10px #58402a16}
+.comp #opendetail{min-height:0;display:block;width:100%;cursor:zoom-in}
+.comp #detail{font-size:13px;color:var(--muted);margin:10px 0 0;line-height:1.55}
+#illustration{width:min(87vw,960px)}
+#illustration img{display:block;height:auto;max-height:76vh}
+@media(min-aspect-ratio:1/1) and (min-width:820px){
+ main{grid-template-rows:auto auto auto;grid-template-areas:"art header" "art times" "art actions";align-content:center}
+ .times{margin:18px 0 14px}.slot{height:66px}.brand{margin:0 0 6px}
+ .actions{align-self:start}.stage{align-self:center}h1{margin:0}
+ .playback{margin-bottom:12px}.optics{padding-top:9px}#message{height:auto;margin:4px 0}
+ .comp #opendetail img{max-height:clamp(150px,calc(100svh - 522px),306px);object-fit:contain;box-shadow:none}
+}
+@media(max-height:705px) and (min-aspect-ratio:1/1){
+ .comp{margin-top:6px;padding-top:6px}.comp #opendetail img{height:100px;max-height:100px;object-fit:contain;box-shadow:none}
+ .comp #detail{display:none}.sub{display:none}.slot{height:55px}.times{margin:8px 0}.brand{display:none}
+}
+@media(max-aspect-ratio:1/1),(max-width:550px){.comp{margin-top:5px}.comp .info{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<noscript><style>#loading,.times,.actions{display:none}</style></noscript></head>
+<body>
+<main>
+<header>
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M6 26a16 16 0 1 1 28 0M2 29q6-5 12 0t12 0t12 0M8 34q4-3 9 0t11 0"/><path fill="#e9ad61" stroke="#b47233" d="M24 8c-8 1-11 10-6 15 4 4 10 3 13-1-11 2-13-9-7-14Z"/><path d="m12 14 .3 4m-2-2 4-.5m16-3v3m-1.5-1.5h3"/></svg>啾啾岛 <em>Jotbird</em></div>
+<h1>月牙湾的一天</h1><p class="sub">清晨到夜晚，跟着光看岛上的变化。</p>
+</header>
+<div id="stage" class="stage" role="group" aria-label="月牙湾全景，可双击放大，方向键平移，Esc 回到全景" tabindex="0">
+  <div id="layer"><video id="movie" muted playsinline preload="auto" src="06_五时段/五时段样片.mp4" disablepictureinpicture aria-label="月牙湾五时段无声动画"></video><img id="still" src="06_五时段/01_月牙湾_清晨.png" fetchpriority="high" alt="月牙湾的玻璃灯塔、信风邮局与十二栋岛上建筑"></div>
+  <div id="loading">晨光正在靠岸…</div>
+</div>
+<div class="times">
+<nav id="slots" aria-label="选择一个时段停留">
+<button class="slot" aria-pressed="false" aria-current="true"><svg viewBox="0 0 32 32"><path d="M3 23h26M7 27h18M8 22a8 8 0 0 1 16 0M16 10V5M4 14l3 2m19 0 3-2M9 8l2 3m12-3-2 3"/></svg>清晨</button>
+<button class="slot" aria-pressed="false"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="7"/><path d="M16 2v4M16 26v4M2 16h4m20 0h4M6 6l3 3m14 14 3 3M6 26l3-3M23 9l3-3"/></svg>中午</button>
+<button class="slot" aria-pressed="false"><svg viewBox="0 0 32 32"><circle cx="17" cy="14" r="6.5"/><path d="M17 2v2M8 5l2 2M5 14h2m18-8-2 2M27 14h2M4 26c-2-7 6-9 9-4 2-5 10-4 10 1 5-2 7 5 2 5H7c-2 0-3-1-3-2Z" fill="var(--paper)"/></svg>午后</button>
+<button class="slot" aria-pressed="false"><svg viewBox="0 0 32 32"><path d="M3 22h26M8 26h16m-12 3h8M8 22a8 8 0 1 1 16 0m-8-11V3m-3 5 3 3 3-3M7 15l-3-2m21 2 3-2"/></svg>黄昏</button>
+<button class="slot" aria-pressed="false"><svg viewBox="0 0 32 32"><path d="M25 23A12 12 0 0 1 12 5a12 12 0 1 0 13 18ZM23 4v8m-4-4h8m0 6v4m-2-2h4"/></svg>夜晚</button>
+</nav>
+<div class="segment"><input type="range" id="seek" min="0" max="44.97" step="0.01" value="0" aria-label="播放进度"><span id="clock">0:00 / 0:45</span></div>
+</div>
+<div class="actions">
+<div class="playback">
+<button id="play"><svg id="pauseMark" viewBox="0 0 24 24" stroke-width="3.3"><path d="M8 5v14M16 5v14"/></svg><svg id="playMark" hidden viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></svg><span>暂停</span></button>
+<button id="all" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 0 1 14-5l2 2m0-5v5h-5M20 13a8 8 0 0 1-14 5l-2-2m0 5v-5h5"/></svg>循环全天</button>
+<span id="state">清晨</span>
+</div>
+<div class="optics">
+<div class="mini" role="group" aria-label="缩放视图">
+<button id="minus" aria-label="缩小" title="缩小"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/></svg></button>
+<button id="reset" title="回到全景" aria-label="回到全景">全景</button>
+<button id="plus" aria-label="放大" title="放大"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></button>
+</div>
+<button id="save" title="保存当前帧" aria-label="保存当前帧为 PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>保存当前帧</span></button>
+</div>
+<p id="message" role="status">点选时段停留，双击画面放大。</p>
+<section class="comp">
+<div class="info"><strong id="artname">海边饭馆 · 清晨</strong><button id="switchpic" hidden>换一张参考</button></div>
+<button id="opendetail" title="放大参考插画"><img id="artwork" alt="原插画光影参考"></button>
+<p id="detail"></p>
+</section>
+</div>
+</main>
+<dialog id="illustration"><section><strong id="largeTitle"></strong><button id="backart">关闭</button></section><img alt="参考插画大图" id="largeArt"></dialog>
+<dialog id="export"><section><a id="dl" download>下载原尺寸 PNG</a><button id="close">关闭</button></section><img alt="当前画面，手机上可长按保存"></dialog>
+<noscript>用浏览器打开并启用脚本，就能播放月牙湾的一天。</noscript>
+<script id="main">
+'use strict';
+const by=id=>document.getElementById(id);
+const movie=by('movie'),still=by('still'),stage=by('stage'),layer=by('layer'),slots=Array.from(document.querySelectorAll('.slot'));
+const jpg=["06_五时段/01_月牙湾_清晨.png","06_五时段/02_月牙湾_中午.png","06_五时段/03_月牙湾_午后.png","06_五时段/04_月牙湾_黄昏.png","06_五时段/05_月牙湾_夜晚.png"];
+const names=slots.map(b=>b.textContent.trim());
+const refs=["06_五时段/预览/01_海边饭馆_清晨.jpg","06_五时段/预览/02_海边饭馆_中午.jpg","06_五时段/预览/03_海边饭馆_午后.jpg","06_五时段/预览/04_捞起漂流瓶_黄昏.jpg","06_五时段/预览/05_深夜亮灯同盟_夜晚.jpg","06_五时段/预览/06_海边饭馆_黄昏.jpg","06_五时段/预览/07_海边饭馆_夜晚.jpg"];
+const refNotes=['右边的钟楼先沾到晨光，桥下的薄雾还没散。','太阳升到高处，短短的影子藏在屋檐和树下。','阳光从左边斜照过来，树影穿过吊床，铺上石板路。','天边的金色落在浪尖上，海水还留着蓝绿。','灯光落在石路上，海面映着几道细细的金光。','纸灯刚刚亮起，暖光落在门帘边。','门口的灯笼照亮台阶，屋瓦仍然看得出原来的红色。'];
+const refNames=['海边饭馆 · 清晨','海边饭馆 · 中午','海边饭馆 · 午后','捞起漂流瓶 · 黄昏','深夜亮灯同盟 · 夜晚','海边饭馆 · 黄昏','海边饭馆 · 夜晚'];
+let illustration=0,wasRunning=false;
+function reference(k){
+  illustration=k;by('artname').textContent=refNames[k];by('artwork').src=refs[k];by('artwork').alt=refNames[k];
+  by('switchpic').hidden=k<3;by('switchpic').textContent=k>4?'返回主参考':'看海边饭馆';
+  by('detail').textContent=refNotes[k];
+}
+by('switchpic').onclick=()=>reference(illustration>4?illustration-2:illustration+2);
+by('opendetail').onclick=()=>{
+  if(!by('illustration').showModal)return;
+  wasRunning=running;running=false;play();
+  by('largeTitle').textContent=refNames[illustration];by('largeArt').src=refs[illustration];by('illustration').showModal();
+};
+by('backart').onclick=()=>by('illustration').close();
+by('illustration').addEventListener('close',()=>{running=wasRunning;tickAt=performance.now();play()});
+const clamp=(x,min,max)=>Math.min(max,Math.max(min,x));
+let source='loading', fixed=-1, active=0, running=true, pending=0, scrubbing=false, relooping=false, tickAt=0, lastClock=-1;
+const pointerTime=()=>source==='video'?movie.currentTime:pending;
+const fmt=s=>'0:'+String(Math.max(0,Math.floor(s))).padStart(2,'0');
+function say(){
+  by('message').textContent=z>1?'拖动画面查看细节，点倍率回到全景。':source==='stills'?'当前为静帧，点选时段可切换。':fixed>=0?'时段已固定，点「循环全天」恢复。':'点选时段停留，双击画面放大。';
+}
+function update(t,force=false){
+  const i=clamp(Math.floor((t+1.5)/9)%5,0,4), slot=fixed>=0?fixed:i;
+  if(active!==slot || force){
+    if(active!==slot || !by('artwork').src)reference(slot);
+    active=slot;document.body.dataset.season=''+slot;
+    slots.forEach((b,j)=>{b.setAttribute('aria-pressed',''+(fixed===j));b.setAttribute('aria-current',''+(active===j))});
+    by('all').setAttribute('aria-pressed',''+(fixed<0));
+    by('state').textContent=(fixed>=0?'停在':'')+names[slot];
+  }
+  let a=fixed<0?0:fixed*9,d=fixed<0?45:6;
+  if(force){by('seek').max=d-.045;say()}
+  const pos=clamp(t-a,0,d-.045);
+  if(!scrubbing)by('seek').value=pos;
+  by('seek').style.setProperty('--fraction',100*pos/d+'%');
+  if(lastClock!==Math.floor(pos)||force){by('clock').textContent=fmt(pos)+' / '+fmt(d);lastClock=Math.floor(pos)}
+}
+function showPlaying(){
+  by('playMark').toggleAttribute('hidden',running);by('pauseMark').toggleAttribute('hidden',!running);
+  by('play').querySelector('span').textContent=running?'暂停':'播放';
+}
+function showStill(i){
+  if(!jpg.length)return;
+  if(still.getAttribute('src')!==jpg[i])still.src=jpg[i];
+  still.hidden=false;by('loading').hidden=true;
+}
+let requestID=0;
+function play(){
+  const k=++requestID;
+  if(source==='video'){
+    if(running){
+      movie.play().catch(()=>{if(k!==requestID)return;running=false;showPlaying();by('message').textContent='点播放继续看岛上的一天。'});
+    }else movie.pause();
+  }
+  showPlaying();
+}
+function jump(t){
+  pending=clamp(t,0,44.95);
+  if(source==='video'){movie.currentTime=pending}
+  else if(jpg.length)showStill(fixed>=0?fixed:Math.floor((pending+1.5)/9)%5);
+  update(pending,true);
+}
+function select(i){
+  fixed=i;relooping=false;running=source!=='stills';jump(i*9);play();
+}
+slots.forEach((b,i)=>b.onclick=()=>select(i));
+by('all').onclick=()=>{
+  if(source==='stills'){fixed=-1;running=true;tickAt=performance.now();update(pending,true);play();return}
+  if(fixed===-1)jump(0);
+  fixed=-1;running=true;relooping=false;update(pointerTime(),true);play();
+};
+by('play').onclick=()=>{if(source==='stills'&&fixed>=0){fixed=-1;update(pending,true)}running=!running;tickAt=performance.now();play()};
+by('seek').addEventListener('input',e=>{
+  if(!scrubbing){scrubbing=true;if(source==='video')movie.pause()}
+  jump((fixed<0?0:fixed*9)+Number(e.target.value))
+});
+by('seek').addEventListener('change',()=>{scrubbing=false;tickAt=performance.now();play()});
+function sync(){
+  if(source==='video'&&!scrubbing){
+    const t=movie.currentTime;
+    if(fixed>=0&&running&&!movie.seeking&&!relooping&&t>=fixed*9+5.98){
+      relooping=true;movie.currentTime=fixed*9;update(fixed*9);return;
+    }
+    if(!movie.seeking)update(t);
+  }
+}
+function frame(ts){
+  if(source==='video'&&running)sync();
+  if(source==='stills'&&running&&!scrubbing){
+    if(!tickAt)tickAt=ts;pending=(pending+Math.max(0,ts-tickAt)/1000)%45;tickAt=ts;
+    const i=Math.floor((pending+1.5)/9)%5;
+    if(i!==active)showStill(i);update(pending)
+  }
+  requestAnimationFrame(frame)
+}
+movie.addEventListener('timeupdate',sync);
+movie.addEventListener('seeked',()=>{relooping=false;sync()});
+function videoReady(){
+  if(source==='video'||movie.readyState<2)return;
+  movie.hidden=false;
+  source='video';still.hidden=true;by('loading').hidden=true;
+  if(pending>0)movie.currentTime=pending;movie.loop=true;play();update(pending,true);
+}
+movie.addEventListener('loadeddata',videoReady);
+movie.addEventListener('canplay',videoReady);
+function fail(){
+  if(source==='stills')return;
+  if(!jpg.length){by('loading').hidden=false;by('loading').textContent='请换用支持 MP4 的浏览器打开。';running=false;showPlaying();return}
+  pending=active*9;source='stills';tickAt=0;movie.pause();movie.hidden=true;running=fixed<0&&running;showStill(active);showPlaying();update(pending,true);
+}
+movie.addEventListener('error',fail);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)return;tickAt=performance.now();sync();if(running&&movie.paused&&source==='video')play()});
+let z=1,tx=0,ty=0,drag=null,lastTap=0,prevTap=[0,0];
+function render(){
+  const w=stage.clientWidth,h=stage.clientHeight;
+  tx=clamp(tx,-w*(z-1)/2,w*(z-1)/2);ty=clamp(ty,-h*(z-1)/2,h*(z-1)/2);
+  layer.style.transform='translate('+tx+'px,'+ty+'px) scale('+z+')';
+  stage.classList.toggle('zoomed',z>1);by('minus').disabled=z<=1;by('plus').disabled=z>=4;
+  by('reset').textContent=z===1?'全景':Number(z.toFixed(1))+'×';say()
+}
+function scaleTo(k,x,y){
+  const r=stage.getBoundingClientRect(),nx=x===undefined?0:x-r.left-r.width/2,ny=y===undefined?0:y-r.top-r.height/2;
+  const prev=z;z=clamp(k,1,4);
+  tx=nx-(nx-tx)*z/prev;ty=ny-(ny-ty)*z/prev;render()
+}
+by('plus').onclick=()=>scaleTo(z+.5);by('minus').onclick=()=>scaleTo(z-.5);by('reset').onclick=()=>scaleTo(1);
+stage.addEventListener('pointerdown',e=>{
+  if(!e.isPrimary||e.button!==0)return;
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,tx,ty,time:performance.now(),moved:false};
+  stage.setPointerCapture(e.pointerId);if(z>1)stage.classList.add('moving');
+});
+stage.addEventListener('pointermove',e=>{
+  if(!drag||drag.id!==e.pointerId)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  if(Math.hypot(dx,dy)>5)drag.moved=true;
+  if(z>1&&drag.moved){tx=drag.tx+dx;ty=drag.ty+dy;render()}
+});
+function finish(e){
+  if(!drag||drag.id!==e.pointerId)return;
+  const now=performance.now();
+  if(e.type==='pointerup'&&!drag.moved&&now-drag.time<320){
+    if(lastTap&&now-lastTap<350&&Math.hypot(prevTap[0]-e.clientX,prevTap[1]-e.clientY)<30){scaleTo(z>1?1:2.2,e.clientX,e.clientY);lastTap=0}
+    else {lastTap=now;prevTap=[e.clientX,e.clientY]}
+  }else lastTap=0;
+  drag=null;stage.classList.remove('moving')
+}
+stage.addEventListener('pointerup',finish);stage.addEventListener('pointercancel',finish);
+stage.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey||z>1){e.preventDefault();scaleTo(z+(e.deltaY>0?-.2:.2),e.clientX,e.clientY)}},{passive:false});
+window.addEventListener('resize',render);
+stage.addEventListener('keydown',e=>{
+  const shifts={ArrowLeft:[40,0],ArrowRight:[-40,0],ArrowUp:[0,40],ArrowDown:[0,-40]};
+  if(e.key==='Escape'||e.key==='0')scaleTo(1);
+  else if(e.key==='+'||e.key==='=')scaleTo(z+.5);
+  else if(e.key==='-')scaleTo(z-.5);
+  else if(e.key===' '){e.preventDefault();by('play').click()}
+  else if(z>1&&shifts[e.key]){e.preventDefault();tx+=shifts[e.key][0];ty+=shifts[e.key][1];render()}
+});
+let latest='';
+by('save').onclick=()=>{
+  if(source==='video'&&movie.seeking){by('message').textContent='正在切换画面，请稍后保存。';return}
+  const view=(source==='video'&&movie.readyState>=2)?movie:still;
+  const c=document.createElement('canvas');c.width=view.videoWidth||view.naturalWidth||0;c.height=view.videoHeight||view.naturalHeight||0;
+  if(!c.width||!c.height){by('message').textContent='请等画面载入后再保存。';return}
+  c.getContext('2d').drawImage(view,0,0);const when=names[active],stamp=Math.floor(pointerTime()*100)/100;
+  try{c.toBlob(b=>{
+    if(!b){by('message').textContent='无法导出，请再试一次。';return}
+    if(latest)URL.revokeObjectURL(latest);
+    latest=URL.createObjectURL(b);const dl=by('dl');
+    dl.href=latest;dl.download='啾啾岛_月牙湾_'+when+'_'+stamp.toFixed(2)+'s.png';
+    by('export').querySelector('img').src=latest;
+    if(by('export').showModal)by('export').showModal();else dl.click()
+  },'image/png')}
+  catch(e){
+    const dl=by('dl');
+    dl.href=jpg[active];dl.download='月牙湾_'+when+'.png';
+    by('export').querySelector('img').src=jpg[active];
+    if(by('export').showModal)by('export').showModal();else dl.click();
+    by('message').textContent='当前浏览器无法截帧，可保存这个时段的原图。'
+  }
+};
+by('close').onclick=()=>by('export').close();
+by('loading').hidden=!!jpg.length;render();update(0,true);showPlaying();requestAnimationFrame(frame);
+(function init(){
+  movie.defaultMuted=true;movie.muted=true;movie.playsInline=true;movie.loop=true;
+  if(movie.error){fail();return}
+  if(movie.readyState>=2){videoReady();return}
+  setTimeout(()=>{if(source==='loading'&&movie.readyState<2)fail()},12000);
+})();
+</script>
+</body>
+</html>

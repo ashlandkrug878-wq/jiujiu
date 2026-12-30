@@ -157,3 +157,11 @@ A04、C04、C06 采用本次重绘定稿，其余六张沿用选定原图。九�
 2026 年 12 月 30 日封板。海边饭馆从清晨到夜晚的五张光影参考，清晨沿用 A04 原画。
 
 [在看板切换时段](https://ashlandkrug878-wq.github.io/jiujiu/#brand-light) · [光影规范](./五个时段的光影/00_五个时段的光影.md) · [高清对照图](./五个时段的光影/海边饭馆的一天_五个时段光影对照.jpg)
+
+### 3.5 建筑与岛屿场景体系 · 月牙湾
+
+2026 年 12 月 31 日封版。全景沿用 C 版水彩与彩铅画风。中午定色，清晨和午后拉开光向，黄昏与夜晚保持柔和。公共环境对照看刚上岛与记录一年后，建筑成长另看 6 张同级全景。
+
+12 栋建筑以 1 级为基础，2 至 6 级每级新增一件独立主配饰。共 60 件，另有 28 张配套或状态图。门前、窗面和通行路线保持畅通。
+
+[下载高清手册与样片](https://ashlandkrug878-wq.github.io/jiujiu/品牌/月牙湾/#bay-originals) · [封版手册 PDF · 16 页](https://ashlandkrug878-wq.github.io/jiujiu/品牌/月牙湾/00_总览/啾啾岛_月牙湾_3.5封版手册.pdf) · [在看板看月牙湾](https://ashlandkrug878-wq.github.io/jiujiu/#brand-bay) · [封版规范与配饰表](./月牙湾/README.md) · [建筑图鉴](https://ashlandkrug878-wq.github.io/jiujiu/品牌/月牙湾/建筑图鉴.html) · [五时段动效](https://ashlandkrug878-wq.github.io/jiujiu/品牌/月牙湾/光影预览.html) · [环境对照](./月牙湾/07_环境成长/刚上岛与记录一年后.png)
