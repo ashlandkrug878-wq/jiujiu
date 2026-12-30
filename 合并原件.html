@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>月牙湾 · 保存高清原件</title>
+<style>body{max-width:39rem;margin:10vh auto;padding:0 1.4rem;background:#faf6ec;color:#453e32;font:16px/1.85 sans-serif}h1,a,b{color:#255447}small{color:#945130}input{max-width:100%;font-size:15px}input::file-selector-button{border:0;border-radius:8px;color:white;background:#255447;padding:12px 16px;margin-right:12px}section{padding:1.4rem 0;border-top:1px solid #cfc8b8;margin-top:1.4rem}a{display:block;padding:.5rem 0;font-weight:bold}</style>
+<small>啾啾岛　/　JOTBIRD　·　3.5</small><h1>月牙湾高清原件</h1><p>打开「品牌 / 月牙湾 / 08_高清原件」，一次选中全部 8 个 .bin 文件。也可以只选同名的 4 个分卷。文件只在本机合并。</p>
+<input type="file" multiple accept=".bin" aria-label="选择分卷"><section aria-live="polite">封版手册共 16 页，样片为 45 秒无声循环。</section>
+<script>
+const entries=[{"id": "handbook", "label": "封版手册", "filename": "啾啾岛_月牙湾_3.5封版手册.pdf", "preview": "00_总览/啾啾岛_月牙湾_3.5封版手册.pdf", "mime": "application/pdf", "size": 42560259, "sha256": "717f22b94a82c95ff44e52ea550c5dfac828412f3779e6fdb3be3e338ea3e376", "parts": [{"path": "08_高清原件/handbook-01.bin", "size": 10640065, "sha256": "fa48b77994b4926bed3586ebf718c4249c5d48998c015330e4eaa9863baf5946"}, {"path": "08_高清原件/handbook-02.bin", "size": 10640065, "sha256": "da41a0c3e911f9475aee86a12bbeba21547149ab0fe0fd478bb040ef2fc07eef"}, {"path": "08_高清原件/handbook-03.bin", "size": 10640065, "sha256": "33bc7699b8db57b722918e16b8764415bd522294851431ebec5d32a4ecdc8f37"}, {"path": "08_高清原件/handbook-04.bin", "size": 10640064, "sha256": "1af30c5e3a1eac7d6c064d8c808d80522589ac63a323071da3c1698ea076882c"}]}, {"id": "movie", "label": "五时段样片", "filename": "啾啾岛_月牙湾C版_日光调整样片.mp4", "preview": "06_五时段/五时段样片.mp4", "mime": "video/mp4", "size": 41492615, "sha256": "86dac5aebd4df55d5095dc0d0adc48046b6aa4aace34a70a0c9fbec4abaaded1", "parts": [{"path": "08_高清原件/movie-01.bin", "size": 10373154, "sha256": "b296b36ed28c04c9d7551575dace23825b246ca8c6c195643d576696fc21eea9"}, {"path": "08_高清原件/movie-02.bin", "size": 10373154, "sha256": "c622c544b632a56da9cf465ad8ec7eaca9c4d7ad213afb112136c397655a45af"}, {"path": "08_高清原件/movie-03.bin", "size": 10373154, "sha256": "376c15e6b3e87657cf733d7778a10145a86710eb81a15e754cfdd88c4001251e"}, {"path": "08_高清原件/movie-04.bin", "size": 10373153, "sha256": "27b0f0bb44b3b4e1beb341c5b80e0273227fdb7ea75b62046a459b3e86ebfd68"}]}],box=document.querySelector('section'), urls=[];
+document.querySelector('input').onchange=async function(){
+ this.disabled=true;
+ try {
+  urls.splice(0).forEach(x=>URL.revokeObjectURL(x));
+  box.textContent='正在校验…';
+  const chosen=new Map([...this.files].map(f=>[f.name,f]));
+  const result=document.createDocumentFragment();
+  for(const e of entries){
+   const parts=e.parts.map(p=>chosen.get(p.path.split('/').pop()));
+   if(!parts.some(Boolean))continue;
+   if(parts.some((p,i)=>!p||p.size!==e.parts[i].size))throw Error(e.label+'的分卷不完整，请重新选择同名的四个文件。');
+   const file=new Blob(parts,{type:e.mime});
+   const dig=await crypto.subtle.digest('SHA-256',await file.arrayBuffer());
+   if(Array.from(new Uint8Array(dig),x=>x.toString(16).padStart(2,'0')).join('')!==e.sha256)throw Error('分卷校验失败，请检查是否使用了同一版本。');
+   const a=document.createElement('a');a.href=URL.createObjectURL(file);urls.push(a.href);a.download=e.filename;a.textContent='保存'+e.label+' · '+(file.size/1e6).toFixed(1)+' MB';result.append(a);
+  }
+  if(!result.childNodes.length)throw Error('请选择手册或样片的 .bin 分卷。');
+  box.textContent='原件已通过校验。';box.append(result);
+ }catch(error){box.textContent=error.message}finally{this.disabled=false;this.value=''}
+};
+</script></html>
