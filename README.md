@@ -4,6 +4,8 @@
 
 啾啾的角色介绍、小岛场景与插画档案。纯静态站点，可直接部署到 GitHub Pages。
 
+**第四章 UI 设计系统**　[Codex 开发前必读](./品牌/UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md) · [定稿目录和验收图](./品牌/UI设计系统/README.md) · [看板入口](https://ashlandkrug878-wq.github.io/jiujiu/#brand-ui-final)
+
 ## 内容
 - 角色介绍与多视角形象
 - 饭馆、书屋、影院、账房四处场景

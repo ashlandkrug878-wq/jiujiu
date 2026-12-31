@@ -1,6 +1,6 @@
 # 啾啾岛品牌素材
 
-[打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand)
+[打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand) · [第四章 UI 设计系统](./UI设计系统/README.md) · [Codex 开发前必读](./UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md)
 
 **日常优先用标准彩色标志，横排首选 C1。** App、分享图、海报与全彩印刷均沿用定稿标准色。竖向空间优先选择彩色竖版。请直接使用定稿文件，保留字标配色和啾啾的原版羽色。
 
@@ -165,3 +165,9 @@ A04、C04、C06 采用本次重绘定稿，其余六张沿用选定原图。九�
 12 栋建筑以 1 级为基础，2 至 6 级每级新增一件独立主配饰。共 60 件，另有 28 张配套或状态图。门前、窗面和通行路线保持畅通。
 
 [下载高清手册与样片](https://ashlandkrug878-wq.github.io/jiujiu/品牌/月牙湾/#bay-originals) · [封版手册 PDF · 16 页](https://ashlandkrug878-wq.github.io/jiujiu/品牌/月牙湾/00_总览/啾啾岛_月牙湾_3.5封版手册.pdf) · [在看板看月牙湾](https://ashlandkrug878-wq.github.io/jiujiu/#brand-bay) · [封版规范与配饰表](./月牙湾/README.md) · [建筑图鉴](https://ashlandkrug878-wq.github.io/jiujiu/品牌/月牙湾/建筑图鉴.html) · [五时段动效](https://ashlandkrug878-wq.github.io/jiujiu/品牌/月牙湾/光影预览.html) · [环境对照](./月牙湾/07_环境成长/刚上岛与记录一年后.png)
+
+## 第四章　UI 设计系统
+
+2026 年 12 月 31 日设计封版。4.1–4.5 涵盖今日手帐、通用组件、图标、交互反馈和动效。4.6 汇总开发规则、专项定稿与交付检查。历史图谱供核对界面现状，开发和验收以本章对应定稿为准。
+
+[4.6 Codex 开发前必读](./UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md) · [第四章定稿目录与对比图](./UI设计系统/README.md) · [在看板阅读](https://ashlandkrug878-wq.github.io/jiujiu/#brand-ui-final)
