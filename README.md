@@ -8,6 +8,8 @@
 
 **啾啾造型**　[六视图](https://ashlandkrug878-wq.github.io/jiujiu/#post-views) · [招牌动作](https://ashlandkrug878-wq.github.io/jiujiu/#post-actions) · [彩色标志、头像与 App 图标](./品牌/README.md) · [角色标准图卡与头像规范](./品牌/啾啾岛_角色标准图卡与头像规范_确认版.md)
 
+**2027-01-01 上岛插画**　[码头招手](https://ashlandkrug878-wq.github.io/jiujiu/#live-onboard-onboard-post-jj) · [给明信片分类](https://ashlandkrug878-wq.github.io/jiujiu/#style-A03) · [东北雪景](https://ashlandkrug878-wq.github.io/jiujiu/#live-travel-daqu_dongbei) · [华东水乡](https://ashlandkrug878-wq.github.io/jiujiu/#live-travel-daqu_huadong)。四张场景按新版六视图更新。旧站画册及历史截图保留原貌，运行图供下版使用。
+
 ## 内容
 - 角色介绍与多视角形象
 - 饭馆、书屋、影院、账房四处场景

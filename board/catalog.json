@@ -6567,8 +6567,8 @@
       "src": "足迹/预览/daqu_dongbei-1c3c495d989f.webp",
       "width": 760,
       "height": 507,
-      "bytes": 97300,
-      "sha256": "295303652dbb508521af3e267d13be0ac7b5b0aaf57ac5e99e3a2575aea53ce1",
+      "bytes": 116474,
+      "sha256": "7578add1ef0a0f5f4c77d00b263328caf1c3aae28c6c34c2fd2435297c164a30",
       "format": "WEBP",
       "line": ""
     },
@@ -8142,8 +8142,8 @@
       "src": "足迹/预览/daqu_huadong-3ac0192ec327.webp",
       "width": 760,
       "height": 507,
-      "bytes": 109234,
-      "sha256": "8cdc2f4bc99636190c80708d1b3e0bb9df096b70b8d4d94dad2a72f17966a3ea",
+      "bytes": 127308,
+      "sha256": "d992e60ca1ba9cd4d69e9a977c5fea54b9a10db53aea95bd92b2142c12e64b06",
       "format": "WEBP",
       "line": ""
     },
@@ -16487,8 +16487,8 @@
       "use": "3.4.1 母图 · 室内日光 · 原图",
       "line": "窗光落在信纸、翅尖和木桌上。桌上的明信片有的摞好，有的正拿在手里，能看出分类做到了一半。",
       "status": "定稿",
-      "bytes": 119642,
-      "sha256": "f012e6b29aa7ee6013876db898f8ad2c63199c9c7c256fe4557014548798106a",
+      "bytes": 257998,
+      "sha256": "6809d6e736ffe34e22210e204817b2bd6cc4b97cc2f153da5c275b8530ccbe90",
       "format": "WEBP",
       "width": 1200,
       "height": 800
@@ -32910,8 +32910,8 @@
       "height": 760
     },
     "足迹/预览/daqu_dongbei-1c3c495d989f.webp": {
-      "bytes": 97300,
-      "sha256": "295303652dbb508521af3e267d13be0ac7b5b0aaf57ac5e99e3a2575aea53ce1",
+      "bytes": 116474,
+      "sha256": "7578add1ef0a0f5f4c77d00b263328caf1c3aae28c6c34c2fd2435297c164a30",
       "format": "WEBP",
       "width": 760,
       "height": 507
@@ -33645,8 +33645,8 @@
       "height": 760
     },
     "足迹/预览/daqu_huadong-3ac0192ec327.webp": {
-      "bytes": 109234,
-      "sha256": "8cdc2f4bc99636190c80708d1b3e0bb9df096b70b8d4d94dad2a72f17966a3ea",
+      "bytes": 127308,
+      "sha256": "d992e60ca1ba9cd4d69e9a977c5fea54b9a10db53aea95bd92b2142c12e64b06",
       "format": "WEBP",
       "width": 760,
       "height": 507
@@ -38541,8 +38541,8 @@
     },
     "品牌/核心画风定位/母图/A03_给明信片分类.webp": {
       "master": "品牌/核心画风定位/母图/A03_给明信片分类.webp",
-      "bytes": 119642,
-      "sha256": "f012e6b29aa7ee6013876db898f8ad2c63199c9c7c256fe4557014548798106a",
+      "bytes": 257998,
+      "sha256": "6809d6e736ffe34e22210e204817b2bd6cc4b97cc2f153da5c275b8530ccbe90",
       "format": "WEBP",
       "width": 1200,
       "height": 800
@@ -45662,7 +45662,7 @@
         "preview": "品牌/核心画风定位/母图/A03_给明信片分类.webp",
         "width": 1200,
         "height": 800,
-        "edition": "原图",
+        "edition": "2027-01-01 羽色更新",
         "origin": "assets/jiujiu-28.webp",
         "anchor": "#style-A03",
         "note": "窗光落在信纸、翅尖和木桌上。桌上的明信片有的摞好，有的正拿在手里，能看出分类做到了一半。"

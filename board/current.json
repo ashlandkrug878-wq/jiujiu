@@ -177,14 +177,14 @@
           "kind": "运行图",
           "path": "assets/ui/onboard-post-jj.webp",
           "file": "board/live/ui/onboard-post-jj.webp",
-          "sha256": "4598797a5ce2f40c9dcf3b583c0c86b3c0ffaaaf66b63048c16d266f825bcc7c",
+          "sha256": "f570746c7fabc06b2287888e6ded89236fbc6089151608def74daeb545a5d383",
           "width": 1080,
           "height": 608
         }
       ],
       "original": {
         "file": "board/originals/onboard-post-jj-dock.png",
-        "sha256": "4c53c53cfce5640e37912c36fc0d9a60d9b214e1dac86adbdcdf814e152ce170",
+        "sha256": "3073a62dfe3172c5c34d1a2789f16ef58e6f46e93b97f674e1e4e1f0b4dbfff9",
         "width": 1672,
         "height": 941
       },
@@ -4092,7 +4092,7 @@
           "kind": "运行图",
           "path": "assets/travel/daqu_dongbei-3a171d5a7c.webp",
           "file": "board/live/travel/daqu_dongbei-3a171d5a7c.webp",
-          "sha256": "a637546446ca97986cf366c52c2eb8f69dc81af9bbd4fe4756131daa513e13d7",
+          "sha256": "68fa9fcad7677d9da7a718afa695fe14c9ad2dfb07185203b5d6cce137abd5c2",
           "width": 655,
           "height": 436
         }
@@ -4128,7 +4128,7 @@
           "kind": "运行图",
           "path": "assets/travel/daqu_huadong-53084db338.webp",
           "file": "board/live/travel/daqu_huadong-53084db338.webp",
-          "sha256": "4563c2abf515dd080912b215c434d0c5562692dee577e2749eb47cd4067918f2",
+          "sha256": "7fd3eaffd13e0470c625fd1f2b2584f02078181fddf4d84f1a9775f5b8a86fb7",
           "width": 655,
           "height": 436
         }
@@ -12495,5 +12495,6 @@
       "kind": "主屏图标 · 1024 × 1024 放大导出"
     }
   ],
-  "archive": "board/reserve.json"
+  "archive": "board/reserve.json",
+  "artNote": "2027-01-01 · 码头招手、东北和华东已更新为下版用图。版本号标示核对基线，已发安装包未变。"
 }
