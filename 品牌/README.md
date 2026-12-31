@@ -2,7 +2,7 @@
 
 [打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand) · [第四章 UI 设计系统](./UI设计系统/README.md) · [Codex 开发前必读](./UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md)
 
-**日常优先用标准彩色标志，横排首选 C1。** App、分享图、海报与全彩印刷均沿用定稿标准色。竖向空间优先选择彩色竖版。请直接使用定稿文件，保留字标配色和啾啾的原版羽色。
+**日常优先用标准彩色标志，横排首选 C1。** App、分享图、海报与全彩印刷均沿用定稿标准色。竖向空间优先选择彩色竖版。请直接使用定稿文件，保留字标配色和啾啾的水彩笔触。
 
 尽量少用单色 B 和深色 D。规范图中的这两个版本仅作特殊场景示例。
 
@@ -11,6 +11,10 @@
 - 深色印刷需要反白时，使用原版反白 B，保留白色头羽和深色脸。16 px 图标沿用 A 版剪影。
 
 彩色组合的 SVG 内嵌水彩原图，字标已转为路径。单色、反白、纯字标和数字端图形可按矢量缩放。反白文件为透明底，请在深色背景上预览。
+
+**啾啾头顶羽色 · 2027 年 1 月 1 日定稿**　黄绿色沿头顶弧面自然过渡，保留水彩颗粒和羽片轮廓，避免两道平行深纹。六视图、彩色标志、头像、App 图标和招牌动作统一使用这版羽色。原有色号、体态与构图不变。
+
+[六视图](https://ashlandkrug878-wq.github.io/jiujiu/#post-views) · [三个招牌动作](https://ashlandkrug878-wq.github.io/jiujiu/#post-actions) · [基础 VI](https://ashlandkrug878-wq.github.io/jiujiu/#brand-vi) · [彩色标志](https://ashlandkrug878-wq.github.io/jiujiu/#brand-primary) · [品牌头像与 App 图标](https://ashlandkrug878-wq.github.io/jiujiu/#brand-icons) · [啾啾标准图卡与透明头像](https://ashlandkrug878-wq.github.io/jiujiu/#character-card-post)
 
 ## 主标志与竖版
 
@@ -25,7 +29,7 @@
 
 | 版本 | 文件 | 用途 |
 | --- | --- | --- |
-| 彩色执笔啾啾 | [PNG](./Logo/bird-color.png) · [SVG](./Logo/bird-color.svg) | C1 横标中的独立图形，保留原版水彩羽色和执笔姿态。 |
+| 彩色执笔啾啾 | [PNG](./Logo/bird-color.png) · [SVG](./Logo/bird-color.svg) | C1 横标中的独立图形，采用定稿羽色，保留执笔姿态。 |
 | 啾啾与中文 | [PNG](./Logo/bird-zh.png) · [SVG](./Logo/bird-zh.svg) | 执笔啾啾与「啾啾岛」中文字标横排。 |
 | 啾啾与英文 | [PNG](./Logo/bird-en.png) · [SVG](./Logo/bird-en.svg) | 执笔啾啾与 Jotbird 英文字标横排。 |
 | 啾啾与中英双语 | [PNG](./Logo/bird-bilingual.png) · [SVG](./Logo/bird-bilingual.svg) | 啾啾在左，右侧中文在上、英文在下。 |
@@ -112,7 +116,7 @@
 
 ### 3.3.1 角色标准图卡与头像规范
 
-本期十二位岛民的标准造型与透明头像已于 2026 年 12 月 29 日封板。图卡按 01 至 12 编号，档案和插画按角色名对应。啾啾保留六视图，其余十一位采用五视图。每张图卡附三个动作、六个参考色和四项识别元素。
+本期十二位岛民的标准造型与透明头像已于 2026 年 12 月 29 日封板。图卡按 01 至 12 编号，档案和插画按角色名对应。啾啾保留六视图，其余十一位采用五视图。每张图卡附三个动作、六个参考色和四项识别元素。啾啾的头顶羽色于 2027 年 1 月 1 日更新。
 
 [在素材看板查看十二位岛民](https://ashlandkrug878-wq.github.io/jiujiu/#brand-cards) · [阅读规范和下载 PNG](./啾啾岛_角色标准图卡与头像规范_确认版.md) · [全员总览](./岛民图卡/啾啾岛_十二位岛民造型与头像总览.png) · [图卡与头像合册](./岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf)
 

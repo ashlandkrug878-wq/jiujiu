@@ -4150,8 +4150,8 @@
       "line": "",
       "width": 180,
       "height": 180,
-      "bytes": 54088,
-      "sha256": "f5b5fb35675f1b8dc70c2d5f1d918ad00876d4eea1cd9ad2f98acf1c2d65b42c",
+      "bytes": 51715,
+      "sha256": "9bf2db60fe3ba85225b61496c4c0e50a44dab26991c0db897e41cbf55a2ab206",
       "format": "PNG",
       "master": "品牌/图标与头像/app-icon.png",
       "status": "定稿",
@@ -5358,8 +5358,8 @@
       "height": 540
     },
     {
-      "bytes": 2680831,
-      "sha256": "06bf182781d58bfcce07b5c52ff6b8e05585716853bbca5869b28fb5eab524c9",
+      "bytes": 2751902,
+      "sha256": "394bded0097a5efb694078c2ee75e264603c74239b015eb35cbe2d4e0858be25",
       "format": "PNG",
       "width": 2896,
       "height": 2172,
@@ -5375,8 +5375,8 @@
       "group": "IP与美术体系"
     },
     {
-      "bytes": 603810,
-      "sha256": "f84ed1369b5372cc8e2e4e966703ae963ed2f96823a99e378bf0ad055b953231",
+      "bytes": 580868,
+      "sha256": "3799b8e136d1a6506dab5fcf0df806854585df1f8c2e9ef57957d154d278721f",
       "format": "PNG",
       "width": 768,
       "height": 1024,
@@ -5390,8 +5390,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 628650,
-      "sha256": "a4f8a555f075972e90fa6755c77b52dc2f928eb1ce6004dc2f51dc7ff3276a9b",
+      "bytes": 604707,
+      "sha256": "6ee12efab44d8ebbf5d2e1054ea25511f7db37b6e8b1150e2e20c57231170ebb",
       "format": "PNG",
       "width": 768,
       "height": 1024,
@@ -5405,8 +5405,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 584915,
-      "sha256": "2d31c5f112fa71230b3a8789329838906638794c93632ee922555d85ac688ac7",
+      "bytes": 556292,
+      "sha256": "54db8f48d823adadf128b800d3bc0f85144360389f6f813f9a0cc63cadd0df14",
       "format": "PNG",
       "width": 768,
       "height": 1024,
@@ -5420,8 +5420,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 619634,
-      "sha256": "891345ab17257b380ff34d9b264c44c151aa3ab66262c3f8e505407293c2d90d",
+      "bytes": 594052,
+      "sha256": "5452a5405151094cfaf2518e356d45958e89b849f6e3a05b8b9576e195ce32cd",
       "format": "PNG",
       "width": 768,
       "height": 1024,
@@ -5435,8 +5435,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 595967,
-      "sha256": "23080dd3b8874e4aa779966a9cb3889f705d445ceda64f437ccb86173e23cb6c",
+      "bytes": 564116,
+      "sha256": "5f32aaa27ce90644cb8c9fca4d22de64a3ef8116b069325ecd8bc0611779255f",
       "format": "PNG",
       "width": 768,
       "height": 1024,
@@ -5450,8 +5450,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 599755,
-      "sha256": "67202a269df9dcbc406f2040bf8ee6309ad7884c551120647178f2a85b779fa2",
+      "bytes": 569782,
+      "sha256": "acb08d688533cd0f068e41b2084dbf48f4bb5d921a2196b1191d9ee57ef2703b",
       "format": "PNG",
       "width": 768,
       "height": 1024,
@@ -5465,8 +5465,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 565787,
-      "sha256": "bd73b11abeac3b9ed1725d7ee99c2da0c1e15adaea549cd1da8b2872900c203c",
+      "bytes": 553150,
+      "sha256": "b598e3f5556ddf6ded518c57767079499c62955797090e47f41a8a2c0911a2f9",
       "format": "PNG",
       "width": 768,
       "height": 1024,
@@ -5480,8 +5480,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 522992,
-      "sha256": "992a3a0021355682c8bcd2376bcf10326887a22ef5d68cd98bb24c83d0c8c474",
+      "bytes": 515755,
+      "sha256": "a1267168c9f8c39da791e34a762dd36e2bfb676c86f79862da209b808433c008",
       "format": "PNG",
       "width": 768,
       "height": 1024,
@@ -5495,8 +5495,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 548162,
-      "sha256": "ab953be30b2524e1afb7ed0d1c76d54daf7e42979a2fed1c0adb20123191a053",
+      "bytes": 539056,
+      "sha256": "f0eea9d2ec30b021f3dd9aa1160c042202318e410989af8f5c0d03fa615a9e1b",
       "format": "PNG",
       "width": 768,
       "height": 1024,
@@ -5510,8 +5510,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 1611590,
-      "sha256": "1d8c1b1e443a636618b29f35e79add9f61bdc36e221526dd7df8e7ff958d6c70",
+      "bytes": 1569365,
+      "sha256": "390de3caa14fffc4740107fc7f7fb17fb8ff381d1181889b5eac732eda1ce0d8",
       "format": "PNG",
       "width": 1254,
       "height": 1254,
@@ -5524,8 +5524,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 1455925,
-      "sha256": "5df5a32df513e18f0c99e8e0cc874371514a41ce33f8e60da701435ec235fa26",
+      "bytes": 1420716,
+      "sha256": "16deadaf0a691a9f33734ab6de5dc2b1f72f3f280c9d7794c50adffc5c884bc0",
       "format": "PNG",
       "width": 1254,
       "height": 1254,
@@ -5538,8 +5538,8 @@
       "status": "定稿"
     },
     {
-      "bytes": 1517188,
-      "sha256": "bf89861fe0192bcdfd3927fbdf9df17d5050055aed7d2c39d048453e0ad26858",
+      "bytes": 1479936,
+      "sha256": "7a5832b3c5d25cd559c15dc19a9344f40eb6b553e011dbd6dfd7ec2d0933ba29",
       "format": "PNG",
       "width": 1254,
       "height": 1254,
@@ -12702,8 +12702,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/horizontal-c1.png",
-      "bytes": 385740,
-      "sha256": "b91186abd29a4a9781f696a80a386f4e01cc48e9e14d6e3a1b2665b24d4296a6",
+      "bytes": 378129,
+      "sha256": "db9810300597d64683916019f24d7844fdca5586471f226a8831d9da9f61fe6c",
       "format": "PNG",
       "width": 2020,
       "height": 530,
@@ -12723,8 +12723,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/vertical-a.png",
-      "bytes": 963170,
-      "sha256": "039c29f4e96bb6c285df3fbde009dca19c6014434c4ebfe248c0fc7a543c3266",
+      "bytes": 940132,
+      "sha256": "9da7565625ece0816a2d6ef8ddddec3e30080c1dc9bd20549296664676f66b53",
       "format": "PNG",
       "width": 1272,
       "height": 1620,
@@ -12744,8 +12744,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/narrow-b.png",
-      "bytes": 452347,
-      "sha256": "3e25ab67c822abd06011bdd18f28d45287962dfbacadb4eab5e51e77710f8714",
+      "bytes": 443165,
+      "sha256": "85b47521625192ea820a03416c4f6f2c629baead650afcaba68efe20ac786b1a",
       "format": "PNG",
       "width": 792,
       "height": 1620,
@@ -12765,8 +12765,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/badge-c.png",
-      "bytes": 643626,
-      "sha256": "d9f6355409be9297f6828ef6ca68bfbada4eea755d6ea5b970daa49878ff0469",
+      "bytes": 630455,
+      "sha256": "085a1fa371f95bd62aff6eca6ed38ff481317dc62f41932572504c1619cc0faf",
       "format": "PNG",
       "width": 1362,
       "height": 1596,
@@ -12782,12 +12782,12 @@
       "source": "品牌/Logo/bird-color.png",
       "category": "品牌",
       "group": "图文组合",
-      "use": "C1 横标中的独立图形，保留原版水彩羽色和执笔姿态。",
+      "use": "C1 横标中的独立图形，采用定稿羽色，保留执笔姿态。",
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/bird-color.png",
-      "bytes": 1455925,
-      "sha256": "5df5a32df513e18f0c99e8e0cc874371514a41ce33f8e60da701435ec235fa26",
+      "bytes": 1420716,
+      "sha256": "16deadaf0a691a9f33734ab6de5dc2b1f72f3f280c9d7794c50adffc5c884bc0",
       "format": "PNG",
       "width": 1254,
       "height": 1254,
@@ -12807,8 +12807,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/bird-zh.png",
-      "bytes": 523315,
-      "sha256": "4982e19aaa9dfefcf3cc122a302399108aa1881fe6bc0dde12aa3f1de9a276c6",
+      "bytes": 508951,
+      "sha256": "bd4e110f823a3a494b5b6336bdb03aeaefd6f63ffcefc5f5aa97aab3bc725dbe",
       "format": "PNG",
       "width": 1760,
       "height": 800,
@@ -12828,8 +12828,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/bird-en.png",
-      "bytes": 498004,
-      "sha256": "31a2107b88c17706977f7908ca8cb1cc1d11580e683c3571d220444ecf580f94",
+      "bytes": 485055,
+      "sha256": "7c20cb8a97feec4d5bc4fbddc6e716e6b978593f9378f9dec83e704915422eb0",
       "format": "PNG",
       "width": 1760,
       "height": 800,
@@ -12849,8 +12849,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/Logo/bird-bilingual.png",
-      "bytes": 610404,
-      "sha256": "e91c4033ec21cce3e173518e248c48b5aa03b9e21f41b67669b3caa2bf9caec7",
+      "bytes": 592903,
+      "sha256": "3760a634ac3f9fa4db346bc408b0ea76a17b02510b06d4b8931915de88b0be42",
       "format": "PNG",
       "width": 1760,
       "height": 800,
@@ -13199,8 +13199,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/图标与头像/app-icon.png",
-      "bytes": 2724018,
-      "sha256": "6bf2cbc52be8fb5fed3dffb4c45949c6aa93f34c3da9875ee60330fefeca69e0",
+      "bytes": 2673075,
+      "sha256": "a4a6da8b6641bf28ac692ae3109a04fc549af1a10ef92eef19a2f6f3c48d7c1e",
       "format": "PNG",
       "width": 1283,
       "height": 1283,
@@ -13220,8 +13220,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/图标与头像/avatar-p1.png",
-      "bytes": 1220305,
-      "sha256": "6177f5760abff9fdb904acd3b6e27cc7297afd4ddf45d99caface29c087b5ad9",
+      "bytes": 1186567,
+      "sha256": "b971dd618b3aed8b35232534ed0e73723644a12a93b866d1215bd2e34c1af146",
       "format": "PNG",
       "width": 1024,
       "height": 1024,
@@ -13237,8 +13237,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/规范/啾啾岛_01_标志组合与比例.png",
-      "bytes": 1080934,
-      "sha256": "39812a766c9368fff36e6982b3844d66b43f20662f4a567d40db5a29c93b10bd",
+      "bytes": 1073730,
+      "sha256": "61838199b41069c387db333c68af8cb9ad2ea3108eb8de7d51c56566f5d98ff6",
       "format": "PNG",
       "width": 3200,
       "height": 2680,
@@ -13254,8 +13254,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/规范/啾啾岛_02_色彩与背景适配.png",
-      "bytes": 5293297,
-      "sha256": "0b9b992637f8a55dd69d644f2acfc7c442e14f913097d8bb9d62350e754e2d69",
+      "bytes": 5291146,
+      "sha256": "fff5046b57ffdd6384cdda40d1eba8b836fd5a9e0b0cda5c980ec381a15083d4",
       "format": "PNG",
       "width": 3200,
       "height": 2680,
@@ -13271,8 +13271,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/规范/啾啾岛_03_应用与使用禁忌.png",
-      "bytes": 1660034,
-      "sha256": "7f78268abe60dc14c1c462e391684700e6869b32a954c7e04b5f809b042a32ec",
+      "bytes": 1655679,
+      "sha256": "1adc21491429acf3c2a159df9f8d925a9d1dfb17decb9c14552953bd079fdacb",
       "format": "PNG",
       "width": 3200,
       "height": 2680,
@@ -13288,8 +13288,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/规范/啾啾岛_04_品牌色彩使用规范.png",
-      "bytes": 3730492,
-      "sha256": "5aec00c7f91fc52a42dc6e3c1dcae6ab2c55c1a7cd6485b97533faf2b05152f9",
+      "bytes": 3687584,
+      "sha256": "94e2390c76eb9d4c6c4bf596ea6b1de3362caa1bfb157c8a92bdd6d5bd89423b",
       "format": "PNG",
       "width": 4000,
       "height": 3360,
@@ -13333,8 +13333,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/规范/啾啾岛_05_品牌字体使用规范.png",
-      "bytes": 4479360,
-      "sha256": "deb7c79a2e79ebcfdc1616d69f54aabf168483af06f5e97f7fe13525ac7ff2df",
+      "bytes": 4471674,
+      "sha256": "e521ecc6d0311563af993af1c9f205655811afff900294b43d7d96ed30e6e144",
       "format": "PNG",
       "width": 4000,
       "height": 3360,
@@ -13350,8 +13350,8 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/规范/啾啾岛_06_辅助图形使用规范.png",
-      "bytes": 2828847,
-      "sha256": "7361cb3dcbf4e555d1abf9f396788c68e0000459f6fa1f8b3e4190a60af4b759",
+      "bytes": 2828001,
+      "sha256": "8be9db8827f4d0d35d4e201393e0d74a59d1ab5ab8e1b08ceed67392410f9323",
       "format": "PNG",
       "width": 4000,
       "height": 3360,
@@ -13497,8 +13497,8 @@
       "line": "每位岛民都替岛主保管一部分生活，也有一本只属于自己的手帐。",
       "status": "定稿",
       "master": "品牌/啾啾岛_岛民角色设定体系_确认版.md",
-      "bytes": 101379,
-      "sha256": "b7c8d9140a84aa9e504b817895843f3b0d5e00a2b4487da8192884872a588873",
+      "bytes": 101409,
+      "sha256": "31ef873ae2999d8cd46663961ae6317b426aee33d3642acc6e0169342db90a46",
       "format": "MD"
     },
     {
@@ -13511,9 +13511,9 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md",
-      "bytes": 19293,
+      "bytes": 19718,
       "format": "MD",
-      "sha256": "af60dd7c7c3056b887f5fde402307ae33e714fc85a104b539c34e3dcc694f7f4"
+      "sha256": "6650c4d037e77e2809c6ba92708e4b3358ec18c68e1f5a0661a513aa64f1fd74"
     },
     {
       "title": "十二位岛民图卡与头像合册",
@@ -13525,9 +13525,9 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf",
-      "bytes": 7317211,
+      "bytes": 8011464,
       "format": "PDF",
-      "sha256": "49ac428534fe656deda8ee54402b4a1258a752bd02114159b5d3cb46aa4f235b"
+      "sha256": "0c5909ab5bbf9b02f202eda9b73e143980eee5207c2491196a3de9d9e537d482"
     },
     {
       "title": "十二位岛民造型与头像总览",
@@ -13539,9 +13539,9 @@
       "line": "",
       "status": "定稿",
       "master": "品牌/岛民图卡/啾啾岛_十二位岛民造型与头像总览.png",
-      "bytes": 6522262,
+      "bytes": 6407316,
       "format": "PNG",
-      "sha256": "e1b17027d08b4dea05f42740ff2888f5c59f03d88d86aa07b69eef07d7cffb42",
+      "sha256": "cbdb4bc08c804776cb6e5364d32860989c0eed9cda7e9a31b535a847e9234e84",
       "width": 3180,
       "height": 3114
     },
@@ -13556,9 +13556,9 @@
       "status": "定稿",
       "master": "board/originals/v33/post-avatar.png",
       "preview": "board/art/post-avatar-v33.webp",
-      "bytes": 351253,
+      "bytes": 341944,
       "format": "PNG",
-      "sha256": "34ec438d8adb29cd8a85f6a4e57a3eabd1f09faa0461616fae3fdc117a54c852",
+      "sha256": "5c030b2c0e7de51bcffed79e140d4c7c3d7c32bf7ab2d62264017b05dbb95d2b",
       "width": 512,
       "height": 512
     },
@@ -13810,8 +13810,8 @@
       "use": "3.3.2 绘制与使用规范",
       "line": "",
       "status": "定稿",
-      "bytes": 32858,
-      "sha256": "cc8ca38fcfaf86eabe80ff16b17d46d667322c9df3ab7d2d38981c9477bdedbf",
+      "bytes": 32946,
+      "sha256": "05e5c76479ab332740745fb5fc39ede2680141c9ca796e1bc8920d50707cce76",
       "format": "MD"
     },
     {
@@ -13838,8 +13838,8 @@
       "use": "3.3.2 可跳转的全员图册",
       "line": "",
       "status": "定稿",
-      "bytes": 12364335,
-      "sha256": "d9e751b14bf8d860fa5175d5113b3e3c1eea4311d02ac42978cf67fed8852b58",
+      "bytes": 12480193,
+      "sha256": "e6fa0e7bb1b27caf1b8f2135e3c5b6b3b501d1cfcd414682499e287d3ebb0415",
       "format": "PDF"
     },
     {
@@ -13868,8 +13868,8 @@
       "use": "3.3.2 对照与应用示例",
       "line": "",
       "status": "定稿",
-      "bytes": 5770918,
-      "sha256": "2998a512032a56e98172b4926338fd3e1c5c6f4b710eaa16c79a920030815deb",
+      "bytes": 5620805,
+      "sha256": "1f00f0a81c7683a6571d785b69e51ec27a5389d115a8f3981cd809e686e3f45d",
       "format": "PNG",
       "width": 2880,
       "height": 4320
@@ -13900,8 +13900,8 @@
       "use": "3.3.2 岛民个人图册",
       "line": "信风邮局",
       "status": "定稿",
-      "bytes": 3048897,
-      "sha256": "d76266a21894795cf03d3ea84f9cc30fa36b2e5e9773a664e4fb3455013fa5e9",
+      "bytes": 2963728,
+      "sha256": "93a4a84600e3f39b44a6a86b34835cc6c359421d532411a64689447793ca2ac5",
       "format": "PNG",
       "width": 2160,
       "height": 3240
@@ -14012,8 +14012,8 @@
       "use": "3.3.2 经典 · 奶油纸底 · 长喙朝着你，一边翅膀抬到脸旁",
       "line": "信风邮局",
       "status": "定稿",
-      "bytes": 297300,
-      "sha256": "a440b3a8d7585aec50d3e8d75501a55735e7964d64cf77d464240d46141382bb",
+      "bytes": 287629,
+      "sha256": "d13b21cc1d638ece5da0f52b4331d2cd8a3738df2c4fef2323b6e85021536941",
       "format": "PNG",
       "width": 512,
       "height": 512
@@ -14028,8 +14028,8 @@
       "use": "3.3.2 经典 · 奶油纸底 · 翅膀夹住长铅笔，笔尖斜过圆肚皮",
       "line": "信风邮局",
       "status": "定稿",
-      "bytes": 280023,
-      "sha256": "0e1aefd21bac8cc48c4c30c11465abcd61a92a2c4e6a881f58de4e1f1abdfb28",
+      "bytes": 274363,
+      "sha256": "7c42cf6d72a2cd83dab9f39118b7af12de43896a36e74530f6b729ed43a57a8c",
       "format": "PNG",
       "width": 512,
       "height": 512
@@ -14044,8 +14044,8 @@
       "use": "3.3.2 经典 · 奶油纸底 · 两翼合抱木柄，笑弯了眼盖下红戳",
       "line": "信风邮局",
       "status": "定稿",
-      "bytes": 285589,
-      "sha256": "e10e201127d4c41b637272fdb0f622f96844a424685043f0805339efd03415ec",
+      "bytes": 282433,
+      "sha256": "b9a7e0ce62f179645569fae4c9bfe364952bc0ae5394a702fe1615a510bf0a57",
       "format": "PNG",
       "width": 512,
       "height": 512
@@ -26850,8 +26850,8 @@
       "derivedFrom": "品牌/Logo/micro-light.png"
     },
     "board/art/icon-jotbird.png": {
-      "bytes": 54088,
-      "sha256": "f5b5fb35675f1b8dc70c2d5f1d918ad00876d4eea1cd9ad2f98acf1c2d65b42c",
+      "bytes": 51715,
+      "sha256": "9bf2db60fe3ba85225b61496c4c0e50a44dab26991c0db897e41cbf55a2ab206",
       "format": "PNG",
       "width": 180,
       "height": 180,
@@ -29317,8 +29317,8 @@
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2377919,
-      "sha256": "086af57826a8994fae57245c875a5757c6a72f31c15abdfab15f79ce2cb0c929",
+      "bytes": 2379709,
+      "sha256": "c53b69e07be98b4b60657edb59636e55ef1c9a5d00f33e1991092ad258163a49",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -32320,16 +32320,16 @@
       "master": "board/originals/onboard-post-jj.png"
     },
     "board/originals/post-card.png": {
-      "bytes": 2680831,
-      "sha256": "06bf182781d58bfcce07b5c52ff6b8e05585716853bbca5869b28fb5eab524c9",
+      "bytes": 2751902,
+      "sha256": "394bded0097a5efb694078c2ee75e264603c74239b015eb35cbe2d4e0858be25",
       "format": "PNG",
       "width": 2896,
       "height": 2172,
       "master": "board/originals/post-card.png"
     },
     "board/art/post-card-proof.webp": {
-      "bytes": 58038,
-      "sha256": "efc0a1557a3354e053d03166653f73108fa733db9a4f375df28587b08496d3c3",
+      "bytes": 60610,
+      "sha256": "d672b4b3312eb4e2a3f6f3fbddceaabf355a405887b6cae20e404f4e0ba7d2a2",
       "format": "WEBP",
       "width": 860,
       "height": 645,
@@ -35773,16 +35773,16 @@
       "height": 760
     },
     "board/originals/post/views/01-front.png": {
-      "bytes": 603810,
-      "sha256": "f84ed1369b5372cc8e2e4e966703ae963ed2f96823a99e378bf0ad055b953231",
+      "bytes": 580868,
+      "sha256": "3799b8e136d1a6506dab5fcf0df806854585df1f8c2e9ef57957d154d278721f",
       "format": "PNG",
       "width": 768,
       "height": 1024,
       "master": "board/originals/post/views/01-front.png"
     },
     "board/art/post-views-01-front-proof.webp": {
-      "bytes": 17496,
-      "sha256": "c8404b5e1abaee19cdd3b58ecf89dbbb25f2782d2f792d65fc80f5669656337d",
+      "bytes": 18484,
+      "sha256": "4425f4c02ff6f18cd10fbc8bc1c352c454f18805b82ba667875106b7ab368476",
       "format": "WEBP",
       "width": 315,
       "height": 420,
@@ -35791,16 +35791,16 @@
       "use": "看板预览"
     },
     "board/originals/post/views/02-left.png": {
-      "bytes": 628650,
-      "sha256": "a4f8a555f075972e90fa6755c77b52dc2f928eb1ce6004dc2f51dc7ff3276a9b",
+      "bytes": 604707,
+      "sha256": "6ee12efab44d8ebbf5d2e1054ea25511f7db37b6e8b1150e2e20c57231170ebb",
       "format": "PNG",
       "width": 768,
       "height": 1024,
       "master": "board/originals/post/views/02-left.png"
     },
     "board/art/post-views-02-left-proof.webp": {
-      "bytes": 18964,
-      "sha256": "abeef18c6ba909bf47f2279cb811d2e6beca6d230199e7a43de0d5a7442433c9",
+      "bytes": 19600,
+      "sha256": "dd9c6c0b066f850e08424a91e2a71fcc77838f9ec9413728bf845eee12254985",
       "format": "WEBP",
       "width": 315,
       "height": 420,
@@ -35809,16 +35809,16 @@
       "use": "看板预览"
     },
     "board/originals/post/views/03-back.png": {
-      "bytes": 584915,
-      "sha256": "2d31c5f112fa71230b3a8789329838906638794c93632ee922555d85ac688ac7",
+      "bytes": 556292,
+      "sha256": "54db8f48d823adadf128b800d3bc0f85144360389f6f813f9a0cc63cadd0df14",
       "format": "PNG",
       "width": 768,
       "height": 1024,
       "master": "board/originals/post/views/03-back.png"
     },
     "board/art/post-views-03-back-proof.webp": {
-      "bytes": 17228,
-      "sha256": "193912476921d2568e474f440648e7735dba37f6e043aea1d09e5f1468de149e",
+      "bytes": 17620,
+      "sha256": "8792119ef3d7deca66b88926193a35253ec9f36280345d805d80798d9ed8f719",
       "format": "WEBP",
       "width": 315,
       "height": 420,
@@ -35827,16 +35827,16 @@
       "use": "看板预览"
     },
     "board/originals/post/views/04-right.png": {
-      "bytes": 619634,
-      "sha256": "891345ab17257b380ff34d9b264c44c151aa3ab66262c3f8e505407293c2d90d",
+      "bytes": 594052,
+      "sha256": "5452a5405151094cfaf2518e356d45958e89b849f6e3a05b8b9576e195ce32cd",
       "format": "PNG",
       "width": 768,
       "height": 1024,
       "master": "board/originals/post/views/04-right.png"
     },
     "board/art/post-views-04-right-proof.webp": {
-      "bytes": 18262,
-      "sha256": "2598a1f89cb152f6237dc57849cb59d400c77266c2ae28ced630567c7b69b600",
+      "bytes": 18996,
+      "sha256": "446cd8443b16830f818a7e8e2875e9dec113ae82ab52190d96076c06d736961f",
       "format": "WEBP",
       "width": 315,
       "height": 420,
@@ -35845,16 +35845,16 @@
       "use": "看板预览"
     },
     "board/originals/post/views/05-front-three-quarter.png": {
-      "bytes": 595967,
-      "sha256": "23080dd3b8874e4aa779966a9cb3889f705d445ceda64f437ccb86173e23cb6c",
+      "bytes": 564116,
+      "sha256": "5f32aaa27ce90644cb8c9fca4d22de64a3ef8116b069325ecd8bc0611779255f",
       "format": "PNG",
       "width": 768,
       "height": 1024,
       "master": "board/originals/post/views/05-front-three-quarter.png"
     },
     "board/art/post-views-05-front-three-quarter-proof.webp": {
-      "bytes": 15306,
-      "sha256": "3ed12b6cc4d774e60248a4bcf376f551f47f13ee7009fc1c50f283ed18368763",
+      "bytes": 16262,
+      "sha256": "9f26cd322e0b01d08de32bb61d9c055ceeca54f47cb8a147e76b2ea5b35e5480",
       "format": "WEBP",
       "width": 315,
       "height": 420,
@@ -35863,16 +35863,16 @@
       "use": "看板预览"
     },
     "board/originals/post/views/06-back-three-quarter.png": {
-      "bytes": 599755,
-      "sha256": "67202a269df9dcbc406f2040bf8ee6309ad7884c551120647178f2a85b779fa2",
+      "bytes": 569782,
+      "sha256": "acb08d688533cd0f068e41b2084dbf48f4bb5d921a2196b1191d9ee57ef2703b",
       "format": "PNG",
       "width": 768,
       "height": 1024,
       "master": "board/originals/post/views/06-back-three-quarter.png"
     },
     "board/art/post-views-06-back-three-quarter-proof.webp": {
-      "bytes": 18142,
-      "sha256": "06ebc00022319e0b1dd1c5daa45f72867396c72b74359f7e536fb816fa3985a4",
+      "bytes": 18376,
+      "sha256": "4fb101db8d04ae70d34dfaafe14886708b71a55a6a3a423647b8b90b6b2c8505",
       "format": "WEBP",
       "width": 315,
       "height": 420,
@@ -35881,16 +35881,16 @@
       "use": "看板预览"
     },
     "board/originals/post/actions/01-welcome.png": {
-      "bytes": 565787,
-      "sha256": "bd73b11abeac3b9ed1725d7ee99c2da0c1e15adaea549cd1da8b2872900c203c",
+      "bytes": 553150,
+      "sha256": "b598e3f5556ddf6ded518c57767079499c62955797090e47f41a8a2c0911a2f9",
       "format": "PNG",
       "width": 768,
       "height": 1024,
       "master": "board/originals/post/actions/01-welcome.png"
     },
     "board/art/post-actions-01-welcome-proof.webp": {
-      "bytes": 15668,
-      "sha256": "01e5d497e890a77d41d071f21dba395ffb0e129f9ff9ef5a19c7fe5172371d9d",
+      "bytes": 16398,
+      "sha256": "c268e443a33968baa545f08836662a74a29464e460327c98ef4f1a9440173c9a",
       "format": "WEBP",
       "width": 315,
       "height": 420,
@@ -35899,24 +35899,24 @@
       "use": "看板预览"
     },
     "board/originals/post/actions/hd/01-welcome.png": {
-      "bytes": 1611590,
-      "sha256": "1d8c1b1e443a636618b29f35e79add9f61bdc36e221526dd7df8e7ff958d6c70",
+      "bytes": 1569365,
+      "sha256": "390de3caa14fffc4740107fc7f7fb17fb8ff381d1181889b5eac732eda1ce0d8",
       "format": "PNG",
       "width": 1254,
       "height": 1254,
       "master": "board/originals/post/actions/hd/01-welcome.png"
     },
     "board/originals/post/actions/02-write.png": {
-      "bytes": 522992,
-      "sha256": "992a3a0021355682c8bcd2376bcf10326887a22ef5d68cd98bb24c83d0c8c474",
+      "bytes": 515755,
+      "sha256": "a1267168c9f8c39da791e34a762dd36e2bfb676c86f79862da209b808433c008",
       "format": "PNG",
       "width": 768,
       "height": 1024,
       "master": "board/originals/post/actions/02-write.png"
     },
     "board/art/post-actions-02-write-proof.webp": {
-      "bytes": 15114,
-      "sha256": "05e5f50d94ae05c2a2e699d9f680703d9a9c3a66d5a7d28730cc2f46a986b2e8",
+      "bytes": 15844,
+      "sha256": "77c4bd2613a5a1286cd212f2e53ba2fae4c479008793c56bc71dd8113e243ef4",
       "format": "WEBP",
       "width": 315,
       "height": 420,
@@ -35925,24 +35925,24 @@
       "use": "看板预览"
     },
     "board/originals/post/actions/hd/02-write.png": {
-      "bytes": 1455925,
-      "sha256": "5df5a32df513e18f0c99e8e0cc874371514a41ce33f8e60da701435ec235fa26",
+      "bytes": 1420716,
+      "sha256": "16deadaf0a691a9f33734ab6de5dc2b1f72f3f280c9d7794c50adffc5c884bc0",
       "format": "PNG",
       "width": 1254,
       "height": 1254,
       "master": "board/originals/post/actions/hd/02-write.png"
     },
     "board/originals/post/actions/03-stamp.png": {
-      "bytes": 548162,
-      "sha256": "ab953be30b2524e1afb7ed0d1c76d54daf7e42979a2fed1c0adb20123191a053",
+      "bytes": 539056,
+      "sha256": "f0eea9d2ec30b021f3dd9aa1160c042202318e410989af8f5c0d03fa615a9e1b",
       "format": "PNG",
       "width": 768,
       "height": 1024,
       "master": "board/originals/post/actions/03-stamp.png"
     },
     "board/art/post-actions-03-stamp-proof.webp": {
-      "bytes": 15822,
-      "sha256": "f19ec9e969c7817b7df828dc98d06cdf43cd667c4867bce1cb7c379c8ab0e02f",
+      "bytes": 16242,
+      "sha256": "ffaf6f05391da7605f49d95f0fe9c296a2594d1a8f4ac37702645e30f6437270",
       "format": "WEBP",
       "width": 315,
       "height": 420,
@@ -35951,23 +35951,23 @@
       "use": "看板预览"
     },
     "board/originals/post/actions/hd/03-stamp.png": {
-      "bytes": 1517188,
-      "sha256": "bf89861fe0192bcdfd3927fbdf9df17d5050055aed7d2c39d048453e0ad26858",
+      "bytes": 1479936,
+      "sha256": "7a5832b3c5d25cd559c15dc19a9344f40eb6b553e011dbd6dfd7ec2d0933ba29",
       "format": "PNG",
       "width": 1254,
       "height": 1254,
       "master": "board/originals/post/actions/hd/03-stamp.png"
     },
     "品牌/Logo/horizontal-c1.png": {
-      "bytes": 385740,
-      "sha256": "b91186abd29a4a9781f696a80a386f4e01cc48e9e14d6e3a1b2665b24d4296a6",
+      "bytes": 378129,
+      "sha256": "db9810300597d64683916019f24d7844fdca5586471f226a8831d9da9f61fe6c",
       "format": "PNG",
       "width": 2020,
       "height": 530
     },
     "品牌/Logo/horizontal-c1.svg": {
-      "bytes": 1953788,
-      "sha256": "402e3ac1654f51fdbd70128ea401e3c586f4235772224f2e0fb6130b15dd3083",
+      "bytes": 1906840,
+      "sha256": "6407b2fcb08c70c6df5771151cb5dc99b16776e64caccad021368c04b0163eaf",
       "format": "SVG",
       "width": 2020,
       "height": 530,
@@ -35975,8 +35975,8 @@
       "derivedFrom": "品牌/Logo/horizontal-c1.png"
     },
     "board/art/brand/horizontal-c1.webp": {
-      "bytes": 30378,
-      "sha256": "d7357628f7e2baca6773fa1c0bc289ce4650f0122a9bd1bc6f4e9252bb4cb779",
+      "bytes": 29188,
+      "sha256": "377719c7c713ef78067a02eaa240f8cac6471bf4263f823f2d148207994295b3",
       "format": "WEBP",
       "width": 710,
       "height": 186,
@@ -35984,15 +35984,15 @@
       "derivedFrom": "品牌/Logo/horizontal-c1.png"
     },
     "品牌/Logo/vertical-a.png": {
-      "bytes": 963170,
-      "sha256": "039c29f4e96bb6c285df3fbde009dca19c6014434c4ebfe248c0fc7a543c3266",
+      "bytes": 940132,
+      "sha256": "9da7565625ece0816a2d6ef8ddddec3e30080c1dc9bd20549296664676f66b53",
       "format": "PNG",
       "width": 1272,
       "height": 1620
     },
     "品牌/Logo/vertical-a.svg": {
-      "bytes": 1954044,
-      "sha256": "917f02af1125e5c5beb5076d829fff664ae1e259fcd7d33e5a9ba50974a458e9",
+      "bytes": 1907096,
+      "sha256": "fe5fa158535d9bb2f74a7c6fb01a2839bf2a9252072cc1c2d825d1387bd1efaa",
       "format": "SVG",
       "width": 1272,
       "height": 1620,
@@ -36000,8 +36000,8 @@
       "derivedFrom": "品牌/Logo/vertical-a.png"
     },
     "board/art/brand/vertical-a.webp": {
-      "bytes": 33678,
-      "sha256": "dc9efedc8d0120b47ad71ce7445d2299255604de862f624d039e6c649a9c4d88",
+      "bytes": 32318,
+      "sha256": "4327376f5f550fc701ea737af6b41e52b0a94f0243afeaa163473cc8f0b5d8f2",
       "format": "WEBP",
       "width": 330,
       "height": 420,
@@ -36009,15 +36009,15 @@
       "derivedFrom": "品牌/Logo/vertical-a.png"
     },
     "品牌/Logo/narrow-b.png": {
-      "bytes": 452347,
-      "sha256": "3e25ab67c822abd06011bdd18f28d45287962dfbacadb4eab5e51e77710f8714",
+      "bytes": 443165,
+      "sha256": "85b47521625192ea820a03416c4f6f2c629baead650afcaba68efe20ac786b1a",
       "format": "PNG",
       "width": 792,
       "height": 1620
     },
     "品牌/Logo/narrow-b.svg": {
-      "bytes": 1954493,
-      "sha256": "545174576c4e4f66a3e768eb00e6dddf92dd1a4abd1a5b1af437fa67f52e1cac",
+      "bytes": 1907545,
+      "sha256": "6cda805e05561c300e3708697496c8f6a6c78129e75d382fcbcee16cf76a10b9",
       "format": "SVG",
       "width": 792,
       "height": 1620,
@@ -36025,8 +36025,8 @@
       "derivedFrom": "品牌/Logo/narrow-b.png"
     },
     "board/art/brand/narrow-b.webp": {
-      "bytes": 24706,
-      "sha256": "75bef39f85245c33fb344a96455726c879ad4a5b018ce3759c88410dcde22ff0",
+      "bytes": 24022,
+      "sha256": "20eadae2da4f17c06270fd0a314c59c2315c5d6ae16855e4edd05aabefd03054",
       "format": "WEBP",
       "width": 205,
       "height": 420,
@@ -36034,15 +36034,15 @@
       "derivedFrom": "品牌/Logo/narrow-b.png"
     },
     "品牌/Logo/badge-c.png": {
-      "bytes": 643626,
-      "sha256": "d9f6355409be9297f6828ef6ca68bfbada4eea755d6ea5b970daa49878ff0469",
+      "bytes": 630455,
+      "sha256": "085a1fa371f95bd62aff6eca6ed38ff481317dc62f41932572504c1619cc0faf",
       "format": "PNG",
       "width": 1362,
       "height": 1596
     },
     "品牌/Logo/badge-c.svg": {
-      "bytes": 1956128,
-      "sha256": "598fc9a2bde3479a8cf0d145524b987d413e093b1df2ce358fdefc812cdb0595",
+      "bytes": 1909180,
+      "sha256": "173f68a6f8a96a2e940c4b265f35aa2b1ddb720a5744994bf31acd22290fcb8c",
       "format": "SVG",
       "width": 1362,
       "height": 1596,
@@ -36050,8 +36050,8 @@
       "derivedFrom": "品牌/Logo/badge-c.png"
     },
     "board/art/brand/badge-c.webp": {
-      "bytes": 54596,
-      "sha256": "c9ef279be74eb1d482f682e5f09c6cc2a4903c4563bd79c28bafb6c6b0d6c8df",
+      "bytes": 53352,
+      "sha256": "905db0c697ae215b14781d2468053fd4eb07e2c64b3d74c57e2e065da54be317",
       "format": "WEBP",
       "width": 358,
       "height": 420,
@@ -36059,15 +36059,15 @@
       "derivedFrom": "品牌/Logo/badge-c.png"
     },
     "品牌/Logo/bird-color.png": {
-      "bytes": 1455925,
-      "sha256": "5df5a32df513e18f0c99e8e0cc874371514a41ce33f8e60da701435ec235fa26",
+      "bytes": 1420716,
+      "sha256": "16deadaf0a691a9f33734ab6de5dc2b1f72f3f280c9d7794c50adffc5c884bc0",
       "format": "PNG",
       "width": 1254,
       "height": 1254
     },
     "品牌/Logo/bird-color.svg": {
-      "bytes": 1941556,
-      "sha256": "18d19c0df82a870e4b147fb8361af27a2fec245ef7109f1607a2adbd793276a3",
+      "bytes": 1894608,
+      "sha256": "39b1d262a0889e38928fcdd77e2a9f77a72a74eda8dfc0086a6503ab94f2e7d2",
       "format": "SVG",
       "width": 1254,
       "height": 1254,
@@ -36075,8 +36075,8 @@
       "derivedFrom": "品牌/Logo/bird-color.png"
     },
     "board/art/brand/bird-color.webp": {
-      "bytes": 28168,
-      "sha256": "b59b3f1fc2390a64faa3f752616206635caf88fa3fda65208cde6e05969894a9",
+      "bytes": 24206,
+      "sha256": "614d052196b3eca60c759510bd0e02583cc78c0aff5f297d6dbbbc0ba99a2e35",
       "format": "WEBP",
       "width": 420,
       "height": 420,
@@ -36084,15 +36084,15 @@
       "derivedFrom": "品牌/Logo/bird-color.png"
     },
     "品牌/Logo/bird-zh.png": {
-      "bytes": 523315,
-      "sha256": "4982e19aaa9dfefcf3cc122a302399108aa1881fe6bc0dde12aa3f1de9a276c6",
+      "bytes": 508951,
+      "sha256": "bd4e110f823a3a494b5b6336bdb03aeaefd6f63ffcefc5f5aa97aab3bc725dbe",
       "format": "PNG",
       "width": 1760,
       "height": 800
     },
     "品牌/Logo/bird-zh.svg": {
-      "bytes": 1944803,
-      "sha256": "30fcfba866136b1a7b8620c271f6f61c10cda3edab178921ca2c84c37a1e0fb6",
+      "bytes": 1897855,
+      "sha256": "e29f94e0ffe1825100c8eb6ef1945280c015a0b162abe0befdf0d87a25a9bf4f",
       "format": "SVG",
       "width": 1760,
       "height": 800,
@@ -36100,8 +36100,8 @@
       "derivedFrom": "品牌/Logo/bird-zh.png"
     },
     "board/art/brand/bird-zh.webp": {
-      "bytes": 34028,
-      "sha256": "1aec6b7784541436c398b1e8e277e0a934f86c8973c1a6a6ea9042b08027be74",
+      "bytes": 32076,
+      "sha256": "89402b06ea96b5a6654fbc452587d018b07bd92f5aa712fb5084b6a1f8606075",
       "format": "WEBP",
       "width": 710,
       "height": 323,
@@ -36109,15 +36109,15 @@
       "derivedFrom": "品牌/Logo/bird-zh.png"
     },
     "品牌/Logo/bird-en.png": {
-      "bytes": 498004,
-      "sha256": "31a2107b88c17706977f7908ca8cb1cc1d11580e683c3571d220444ecf580f94",
+      "bytes": 485055,
+      "sha256": "7c20cb8a97feec4d5bc4fbddc6e716e6b978593f9378f9dec83e704915422eb0",
       "format": "PNG",
       "width": 1760,
       "height": 800
     },
     "品牌/Logo/bird-en.svg": {
-      "bytes": 1950986,
-      "sha256": "ded43535a2825d9e8cc4d4ca760c1b8fa2c61b53777f18996789fd7f8db7dcc4",
+      "bytes": 1904038,
+      "sha256": "7712f60d2ccdad8cdf1bc734c753d5bd1d334b1ab6f6556f7e28590f8bb345f6",
       "format": "SVG",
       "width": 1760,
       "height": 800,
@@ -36125,8 +36125,8 @@
       "derivedFrom": "品牌/Logo/bird-en.png"
     },
     "board/art/brand/bird-en.webp": {
-      "bytes": 27638,
-      "sha256": "7bb0f3b1b55bb4099f05ad60256646871906152c61aee13472e8991725bfa6c8",
+      "bytes": 25972,
+      "sha256": "78e677fdfc84c2c3cd396953643005cc0829dc997b27810aaec7d537f17ea97f",
       "format": "WEBP",
       "width": 710,
       "height": 323,
@@ -36134,15 +36134,15 @@
       "derivedFrom": "品牌/Logo/bird-en.png"
     },
     "品牌/Logo/bird-bilingual.png": {
-      "bytes": 610404,
-      "sha256": "e91c4033ec21cce3e173518e248c48b5aa03b9e21f41b67669b3caa2bf9caec7",
+      "bytes": 592903,
+      "sha256": "3760a634ac3f9fa4db346bc408b0ea76a17b02510b06d4b8931915de88b0be42",
       "format": "PNG",
       "width": 1760,
       "height": 800
     },
     "品牌/Logo/bird-bilingual.svg": {
-      "bytes": 1954051,
-      "sha256": "2ac853baeaf2f6018067dbbd9b6ba46ff8d29aaff8858823ce6c4d42539a4b88",
+      "bytes": 1907103,
+      "sha256": "76c9e1ff7aea208aa5387420dbc8781d07ef6181a9601450c5e88df106a37ae8",
       "format": "SVG",
       "width": 1760,
       "height": 800,
@@ -36150,8 +36150,8 @@
       "derivedFrom": "品牌/Logo/bird-bilingual.png"
     },
     "board/art/brand/bird-bilingual.webp": {
-      "bytes": 43622,
-      "sha256": "ef135f9a02ac4c1a70939a45ebe67f8f7aaab73805c528930d5f143848e9a386",
+      "bytes": 41802,
+      "sha256": "1da7ebed4f13cee9f6b7d27d32416a3c5f362f643a7e4b552a212da991bd4cab",
       "format": "WEBP",
       "width": 710,
       "height": 323,
@@ -36415,15 +36415,15 @@
       "derivedFrom": "品牌/Logo/micro-dark.png"
     },
     "品牌/图标与头像/app-icon.png": {
-      "bytes": 2724018,
-      "sha256": "6bf2cbc52be8fb5fed3dffb4c45949c6aa93f34c3da9875ee60330fefeca69e0",
+      "bytes": 2673075,
+      "sha256": "a4a6da8b6641bf28ac692ae3109a04fc549af1a10ef92eef19a2f6f3c48d7c1e",
       "format": "PNG",
       "width": 1283,
       "height": 1283
     },
     "品牌/图标与头像/app-icon-1024.png": {
-      "bytes": 1800143,
-      "sha256": "29ec6ff354b672ba5fd1567213dfc1d37c757266f307c190daf2714150147253",
+      "bytes": 1768617,
+      "sha256": "fa66e4eca1e947e134269e6500a1abed041bc114800068c299fe208a051e3999",
       "format": "PNG",
       "width": 1024,
       "height": 1024,
@@ -36431,8 +36431,8 @@
       "derivedFrom": "品牌/图标与头像/app-icon.png"
     },
     "board/art/brand/app-icon.webp": {
-      "bytes": 27760,
-      "sha256": "4b2aa9a97a1c5e2fbb3f4352e5ee0029782c81ce5fe083e5744fa2570b842ae6",
+      "bytes": 20330,
+      "sha256": "4faa26facb75afe97ef12ef701d9bca1f949dac0ff06591895959eaedddcfbde",
       "format": "WEBP",
       "width": 420,
       "height": 420,
@@ -36440,15 +36440,15 @@
       "derivedFrom": "品牌/图标与头像/app-icon.png"
     },
     "品牌/图标与头像/avatar-p1.png": {
-      "bytes": 1220305,
-      "sha256": "6177f5760abff9fdb904acd3b6e27cc7297afd4ddf45d99caface29c087b5ad9",
+      "bytes": 1186567,
+      "sha256": "b971dd618b3aed8b35232534ed0e73723644a12a93b866d1215bd2e34c1af146",
       "format": "PNG",
       "width": 1024,
       "height": 1024
     },
     "board/art/brand/avatar-p1.webp": {
-      "bytes": 20490,
-      "sha256": "ef5162b027d9aec9b2ab8caa0612639c6db0446cf64ed375fed8f0dcccb49580",
+      "bytes": 16118,
+      "sha256": "b81d789f4c77c702c5391a46ecfc754ed9ce1cea559bd3686358e51c3b362c6f",
       "format": "WEBP",
       "width": 420,
       "height": 420,
@@ -36456,15 +36456,15 @@
       "derivedFrom": "品牌/图标与头像/avatar-p1.png"
     },
     "品牌/规范/啾啾岛_01_标志组合与比例.png": {
-      "bytes": 1080934,
-      "sha256": "39812a766c9368fff36e6982b3844d66b43f20662f4a567d40db5a29c93b10bd",
+      "bytes": 1073730,
+      "sha256": "61838199b41069c387db333c68af8cb9ad2ea3108eb8de7d51c56566f5d98ff6",
       "format": "PNG",
       "width": 3200,
       "height": 2680
     },
     "board/art/brand/guide-01.webp": {
-      "bytes": 97990,
-      "sha256": "76c40a74ae2d90c2ccaff640c992473a34e363cf1a4aef23d9ff7fe6a9b45252",
+      "bytes": 82694,
+      "sha256": "f92845d46a78350a6735d637525d86c4faab6b5fd45217a97f272497021fdec1",
       "format": "WEBP",
       "width": 940,
       "height": 787,
@@ -36472,15 +36472,15 @@
       "derivedFrom": "品牌/规范/啾啾岛_01_标志组合与比例.png"
     },
     "品牌/规范/啾啾岛_02_色彩与背景适配.png": {
-      "bytes": 5293297,
-      "sha256": "0b9b992637f8a55dd69d644f2acfc7c442e14f913097d8bb9d62350e754e2d69",
+      "bytes": 5291146,
+      "sha256": "fff5046b57ffdd6384cdda40d1eba8b836fd5a9e0b0cda5c980ec381a15083d4",
       "format": "PNG",
       "width": 3200,
       "height": 2680
     },
     "board/art/brand/guide-02.webp": {
-      "bytes": 142862,
-      "sha256": "051c623a0dc3f87ecdfa2bdfe950c0588e3aa9f4fa3f767099c274e173585bd7",
+      "bytes": 119246,
+      "sha256": "a9bd1293cdadd916f82b8f28132a366c9bc979a4bbeb1868dc9d29b662a9d067",
       "format": "WEBP",
       "width": 940,
       "height": 787,
@@ -36488,15 +36488,15 @@
       "derivedFrom": "品牌/规范/啾啾岛_02_色彩与背景适配.png"
     },
     "品牌/规范/啾啾岛_03_应用与使用禁忌.png": {
-      "bytes": 1660034,
-      "sha256": "7f78268abe60dc14c1c462e391684700e6869b32a954c7e04b5f809b042a32ec",
+      "bytes": 1655679,
+      "sha256": "1adc21491429acf3c2a159df9f8d925a9d1dfb17decb9c14552953bd079fdacb",
       "format": "PNG",
       "width": 3200,
       "height": 2680
     },
     "board/art/brand/guide-03.webp": {
-      "bytes": 104418,
-      "sha256": "427b8011c736369437a470528ba1d345c587bb472e5e11b41a307b6e9370f9ec",
+      "bytes": 88794,
+      "sha256": "da0075a1b8c6c8a42a692838097cbbc6fe59793e267bed4a06088128c1fa6248",
       "format": "WEBP",
       "width": 940,
       "height": 787,
@@ -36504,15 +36504,15 @@
       "derivedFrom": "品牌/规范/啾啾岛_03_应用与使用禁忌.png"
     },
     "品牌/规范/啾啾岛_04_品牌色彩使用规范.png": {
-      "bytes": 3730492,
-      "sha256": "5aec00c7f91fc52a42dc6e3c1dcae6ab2c55c1a7cd6485b97533faf2b05152f9",
+      "bytes": 3687584,
+      "sha256": "94e2390c76eb9d4c6c4bf596ea6b1de3362caa1bfb157c8a92bdd6d5bd89423b",
       "format": "PNG",
       "width": 4000,
       "height": 3360
     },
     "board/art/brand/guide-04.webp": {
-      "bytes": 122278,
-      "sha256": "29badef612a982fc91f378c3a39401b625151628673fd6dbb670d5cc1ecdfa5c",
+      "bytes": 103958,
+      "sha256": "9301d92be699e7070685916918b67b20f4908738a0909a95d11704e00bcde025",
       "format": "WEBP",
       "width": 937,
       "height": 787,
@@ -36530,15 +36530,15 @@
       "format": "MD"
     },
     "品牌/规范/啾啾岛_05_品牌字体使用规范.png": {
-      "bytes": 4479360,
-      "sha256": "deb7c79a2e79ebcfdc1616d69f54aabf168483af06f5e97f7fe13525ac7ff2df",
+      "bytes": 4471674,
+      "sha256": "e521ecc6d0311563af993af1c9f205655811afff900294b43d7d96ed30e6e144",
       "format": "PNG",
       "width": 4000,
       "height": 3360
     },
     "board/art/brand/guide-05.webp": {
-      "bytes": 133314,
-      "sha256": "30175915b40dafb01a53829c081a98bb932b92a115f357139b95478eb0ebabe2",
+      "bytes": 146402,
+      "sha256": "afd6645b8a075d348a80e51f71a39b6d2abde5a80294fb90ce75c9e1b88508fc",
       "format": "WEBP",
       "width": 1120,
       "height": 941,
@@ -36546,8 +36546,8 @@
       "derivedFrom": "品牌/规范/啾啾岛_05_品牌字体使用规范.png"
     },
     "board/art/brand/guide-06.webp": {
-      "bytes": 125504,
-      "sha256": "04192489ab8cb1541d4e71e5ef0a1ccbce4c027707f4c96fccb9c9ab6ef0a02c",
+      "bytes": 106706,
+      "sha256": "472530af920a22dcdf03ae4d0254ec9d1b53d12dcca6273e2b5f6ea2b672211e",
       "format": "WEBP",
       "width": 1120,
       "height": 941,
@@ -36663,8 +36663,8 @@
       "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
     },
     "品牌/README.md": {
-      "bytes": 14449,
-      "sha256": "7ffc0744f88281b26808a04c38a449c059736e4d2aa1585a03f7bc056e16af51",
+      "bytes": 15279,
+      "sha256": "9552bafd40ad5a980e9bc8090c16369a0c55f00ac8c0913390c9a32fd5332431",
       "format": "MD"
     },
     "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
@@ -36673,8 +36673,8 @@
       "format": "MD"
     },
     "品牌/规范/啾啾岛_06_辅助图形使用规范.png": {
-      "bytes": 2828847,
-      "sha256": "7361cb3dcbf4e555d1abf9f396788c68e0000459f6fa1f8b3e4190a60af4b759",
+      "bytes": 2828001,
+      "sha256": "8be9db8827f4d0d35d4e201393e0d74a59d1ab5ab8e1b08ceed67392410f9323",
       "format": "PNG",
       "width": 4000,
       "height": 3360
@@ -36739,8 +36739,8 @@
       "format": "MD"
     },
     "品牌/啾啾岛_岛民角色设定体系_确认版.md": {
-      "bytes": 101379,
-      "sha256": "b7c8d9140a84aa9e504b817895843f3b0d5e00a2b4487da8192884872a588873",
+      "bytes": 101409,
+      "sha256": "31ef873ae2999d8cd46663961ae6317b426aee33d3642acc6e0169342db90a46",
       "format": "MD"
     },
     "board/art/kada-acorn-avatar.webp": {
@@ -36758,21 +36758,21 @@
       "height": 854
     },
     "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md": {
-      "bytes": 19293,
+      "bytes": 19718,
       "format": "MD",
-      "sha256": "af60dd7c7c3056b887f5fde402307ae33e714fc85a104b539c34e3dcc694f7f4",
+      "sha256": "6650c4d037e77e2809c6ba92708e4b3358ec18c68e1f5a0661a513aa64f1fd74",
       "master": "品牌/啾啾岛_角色标准图卡与头像规范_确认版.md"
     },
     "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf": {
-      "bytes": 7317211,
+      "bytes": 8011464,
       "format": "PDF",
-      "sha256": "49ac428534fe656deda8ee54402b4a1258a752bd02114159b5d3cb46aa4f235b",
+      "sha256": "0c5909ab5bbf9b02f202eda9b73e143980eee5207c2491196a3de9d9e537d482",
       "master": "品牌/岛民图卡/啾啾岛_十二位岛民图卡与头像合册.pdf"
     },
     "品牌/岛民图卡/啾啾岛_十二位岛民造型与头像总览.png": {
-      "bytes": 6522262,
+      "bytes": 6407316,
       "format": "PNG",
-      "sha256": "e1b17027d08b4dea05f42740ff2888f5c59f03d88d86aa07b69eef07d7cffb42",
+      "sha256": "cbdb4bc08c804776cb6e5364d32860989c0eed9cda7e9a31b535a847e9234e84",
       "width": 3180,
       "height": 3114,
       "master": "品牌/岛民图卡/啾啾岛_十二位岛民造型与头像总览.png"
@@ -36796,17 +36796,17 @@
       "use": "旧版图卡预览"
     },
     "board/originals/v33/post-avatar.png": {
-      "bytes": 351253,
+      "bytes": 341944,
       "format": "PNG",
-      "sha256": "34ec438d8adb29cd8a85f6a4e57a3eabd1f09faa0461616fae3fdc117a54c852",
+      "sha256": "5c030b2c0e7de51bcffed79e140d4c7c3d7c32bf7ab2d62264017b05dbb95d2b",
       "width": 512,
       "height": 512,
       "master": "board/originals/v33/post-avatar.png"
     },
     "board/art/post-avatar-v33.webp": {
-      "bytes": 28292,
+      "bytes": 26852,
       "format": "WEBP",
-      "sha256": "eec3bee3ca2cfcae935521b56f8930e3e36a75bd1f8d885d1590ea37e5fd9973",
+      "sha256": "e97cf2cebf887d76a50d11b0ac4b4f17c05dcf1dbdbb9c166a61c3f9ca4b952e",
       "width": 320,
       "height": 320,
       "master": "board/originals/v33/post-avatar.png",
@@ -37048,8 +37048,8 @@
       "use": "头像预览"
     },
     "品牌/岛民表情与经典动作/00_使用与绘制规范.md": {
-      "bytes": 32858,
-      "sha256": "cc8ca38fcfaf86eabe80ff16b17d46d667322c9df3ab7d2d38981c9477bdedbf",
+      "bytes": 32946,
+      "sha256": "05e5c76479ab332740745fb5fc39ede2680141c9ca796e1bc8920d50707cce76",
       "format": "MD",
       "master": "品牌/岛民表情与经典动作/00_使用与绘制规范.md"
     },
@@ -37060,8 +37060,8 @@
       "master": "品牌/岛民表情与经典动作/04_素材索引.csv"
     },
     "品牌/岛民表情与经典动作/啾啾岛_3.3.2_岛民表情与经典动作体系.pdf": {
-      "bytes": 12364335,
-      "sha256": "d9e751b14bf8d860fa5175d5113b3e3c1eea4311d02ac42978cf67fed8852b58",
+      "bytes": 12480193,
+      "sha256": "e6fa0e7bb1b27caf1b8f2135e3c5b6b3b501d1cfcd414682499e287d3ebb0415",
       "format": "PDF",
       "master": "品牌/岛民表情与经典动作/啾啾岛_3.3.2_岛民表情与经典动作体系.pdf"
     },
@@ -37074,8 +37074,8 @@
       "master": "品牌/岛民表情与经典动作/01_全岛对照/表情总览.png"
     },
     "品牌/岛民表情与经典动作/01_全岛对照/动作总览.png": {
-      "bytes": 5770918,
-      "sha256": "2998a512032a56e98172b4926338fd3e1c5c6f4b710eaa16c79a920030815deb",
+      "bytes": 5620805,
+      "sha256": "1f00f0a81c7683a6571d785b69e51ec27a5389d115a8f3981cd809e686e3f45d",
       "format": "PNG",
       "width": 2880,
       "height": 4320,
@@ -37090,16 +37090,16 @@
       "master": "品牌/岛民表情与经典动作/01_全岛对照/使用说明.png"
     },
     "品牌/岛民表情与经典动作/02_岛民十二格/01_啾啾.png": {
-      "bytes": 3048897,
-      "sha256": "d76266a21894795cf03d3ea84f9cc30fa36b2e5e9773a664e4fb3455013fa5e9",
+      "bytes": 2963728,
+      "sha256": "93a4a84600e3f39b44a6a86b34835cc6c359421d532411a64689447793ca2ac5",
       "format": "PNG",
       "width": 2160,
       "height": 3240,
       "master": "品牌/岛民表情与经典动作/02_岛民十二格/01_啾啾.png"
     },
     "board/art/post-actions-332.webp": {
-      "bytes": 209222,
-      "sha256": "67f48b552bf1f8cde14015adb4d099ed3e7377f9379cf48941c01dca326e24a3",
+      "bytes": 642468,
+      "sha256": "dfacfe50f44dbed56178af7f163535ca13a22eb2e561b74081aa9d6992c0539c",
       "format": "WEBP",
       "width": 1144,
       "height": 858,
@@ -37156,24 +37156,24 @@
       "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-E6_满足.png"
     },
     "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-C1_招手迎接.png": {
-      "bytes": 297300,
-      "sha256": "a440b3a8d7585aec50d3e8d75501a55735e7964d64cf77d464240d46141382bb",
+      "bytes": 287629,
+      "sha256": "d13b21cc1d638ece5da0f52b4331d2cd8a3738df2c4fef2323b6e85021536941",
       "format": "PNG",
       "width": 512,
       "height": 512,
       "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-C1_招手迎接.png"
     },
     "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-C2_执笔写字.png": {
-      "bytes": 280023,
-      "sha256": "0e1aefd21bac8cc48c4c30c11465abcd61a92a2c4e6a881f58de4e1f1abdfb28",
+      "bytes": 274363,
+      "sha256": "7c42cf6d72a2cd83dab9f39118b7af12de43896a36e74530f6b729ed43a57a8c",
       "format": "PNG",
       "width": 512,
       "height": 512,
       "master": "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-C2_执笔写字.png"
     },
     "品牌/岛民表情与经典动作/03_单图/01_啾啾/01-C3_认真盖戳.png": {
-      "bytes": 285589,
-      "sha256": "e10e201127d4c41b637272fdb0f622f96844a424685043f0805339efd03415ec",
+      "bytes": 282433,
+      "sha256": "b9a7e0ce62f179645569fae4c9bfe364952bc0ae5394a702fe1615a510bf0a57",
       "format": "PNG",
       "width": 512,
       "height": 512,
@@ -43954,7 +43954,13 @@
           "细长尖喙",
           "信封邮包"
         ],
-        "actionSheet": "#actions-01"
+        "actionSheet": "#actions-01",
+        "plumage": {
+          "confirmed": "2027-01-01",
+          "reference": "board/originals/post/views/05-front-three-quarter.png",
+          "note": "头顶黄绿色自然过渡，保留水彩颗粒和羽片轮廓，避免两道平行深纹。"
+        },
+        "plumageUpdated": "2027-01-01"
       },
       {
         "number": "02",
@@ -44339,7 +44345,8 @@
             "background": "奶油纸底",
             "anchor": "#action-01-FD"
           }
-        ]
+        ],
+        "plumageUpdated": "2027-01-01"
       },
       {
         "key": "food",
