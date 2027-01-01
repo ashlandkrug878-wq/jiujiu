@@ -1,6 +1,6 @@
 # 啾啾岛品牌素材
 
-[打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand) · [第四章 UI 设计系统](./UI设计系统/README.md) · [Codex 开发前必读](./UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md)
+[打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand) · [第四章 UI 设计系统](./UI设计系统/README.md) · [Codex 开发前必读](./UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md) · [5.1 上岛指引](./上岛指引/README.md)
 
 **日常优先用标准彩色标志，横排首选 C1。** App、分享图、海报与全彩印刷均沿用定稿标准色。竖向空间优先选择彩色竖版。请直接使用定稿文件，保留字标配色和啾啾的水彩笔触。
 
@@ -175,3 +175,11 @@ A04、C04、C06 采用本次重绘定稿，其余六张沿用选定原图。九�
 2026 年 12 月 31 日设计封版。4.1–4.5 涵盖今日手帐、通用组件、图标、交互反馈和动效。4.6 汇总开发规则、专项定稿与交付检查。历史图谱供核对界面现状，开发和验收以本章对应定稿为准。
 
 [4.6 Codex 开发前必读](./UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md) · [第四章定稿目录与对比图](./UI设计系统/README.md) · [在看板阅读](https://ashlandkrug878-wq.github.io/jiujiu/#brand-ui-final)
+
+## 第五章　品牌体验系统
+
+### 5.1 上岛指引
+
+首次登岛先看「岛上的一天」，点「开启我的今天」选择首页布局，确认后进入自己的今天。 2027 年 1 月 1 日收录 V4 本地实装的合成档画面。
+
+[看板进入 5.1](https://ashlandkrug878-wq.github.io/jiujiu/#brand-onboarding) · [四页与动效说明](./上岛指引/README.md) · [实装素材](https://ashlandkrug878-wq.github.io/jiujiu/品牌/上岛指引/#materials) · [资源索引](./上岛指引/资源索引.json) · [下载离线包](./上岛指引/Jotbird-5.1.zip)

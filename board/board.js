@@ -1,4 +1,73 @@
 'use strict';
+// 品牌第五章 · 5.1 上岛指引。先接入本节，再由看板统一登记搜索与大图。
+{
+  const chapter = document.getElementById('brand-experience');
+  if (chapter && !document.getElementById('brand-onboarding')) {
+    const style = document.createElement('style');
+    style.textContent = `#brand-onboarding{--sea:#285950;--leaf:#526b43;--sand:#f8f2e5;--rule:#ded9c9;background:#fffefa;color:#392f25;border:1px solid var(--rule);border-radius:16px;overflow:hidden;margin:18px 0 26px;scroll-margin-top:calc(var(--offset,0px) + 10px);font-size:15px;line-height:1.65}
+#brand-onboarding *{box-sizing:border-box}
+#brand-onboarding :is(h2,h3,p,figure){margin:0}
+#brand-onboarding a{color:var(--sea);text-underline-offset:4px}
+#brand-onboarding .ob-head{padding:clamp(16px,2.4vw,32px);background:var(--sand);display:flex;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between}
+#brand-onboarding .ob-copy{flex:1 1 450px}
+#brand-onboarding .ob-over{font-size:13px;color:#73583c;font-weight:600;letter-spacing:.04em}
+#brand-onboarding .ob-head h2{font-size:clamp(23px,2.4vw,31px);line-height:1.4;color:#354d32;margin:5px 0 8px}
+#brand-onboarding .ob-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:14px;font-weight:600}
+#brand-onboarding .ob-links a{display:inline-flex;align-items:center;min-height:40px}
+#brand-onboarding .ob-main{padding:8px 17px;background:var(--leaf);color:#fff;border-radius:30px;text-decoration:none}
+#brand-onboarding .ob-main:hover{background:#334e32}
+#brand-onboarding .ob-group{padding:clamp(14px,2vw,26px);border-top:1px solid var(--rule)}
+#brand-onboarding .ob-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px clamp(10px,1.6vw,24px)}
+#brand-onboarding .ob-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+#brand-onboarding .ob-two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:660px;margin:0 auto}
+#brand-onboarding .ob-grid figure{min-width:0}
+#brand-onboarding .ob-grid .picture{display:block}
+#brand-onboarding .ob-grid img{display:block;width:100%;height:auto;border-radius:11px;border:1px solid #ded6c3;box-shadow:0 4px 10px #633f1910;transform:none}
+#brand-onboarding .ob-grid a:hover img{outline:2px solid var(--leaf)}
+#brand-onboarding figcaption{color:#685843;margin-top:12px;font-size:14px}
+#brand-onboarding figcaption strong{display:block;color:#354d32;font-size:16px;margin-bottom:3px}
+#brand-onboarding .ob-group h3,#brand-onboarding summary{font-size:18px;line-height:1.45;font-weight:650;color:#365433}
+#brand-onboarding summary{cursor:pointer}
+#brand-onboarding .ob-note{margin:8px 0 18px}
+#brand-onboarding .ob-flow{border-left:3px solid #b9774b;background:#fcf7ec;padding:12px 16px;margin:22px 0}
+#brand-onboarding .ob-materials{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:20px 14px}
+#brand-onboarding .ob-materials img{width:100%;height:135px;object-fit:contain;display:block;background:#faf6ee;border-radius:10px;padding:8px}
+#brand-onboarding .ob-materials a{display:inline-block;margin-right:8px}
+#brand-onboarding .ob-materials a:first-child{display:block;margin:0}
+#brand-onboarding .ob-materials small{display:block}
+#brand-onboarding .ob-times{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:20px 0 0;font-size:14px}
+#brand-onboarding .ob-times dt{font-weight:650;color:#8d512e}
+#brand-onboarding .ob-times dd{margin:0}
+@media(max-width:880px){#brand-onboarding .ob-grid:not(.ob-three){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#brand-onboarding .ob-grid.ob-three{grid-template-columns:1fr}#brand-onboarding .ob-three figure{max-width:310px;margin:auto}#brand-onboarding figcaption{font-size:13px}#brand-onboarding figcaption strong{font-size:14px}#brand-onboarding .ob-times{grid-template-columns:1fr;gap:6px}#brand-onboarding .ob-times dd{margin-bottom:8px}#brand-onboarding .ob-links{font-size:13px;gap:5px 10px}}
+`;
+    document.head.append(style);
+    chapter.querySelector('.bm-jump')?.insertAdjacentHTML('afterbegin',
+      '<a href="#brand-onboarding">5.1 上岛指引</a>');
+    chapter.querySelector('.brand-heading').insertAdjacentHTML('afterend', `<section id="brand-onboarding" class="section" aria-labelledby="ob-heading"><div class="unit" data-style-gallery data-search="第五章 5.1 品牌体验系统 上岛指引 上岛引导 第一次上岛 动画 关键帧 权限 首页布局 时间线 码头 城市 地理位置">
+<div class="ob-head"><div class="ob-copy"><p class="ob-over">V4 本地实装 · 合成档 · 390 × 844 竖屏 · 2 倍图</p><h2 id="ob-heading">5.1　上岛指引</h2><p>首次登岛先看「岛上的一天」，点「开启我的今天」选择首页布局，确认后进入自己的今天。</p></div><div class="ob-links"><a class="ob-main" href="品牌/上岛指引/index.html">看全部图与设计说明</a><a href="品牌/上岛指引/Jotbird-5.1.zip" download>下载离线包</a><a href="品牌/上岛指引/资源索引.json" download>资源索引</a><a href="品牌/上岛指引/README.md" download>说明文档</a></div></div>
+<div class="ob-group"><div class="ob-grid "><figure><a class="picture" data-light href="品牌/上岛指引/UI/01-welcome.png"><img width="780" height="1688" loading="lazy" src="品牌/上岛指引/UI/01-welcome.png" alt="月牙湾来信"></a><figcaption><strong>1 · 月牙湾来信</strong>清晨转为日间，啾啾带着邀请信出现。老岛民可从这里恢复备份。</figcaption></figure>
+<figure><a class="picture" data-light href="品牌/上岛指引/UI/02-journal.png"><img width="780" height="1688" loading="lazy" src="品牌/上岛指引/UI/02-journal.png" alt="随手记一句"></a><figcaption><strong>2 · 随手记一句</strong>原话留在日常，小林、海底捞和 198 元分别关联亲友、美食和记账。</figcaption></figure>
+<figure><a class="picture" data-light href="品牌/上岛指引/UI/03-permissions.png"><img width="780" height="1688" loading="lazy" src="品牌/上岛指引/UI/03-permissions.png" alt="选择要连接的内容"></a><figcaption><strong>3 · 选择要连接的内容</strong>只提供手机相册与 Apple 日历。可单独开关，也可跳过授权。</figcaption></figure>
+<figure><a class="picture" data-light href="品牌/上岛指引/UI/04-profile.png"><img width="780" height="1688" loading="lazy" src="品牌/上岛指引/UI/04-profile.png" alt="码头迎接新岛主"></a><figcaption><strong>4 · 码头迎接新岛主</strong>名字可留空。城市用于天气，点定位后可以修改，也可以手填或留空。</figcaption></figure>
+</div></div><details class="ob-group"><summary>看书写动效、手填城市与首次首页 · 5 张</summary><p class="ob-note">四页由用户翻页。第二页演示无需输入，随时可点「下一步」。减少动态效果时直接展示结果。</p><div class="ob-grid ob-three"><figure><a class="picture" data-light href="品牌/上岛指引/UI/02-writing.png"><img width="780" height="1688" loading="lazy" src="品牌/上岛指引/UI/02-writing.png" alt="放大书写区"></a><figcaption><strong>放大书写区</strong>底部输入框放大，逐字写出示例，长句分行。</figcaption></figure>
+<figure><a class="picture" data-light href="品牌/上岛指引/UI/02-sorting.png"><img width="780" height="1688" loading="lazy" src="品牌/上岛指引/UI/02-sorting.png" alt="一句话分三路"></a><figcaption><strong>一句话分三路</strong>输入框收回，原句保留。三条引线分别指向对应的岛民。</figcaption></figure>
+<figure><a class="picture" data-light href="品牌/上岛指引/UI/04-city.png"><img width="780" height="1688" loading="lazy" src="品牌/上岛指引/UI/04-city.png" alt="手填城市"></a><figcaption><strong>手填城市</strong>定位未获允许时也能填城市。图中「小羽」与「苏州」为示例。</figcaption></figure>
+</div><dl class="ob-times"><dt>0–2 秒</dt><dd>从今日手帐下方放大输入框，其他内容退到背景。</dd><dt>2–4.8 秒</dt><dd>逐字写出「和小林吃了海底捞，花了198元。」输入区随换行增高。</dd><dt>4.8–7.25 秒</dt><dd>发送后收回输入框，原句留在日常，分拣面板展开。</dd><dt>7.25–9.8 秒</dt><dd>小林、海底捞、198 元依次连到亲友、美食、记账。画面停在结果，可重播。</dd></dl><p class="ob-flow">开关只表示选择。点「继续」后再请求选中的权限。第四页只在点击定位时发起定位，保留城市名。设置中重看指引只走四页，随后回到本人今日。</p><h3>从示例到自己的今天</h3><p class="ob-note">示例按时间线展示，不含日记入口。选择「开启我的今天」后，先预览布局，再确定。</p><div class="ob-grid ob-two"><figure><a class="picture" data-light href="品牌/上岛指引/UI/05-sample.png"><img width="780" height="1688" loading="lazy" src="品牌/上岛指引/UI/05-sample.png" alt="示例 · 岛上的一天"></a><figcaption><strong>示例 · 岛上的一天</strong>首次登岛先看时间线。示例内容不会写进手帐。点「开启我的今天」进入布局设置。</figcaption></figure>
+<figure><a class="picture" data-light href="品牌/上岛指引/UI/06-layout.png"><img width="780" height="1688" loading="lazy" src="品牌/上岛指引/UI/06-layout.png" alt="首页布局"></a><figcaption><strong>首页布局</strong>默认选中时间线。选一个首页样式或自定义，点「确定」进入自己的今天。</figcaption></figure>
+</div></details><div class="ob-group ob-links"><a href="品牌/上岛指引/index.html#materials">15 份实装素材与原件</a><a href="品牌/上岛指引/资源索引.json">查看校验值</a><a href="#module-1">查看历史 UI 图谱</a></div></div></section>`);
+    const entry = chapter.querySelector('.bm-tiles a[href="#module-1"]');
+    if (entry) {
+      entry.href = '#brand-onboarding';
+      entry.dataset.search = '第一次上岛 引导页';
+      entry.querySelector('img').src = 'board/live/ui/onboard-post-jj.webp';
+      entry.querySelector('img').alt = '啾啾在码头招手';
+      entry.querySelector('p').textContent = '回看 5.1 上岛指引与首次首页布局。';
+    }
+    const count = document.querySelector('.tabs a[href="#brand"] b');
+    if (count?.textContent === '501') count.textContent = '521';
+  }
+}
 const all=(s,root=document)=>Array.from(root.querySelectorAll(s));
 const one=s=>document.querySelector(s);
 const articles=all('article'), search=one('.search input'), gaps=one('#gaps'), menu=one('#menu');

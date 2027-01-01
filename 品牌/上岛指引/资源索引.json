@@ -1,0 +1,286 @@
+{
+  "chapter": "5.1",
+  "title": "上岛指引",
+  "status": "V4 本地实装 · 合成档 · 390 × 844 竖屏 · 2 倍图",
+  "flow": "首次登岛先看「岛上的一天」，点「开启我的今天」选择首页布局，确认后进入自己的今天。",
+  "frames": [
+    {
+      "title": "月牙湾来信",
+      "note": "清晨转为日间，啾啾带着邀请信出现。老岛民可从这里恢复备份。",
+      "file": "UI/01-welcome.png",
+      "bytes": 1576490,
+      "sha256": "4bf7fef6ba6a024bb857933b77d82d89f6f11f3e0bc01eb50200e332e2afb32e",
+      "format": "PNG",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "title": "随手记一句",
+      "note": "原话留在日常，小林、海底捞和 198 元分别关联亲友、美食和记账。",
+      "file": "UI/02-journal.png",
+      "bytes": 509434,
+      "sha256": "3123d609acd4e02b1917abeb9e85d78e197475c31c0459c1ced5cba88e09c8c2",
+      "format": "PNG",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "title": "选择要连接的内容",
+      "note": "只提供手机相册与 Apple 日历。可单独开关，也可跳过授权。",
+      "file": "UI/03-permissions.png",
+      "bytes": 438666,
+      "sha256": "ebae0ccec9ec1240e822a7add0db5aee642fcde0e5b7ed74d8531906be08dd38",
+      "format": "PNG",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "title": "码头迎接新岛主",
+      "note": "名字可留空。城市用于天气，点定位后可以修改，也可以手填或留空。",
+      "file": "UI/04-profile.png",
+      "bytes": 744235,
+      "sha256": "f2af8483a8f29e0ecd24632ff44340a91c20636bea956729b8bcc27bddc17bb6",
+      "format": "PNG",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "title": "放大书写区",
+      "note": "底部输入框放大，逐字写出示例，长句分行。",
+      "file": "UI/02-writing.png",
+      "bytes": 440988,
+      "sha256": "3af89ddfba3b51f47018d2efd43fed9c239927725c4d933ff0efbd194da3738f",
+      "format": "PNG",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "title": "一句话分三路",
+      "note": "输入框收回，原句保留。三条引线分别指向对应的岛民。",
+      "file": "UI/02-sorting.png",
+      "bytes": 490461,
+      "sha256": "41550036b589f95c3afba938828877b61893c4de7a25bc67ee73311dc81139fc",
+      "format": "PNG",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "title": "手填城市",
+      "note": "定位未获允许时也能填城市。图中「小羽」与「苏州」为示例。",
+      "file": "UI/04-city.png",
+      "bytes": 718455,
+      "sha256": "6a4694fe391c611f165004f8c981777014b997cf4981ef55a55fb8a02ce8e01a",
+      "format": "PNG",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "title": "示例 · 岛上的一天",
+      "note": "首次登岛先看时间线。示例内容不会写进手帐。点「开启我的今天」进入布局设置。",
+      "file": "UI/05-sample.png",
+      "bytes": 595376,
+      "sha256": "e23becee6a4b431e50ffbabdcfe131da7493cd3ce4b94ac185f91183007e7f89",
+      "format": "PNG",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "title": "首页布局",
+      "note": "默认选中时间线。选一个首页样式或自定义，点「确定」进入自己的今天。",
+      "file": "UI/06-layout.png",
+      "bytes": 265230,
+      "sha256": "9366a8b3c248a3b2224a07cda9be016b75ccb5f02c5cc395063b7736357d5e3d",
+      "format": "PNG",
+      "width": 780,
+      "height": 1688
+    }
+  ],
+  "motion": [
+    [
+      "0–2 秒",
+      "从今日手帐下方放大输入框，其他内容退到背景。"
+    ],
+    [
+      "2–4.8 秒",
+      "逐字写出「和小林吃了海底捞，花了198元。」输入区随换行增高。"
+    ],
+    [
+      "4.8–7.25 秒",
+      "发送后收回输入框，原句留在日常，分拣面板展开。"
+    ],
+    [
+      "7.25–9.8 秒",
+      "小林、海底捞、198 元依次连到亲友、美食、记账。画面停在结果，可重播。"
+    ]
+  ],
+  "assets": [
+    {
+      "page": "1",
+      "title": "月牙湾 · 清晨",
+      "file": "插画/intro-morning.webp",
+      "bytes": 377236,
+      "sha256": "f92b0a1118cdc95b7f54ac5c0af7aa142824270064f0330701c751f6492ef505",
+      "format": "WEBP",
+      "width": 828,
+      "height": 1104,
+      "offline": "插画/intro-morning.webp"
+    },
+    {
+      "page": "1",
+      "title": "月牙湾 · 日间",
+      "file": "插画/intro-day.webp",
+      "bytes": 429756,
+      "sha256": "e3764176d8ba9de6ce54c54422925c1133bbaa769861ba7cb384a5759c13d0ca",
+      "format": "WEBP",
+      "width": 828,
+      "height": 1104,
+      "offline": "插画/intro-day.webp"
+    },
+    {
+      "page": "1",
+      "title": "啾啾岛横排标志",
+      "file": "插画/intro-logo.webp",
+      "bytes": 30178,
+      "sha256": "155ede9654b6f7219ce3bb25279331910f63b9b26a5b1684f18741d0ace2427e",
+      "format": "WEBP",
+      "width": 900,
+      "height": 237,
+      "offline": "插画/intro-logo.webp"
+    },
+    {
+      "page": "1",
+      "title": "啾啾招手",
+      "file": "插画/intro-happy.webp",
+      "bytes": 101646,
+      "sha256": "e3340e6542115839cfab3c87c67c2206fd4c2e33ec5fbd26c592bac030cd92d5",
+      "format": "WEBP",
+      "width": 680,
+      "height": 680,
+      "offline": "插画/intro-happy.webp"
+    },
+    {
+      "page": "1、4",
+      "title": "标题下的小脚印",
+      "file": "../../board/art/brand/motif-02.webp",
+      "bytes": 42206,
+      "sha256": "2c0b4061202a17ac536cdf41abbbe697b918c10880f68c94bc814274c51d612e",
+      "format": "WEBP",
+      "width": 1080,
+      "height": 93,
+      "original": "../../品牌/辅助图形/02_手写笔迹与小脚丫分隔线.png",
+      "offline": "插画/intro-trail.webp"
+    },
+    {
+      "page": "2",
+      "title": "手帐上栏与底栏取景图",
+      "file": "插画/intro-top.webp",
+      "bytes": 144280,
+      "sha256": "8f9615c885b112b401a8d3870d3ef1388db02278358b4133a826948a669b100a",
+      "format": "WEBP",
+      "width": 780,
+      "height": 2024,
+      "offline": "插画/intro-top.webp"
+    },
+    {
+      "page": "2",
+      "title": "示例手帐底图",
+      "file": "插画/intro-base.webp",
+      "bytes": 113360,
+      "sha256": "d96bfbc715c05275a408cb6814fd1539717e4bd00c63a834f5cafffb2d165e23",
+      "format": "WEBP",
+      "width": 780,
+      "height": 1688,
+      "offline": "插画/intro-base.webp"
+    },
+    {
+      "page": "2",
+      "title": "美食入口",
+      "file": "../../board/art/food-icon.webp",
+      "bytes": 9528,
+      "sha256": "823f54907366aa0abba7e2d828ade188ab20d2015c3227e809769d480b1a1219",
+      "format": "WEBP",
+      "width": 172,
+      "height": 176,
+      "offline": "插画/intro-h_food.webp"
+    },
+    {
+      "page": "2",
+      "title": "亲友 · 岛民头像",
+      "file": "../../board/art/people-avatar-v33.webp",
+      "bytes": 33220,
+      "sha256": "978e56293131d361f1b6424d415b207a10e93c09706d04751ded8d922ea9543d",
+      "format": "WEBP",
+      "width": 320,
+      "height": 320,
+      "offline": "插画/intro-turtle.webp"
+    },
+    {
+      "page": "2",
+      "title": "美食 · 岛民头像",
+      "file": "../../board/art/food-avatar-v33.webp",
+      "bytes": 37608,
+      "sha256": "4b271eb3b79377824a367e2d07b490ca89ccdc25e9ed2860b640ee37e4bf1138",
+      "format": "WEBP",
+      "width": 320,
+      "height": 320,
+      "offline": "插画/intro-boar.webp"
+    },
+    {
+      "page": "2",
+      "title": "记账 · 岛民头像",
+      "file": "../../board/art/money-avatar-v33.webp",
+      "bytes": 38840,
+      "sha256": "0ffb0fa4a799b222e15362a89d6e17a3f03139e11ad0b829e8414031031bb600",
+      "format": "WEBP",
+      "width": 320,
+      "height": 320,
+      "offline": "插画/intro-fox.webp"
+    },
+    {
+      "page": "3",
+      "title": "华东水乡",
+      "file": "../../board/live/travel/daqu_huadong-53084db338.webp",
+      "bytes": 82290,
+      "sha256": "7fd3eaffd13e0470c625fd1f2b2584f02078181fddf4d84f1a9775f5b8a86fb7",
+      "format": "WEBP",
+      "width": 655,
+      "height": 436,
+      "offline": "插画/daqu_huadong-53084db338.webp"
+    },
+    {
+      "page": "3",
+      "title": "给明信片分类",
+      "file": "插画/intro-letter.webp",
+      "bytes": 246576,
+      "sha256": "a3895de5a3b73e868e85f14c16aeed9cb44e5a362abeefde61e5df23d425b880",
+      "format": "WEBP",
+      "width": 1080,
+      "height": 720,
+      "original": "../../品牌/核心画风定位/母图/A03_给明信片分类.webp",
+      "offline": "插画/intro-letter.webp"
+    },
+    {
+      "page": "3",
+      "title": "东北雪景",
+      "file": "../../board/live/travel/daqu_dongbei-3a171d5a7c.webp",
+      "bytes": 75820,
+      "sha256": "68fa9fcad7677d9da7a718afa695fe14c9ad2dfb07185203b5d6cce137abd5c2",
+      "format": "WEBP",
+      "width": 655,
+      "height": 436,
+      "offline": "插画/daqu_dongbei-3a171d5a7c.webp"
+    },
+    {
+      "page": "4",
+      "title": "码头招手",
+      "file": "../../board/live/ui/onboard-post-jj.webp",
+      "bytes": 86088,
+      "sha256": "f570746c7fabc06b2287888e6ded89236fbc6089151608def74daeb545a5d383",
+      "format": "WEBP",
+      "width": 1080,
+      "height": 608,
+      "original": "../../board/originals/onboard-post-jj-dock.png",
+      "offline": "插画/onboard-post-jj.webp"
+    }
+  ]
+}

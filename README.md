@@ -4,6 +4,8 @@
 
 啾啾的角色介绍、小岛场景与插画档案。纯静态站点，可直接部署到 GitHub Pages。
 
+**第五章 品牌体验系统**　[5.1 上岛指引](https://ashlandkrug878-wq.github.io/jiujiu/#brand-onboarding) · [流程与设计说明](./品牌/上岛指引/README.md) · [实装素材](https://ashlandkrug878-wq.github.io/jiujiu/品牌/上岛指引/#materials) · [离线包](./品牌/上岛指引/Jotbird-5.1.zip)
+
 **第四章 UI 设计系统**　[Codex 开发前必读](./品牌/UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md) · [定稿目录和验收图](./品牌/UI设计系统/README.md) · [看板入口](https://ashlandkrug878-wq.github.io/jiujiu/#brand-ui-final)
 
 **啾啾造型**　[六视图](https://ashlandkrug878-wq.github.io/jiujiu/#post-views) · [招牌动作](https://ashlandkrug878-wq.github.io/jiujiu/#post-actions) · [彩色标志、头像与 App 图标](./品牌/README.md) · [角色标准图卡与头像规范](./品牌/啾啾岛_角色标准图卡与头像规范_确认版.md)
