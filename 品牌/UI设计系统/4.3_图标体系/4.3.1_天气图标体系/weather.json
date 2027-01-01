@@ -42,7 +42,7 @@
         "pillHeightPx": 21
       }
     ],
-    "temperatureSource": "daily_max",
+    "temperatureSource": "current",
     "weatherAction": "openGreeting",
     "iconGapPx": 3,
     "titleBarPx": 66,
