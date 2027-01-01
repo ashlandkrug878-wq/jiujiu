@@ -20628,6 +20628,366 @@
       "height": 2808
     },
     {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/README.md",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/README.md",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/README.md",
+      "title": "4.3.1 天气图标体系 · 使用规范",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 7899,
+      "sha256": "855bbcf6f4f5e39b0310ceee1e3b9c5d52b05ba419ca61fe717e8bc973b44db2",
+      "format": "MD"
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.json",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.json",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.json",
+      "title": "4.3.1 天气图标体系 · 天气代码与尺寸",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 3100,
+      "sha256": "7cb71d518f811766028c73c8d13586256224bb39954ef5fbf2022bacf2fbe210",
+      "format": "JSON"
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/overview.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/overview.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/overview.png",
+      "title": "4.3.1 天气图标体系 · 跨屏与字号对照",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 1082090,
+      "sha256": "f340a796a004b1f34aaaabfecf71e8c92f6c84a45155e2aff8b1fc2388a856a4",
+      "format": "PNG",
+      "width": 1888,
+      "height": 2640
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/index.html",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/index.html",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/index.html",
+      "title": "4.3.1 天气图标体系 · 多屏与四档字号预览",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 2557005,
+      "sha256": "442b7a0b8da4553d49989f407fe61fe5c0aa202e9cc90bf71ab306990fa96ef5",
+      "format": "HTML"
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/Jotbird-4.3.1.zip",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/Jotbird-4.3.1.zip",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/Jotbird-4.3.1.zip",
+      "title": "4.3.1 天气图标体系 · 素材与规范离线包",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 3101663,
+      "sha256": "cd86db245361992211042b86785fd83f194bf937ec7a41b0665d8c0a37aaa5d5",
+      "format": "ZIP"
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/sunny.svg",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/sunny.svg",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/sunny.svg",
+      "title": "4.3.1 天气图标体系 · 首页 · 晴",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 407,
+      "sha256": "acebf3c2748cb114fbb94d3c0b5b67190f7f4dc4585c223aa91834bf53b58d07",
+      "format": "SVG",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/sunny.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/sunny.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/sunny.png",
+      "title": "4.3.1 天气图标体系 · 早安卡 · 晴",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 20362,
+      "sha256": "b05d2e660b05df5c26fa9abadefa610a24e8aa41dc4b0a6a75cfaa9aad005f25",
+      "format": "PNG",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/few-clouds.svg",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/few-clouds.svg",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/few-clouds.svg",
+      "title": "4.3.1 天气图标体系 · 首页 · 少云",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 673,
+      "sha256": "5abdf17a3bb9d86a978b29c0d57b832ffb3c9d133069a484c1093f819533190d",
+      "format": "SVG",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/few-clouds.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/few-clouds.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/few-clouds.png",
+      "title": "4.3.1 天气图标体系 · 早安卡 · 少云",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 24040,
+      "sha256": "f0833b7794607edd8560fc8e103782e441a9a66bd5cfaf9b2a5745715cd9fcf0",
+      "format": "PNG",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/partly-cloudy.svg",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/partly-cloudy.svg",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/partly-cloudy.svg",
+      "title": "4.3.1 天气图标体系 · 首页 · 多云",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 676,
+      "sha256": "334ee30bfd713b018eceb3629677b55e945624c4399811fd796a39dc09e58aa0",
+      "format": "SVG",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/partly-cloudy.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/partly-cloudy.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/partly-cloudy.png",
+      "title": "4.3.1 天气图标体系 · 早安卡 · 多云",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 25350,
+      "sha256": "50d6f3596a3ae11adcdb80a72e5fd1101cebccc46b520ab923b9349b20f8074f",
+      "format": "PNG",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/overcast.svg",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/overcast.svg",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/overcast.svg",
+      "title": "4.3.1 天气图标体系 · 首页 · 阴",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 571,
+      "sha256": "e3951a717c04f825ca66032adbf1af8b6de0421e7db56c23060b2d6124e0daf5",
+      "format": "SVG",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/overcast.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/overcast.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/overcast.png",
+      "title": "4.3.1 天气图标体系 · 早安卡 · 阴",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 19881,
+      "sha256": "0506b70bf71f3075e7136a5a221630ee8b8af57ec35df29569455bdd44a18550",
+      "format": "PNG",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/fog.svg",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/fog.svg",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/fog.svg",
+      "title": "4.3.1 天气图标体系 · 首页 · 雾",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 442,
+      "sha256": "09e0d689d2b18520ddcc27f1477e32eeb837bbc4691dbd75203c1f0030eb8847",
+      "format": "SVG",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/fog.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/fog.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/fog.png",
+      "title": "4.3.1 天气图标体系 · 早安卡 · 雾",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 21328,
+      "sha256": "c9ff7253bcfec007f324f2d114d1436ffb7739dd90eeb23c93f95fcb112c4f64",
+      "format": "PNG",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/showers.svg",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/showers.svg",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/showers.svg",
+      "title": "4.3.1 天气图标体系 · 首页 · 阵雨",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 776,
+      "sha256": "2f7592948dd7ec57d9b7e484b08f89ad68a42ed5b54b4f39f3cfbcb7cc1274f3",
+      "format": "SVG",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/showers.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/showers.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/showers.png",
+      "title": "4.3.1 天气图标体系 · 早安卡 · 阵雨",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 22194,
+      "sha256": "e32441cb852a66f0f2fe89807aa5fb0952d821952d620af1ed2a737c52b12a09",
+      "format": "PNG",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/rain.svg",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/rain.svg",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/rain.svg",
+      "title": "4.3.1 天气图标体系 · 首页 · 雨",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 411,
+      "sha256": "b8dc852608ebcf6f8c3a736bb5b81220e44f1cc45b4058f683fd0b9ac70b663c",
+      "format": "SVG",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/rain.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/rain.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/rain.png",
+      "title": "4.3.1 天气图标体系 · 早安卡 · 雨",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 23435,
+      "sha256": "f55991ee4fe55a4009523976572825bb0a1fcaad67014da1fd88f868ab2372fe",
+      "format": "PNG",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/snow.svg",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/snow.svg",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/snow.svg",
+      "title": "4.3.1 天气图标体系 · 首页 · 雪",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 1006,
+      "sha256": "f754fb6da14cfbd8cdb85ba51199b9f68cd0a6457ca6143f1a3c1aa9e3e27772",
+      "format": "SVG",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/snow.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/snow.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/snow.png",
+      "title": "4.3.1 天气图标体系 · 早安卡 · 雪",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 23749,
+      "sha256": "720e03713a6301c7959c9a182bf0c5fa70c683e6be6290cd69b822a323077df5",
+      "format": "PNG",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/thunderstorm.svg",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/thunderstorm.svg",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/thunderstorm.svg",
+      "title": "4.3.1 天气图标体系 · 首页 · 雷雨",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 474,
+      "sha256": "4b780b3136b675ebd5168e73be8246c67003574ebf33e93b494192d5a8d6ced4",
+      "format": "SVG",
+      "width": 12,
+      "height": 12
+    },
+    {
+      "src": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/thunderstorm.png",
+      "source": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/thunderstorm.png",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/thunderstorm.png",
+      "title": "4.3.1 天气图标体系 · 早安卡 · 雷雨",
+      "category": "品牌",
+      "group": "UI设计系统",
+      "use": "4.3.1 天气图标体系",
+      "line": "",
+      "status": "定稿",
+      "bytes": 24030,
+      "sha256": "a02bd213881e27bdbf5f657672f2006a500cfa5f5382eff957ee1aa485e8e267",
+      "format": "PNG",
+      "width": 144,
+      "height": 144
+    },
+    {
       "src": "品牌/UI设计系统/4.4_交互状态与反馈/啾啾岛_4.4交互状态与反馈_三处调整前后对比.png",
       "source": "品牌/UI设计系统/4.4_交互状态与反馈/啾啾岛_4.4交互状态与反馈_三处调整前后对比.png",
       "master": "品牌/UI设计系统/4.4_交互状态与反馈/啾啾岛_4.4交互状态与反馈_三处调整前后对比.png",
@@ -21049,8 +21409,8 @@
       "use": "章节索引",
       "line": "",
       "status": "定稿",
-      "bytes": 6950,
-      "sha256": "635123445bec17ce68c065ddc7e2cd4995c3bbbe65edeb1ffc1e6ba188a7312c",
+      "bytes": 7675,
+      "sha256": "a575c42703cb3e2a7174187e4219cdefac0c13b9d8cbdf71f6ac4f9db6bc6e33",
       "format": "MD"
     },
     {
@@ -21063,8 +21423,8 @@
       "use": "开发规范",
       "line": "",
       "status": "定稿",
-      "bytes": 14167,
-      "sha256": "ba78a16350842e9f312c532b2594bb11f58e7d4716da6ab6b3b9e147385b002e",
+      "bytes": 17008,
+      "sha256": "8f00de6f4f489e3de1906ed226eb726757fe6cdc5aeca0447d5e529ba317fdce",
       "format": "MD"
     }
   ],
@@ -29317,8 +29677,8 @@
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2379709,
-      "sha256": "c53b69e07be98b4b60657edb59636e55ef1c9a5d00f33e1991092ad258163a49",
+      "bytes": 2393993,
+      "sha256": "05ce4cf3a16a60ed9a0d3b9d6d438d65bef85571353b5552204620781ae7afd8",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -36663,8 +37023,8 @@
       "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
     },
     "品牌/README.md": {
-      "bytes": 15279,
-      "sha256": "9552bafd40ad5a980e9bc8090c16369a0c55f00ac8c0913390c9a32fd5332431",
+      "bytes": 16561,
+      "sha256": "ec972143753c2dbb958f9af84997e239e16f40d8c092cd1254f0f0fc41d12f30",
       "format": "MD"
     },
     "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
@@ -43877,16 +44237,207 @@
       "master": "品牌/UI设计系统/4.6_页面验收/06_末轮/啾啾岛_铜板账房_末轮调整前后对比.png"
     },
     "品牌/UI设计系统/README.md": {
-      "bytes": 6950,
-      "sha256": "635123445bec17ce68c065ddc7e2cd4995c3bbbe65edeb1ffc1e6ba188a7312c",
+      "bytes": 7675,
+      "sha256": "a575c42703cb3e2a7174187e4219cdefac0c13b9d8cbdf71f6ac4f9db6bc6e33",
       "format": "MD",
       "master": "品牌/UI设计系统/README.md"
     },
     "品牌/UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md": {
-      "bytes": 14167,
-      "sha256": "ba78a16350842e9f312c532b2594bb11f58e7d4716da6ab6b3b9e147385b002e",
+      "bytes": 17008,
+      "sha256": "8f00de6f4f489e3de1906ed226eb726757fe6cdc5aeca0447d5e529ba317fdce",
       "format": "MD",
       "master": "品牌/UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/Jotbird-4.3.1.zip": {
+      "bytes": 3101663,
+      "sha256": "cd86db245361992211042b86785fd83f194bf937ec7a41b0665d8c0a37aaa5d5",
+      "format": "ZIP",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/Jotbird-4.3.1.zip"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/README.md": {
+      "bytes": 7899,
+      "sha256": "855bbcf6f4f5e39b0310ceee1e3b9c5d52b05ba419ca61fe717e8bc973b44db2",
+      "format": "MD",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/README.md"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/few-clouds.png": {
+      "bytes": 24040,
+      "sha256": "f0833b7794607edd8560fc8e103782e441a9a66bd5cfaf9b2a5745715cd9fcf0",
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/few-clouds.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/fog.png": {
+      "bytes": 21328,
+      "sha256": "c9ff7253bcfec007f324f2d114d1436ffb7739dd90eeb23c93f95fcb112c4f64",
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/fog.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/overcast.png": {
+      "bytes": 19881,
+      "sha256": "0506b70bf71f3075e7136a5a221630ee8b8af57ec35df29569455bdd44a18550",
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/overcast.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/partly-cloudy.png": {
+      "bytes": 25350,
+      "sha256": "50d6f3596a3ae11adcdb80a72e5fd1101cebccc46b520ab923b9349b20f8074f",
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/partly-cloudy.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/rain.png": {
+      "bytes": 23435,
+      "sha256": "f55991ee4fe55a4009523976572825bb0a1fcaad67014da1fd88f868ab2372fe",
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/rain.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/showers.png": {
+      "bytes": 22194,
+      "sha256": "e32441cb852a66f0f2fe89807aa5fb0952d821952d620af1ed2a737c52b12a09",
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/showers.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/snow.png": {
+      "bytes": 23749,
+      "sha256": "720e03713a6301c7959c9a182bf0c5fa70c683e6be6290cd69b822a323077df5",
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/snow.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/sunny.png": {
+      "bytes": 20362,
+      "sha256": "b05d2e660b05df5c26fa9abadefa610a24e8aa41dc4b0a6a75cfaa9aad005f25",
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/sunny.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/thunderstorm.png": {
+      "bytes": 24030,
+      "sha256": "a02bd213881e27bdbf5f657672f2006a500cfa5f5382eff957ee1aa485e8e267",
+      "format": "PNG",
+      "width": 144,
+      "height": 144,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/thunderstorm.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/few-clouds.svg": {
+      "bytes": 673,
+      "sha256": "5abdf17a3bb9d86a978b29c0d57b832ffb3c9d133069a484c1093f819533190d",
+      "format": "SVG",
+      "width": 12,
+      "height": 12,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/few-clouds.svg"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/fog.svg": {
+      "bytes": 442,
+      "sha256": "09e0d689d2b18520ddcc27f1477e32eeb837bbc4691dbd75203c1f0030eb8847",
+      "format": "SVG",
+      "width": 12,
+      "height": 12,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/fog.svg"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/overcast.svg": {
+      "bytes": 571,
+      "sha256": "e3951a717c04f825ca66032adbf1af8b6de0421e7db56c23060b2d6124e0daf5",
+      "format": "SVG",
+      "width": 12,
+      "height": 12,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/overcast.svg"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/partly-cloudy.svg": {
+      "bytes": 676,
+      "sha256": "334ee30bfd713b018eceb3629677b55e945624c4399811fd796a39dc09e58aa0",
+      "format": "SVG",
+      "width": 12,
+      "height": 12,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/partly-cloudy.svg"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/rain.svg": {
+      "bytes": 411,
+      "sha256": "b8dc852608ebcf6f8c3a736bb5b81220e44f1cc45b4058f683fd0b9ac70b663c",
+      "format": "SVG",
+      "width": 12,
+      "height": 12,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/rain.svg"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/showers.svg": {
+      "bytes": 776,
+      "sha256": "2f7592948dd7ec57d9b7e484b08f89ad68a42ed5b54b4f39f3cfbcb7cc1274f3",
+      "format": "SVG",
+      "width": 12,
+      "height": 12,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/showers.svg"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/snow.svg": {
+      "bytes": 1006,
+      "sha256": "f754fb6da14cfbd8cdb85ba51199b9f68cd0a6457ca6143f1a3c1aa9e3e27772",
+      "format": "SVG",
+      "width": 12,
+      "height": 12,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/snow.svg"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/sunny.svg": {
+      "bytes": 407,
+      "sha256": "acebf3c2748cb114fbb94d3c0b5b67190f7f4dc4585c223aa91834bf53b58d07",
+      "format": "SVG",
+      "width": 12,
+      "height": 12,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/sunny.svg"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/thunderstorm.svg": {
+      "bytes": 474,
+      "sha256": "4b780b3136b675ebd5168e73be8246c67003574ebf33e93b494192d5a8d6ced4",
+      "format": "SVG",
+      "width": 12,
+      "height": 12,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/thunderstorm.svg"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/icons.csv": {
+      "bytes": 1764,
+      "sha256": "f64f5dbc3d4609059bfa0d76442e10d3d6f9a1816e504064c43f401980bee8f8",
+      "format": "CSV"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/index.html": {
+      "bytes": 2557005,
+      "sha256": "442b7a0b8da4553d49989f407fe61fe5c0aa202e9cc90bf71ab306990fa96ef5",
+      "format": "HTML",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/index.html"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/overview.png": {
+      "bytes": 1082090,
+      "sha256": "f340a796a004b1f34aaaabfecf71e8c92f6c84a45155e2aff8b1fc2388a856a4",
+      "format": "PNG",
+      "width": 1888,
+      "height": 2640,
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/overview.png"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/pages.csv": {
+      "bytes": 25521,
+      "sha256": "9811f3c66f2b04d7355452148396e21e5b076e9411bebc454b3f955caeafe1d3",
+      "format": "CSV"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.csv": {
+      "bytes": 976297,
+      "sha256": "8c9a5d9849533b4e3a0377e8597eae133fd22812acbffbcaee3027357a735e14",
+      "format": "CSV"
+    },
+    "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.json": {
+      "bytes": 3100,
+      "sha256": "7cb71d518f811766028c73c8d13586256224bb39954ef5fbf2022bacf2fbe210",
+      "format": "JSON",
+      "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.json"
     }
   },
   "screenSignature": "39be9049e558fa33392eed1bceb83f57ee30d9583d2aea0350c24634b3850557",
@@ -46823,6 +47374,40 @@
         ]
       },
       {
+        "name": "4.3.1 天气图标体系",
+        "scope": "首页默认显示农历。日期旁的天气图标随阅读字号分为 12、14 px 两档，早安卡固定 36 px。雨用单颗雨滴，雪用六角雪花。",
+        "files": [
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/Jotbird-4.3.1.zip",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/README.md",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/few-clouds.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/fog.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/overcast.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/partly-cloudy.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/rain.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/showers.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/snow.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/sunny.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/thunderstorm.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/few-clouds.svg",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/fog.svg",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/overcast.svg",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/partly-cloudy.svg",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/rain.svg",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/showers.svg",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/snow.svg",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/sunny.svg",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/thunderstorm.svg",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/icons.csv",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/index.html",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/overview.png",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/pages.csv",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.csv",
+          "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.json"
+        ],
+        "anchor": "#brand-weather",
+        "confirmed": "2027-01-01"
+      },
+      {
         "name": "4.4 交互状态与反馈",
         "scope": "核对首次引导顺序、示例带入、录音取消、保存与重试。小仓支持配置照片大小。首次记账和收纳的卡片布局以 4.6 卡片排版为准。",
         "files": [
@@ -46896,6 +47481,7 @@
           "品牌/UI设计系统/4.6_页面验收/06_末轮/啾啾岛_橡果小仓_末轮调整前后对比.png"
         ]
       }
-    ]
+    ],
+    "updated": "2027-01-01"
   }
 }

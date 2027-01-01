@@ -171,6 +171,27 @@
 #brand-bay .yb-orig p{color:var(--yb-muted);font-size:13px}
 #brand-bay .yb-orig [role=status]:empty{display:none}
 </style><style>
+#brand-weather{scroll-margin-top:80px;background:#fffefa;border:1px solid var(--line);border-radius:14px;margin:0 0 22px;overflow:hidden;font-size:14px;line-height:1.65}
+#brand-weather .wx-intro{background:#f7f0e2;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+#brand-weather h2{color:#304631;margin:0 0 5px;font-size:20px;line-height:1.5}
+#brand-weather p{color:#705a47;margin:0}
+#brand-weather a{font-weight:550;display:inline-flex;align-items:center;justify-content:center;min-height:44px;text-underline-offset:4px;color:#275648}
+#brand-weather .wx-nav{display:flex;align-items:center;flex-wrap:wrap;gap:0 18px}
+#brand-weather .wx-zip{padding:8px 18px;border-radius:24px;color:white;background:#526b43;text-decoration:none}
+#brand-weather .wx-zip:hover{background:#354e2a}
+#brand-weather .wx-grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;padding:16px 18px 0}
+#brand-weather figure{margin:0;min-width:0;border-radius:12px;background:#faf7ef;border:1px solid #ebe3d4;padding:10px 0 2px;text-align:center}
+#brand-weather figcaption{font-size:15px;font-weight:600;color:#493a30}
+#brand-weather .wx-pair{display:flex;justify-content:center;align-items:center;flex-wrap:wrap}
+#brand-weather .wx-pair a{flex:1 1 44px;min-width:0;flex-direction:column;gap:4px;font-size:12px;padding:4px 0}
+#brand-weather .wx-pair span{display:grid;place-items:center;height:44px}
+#brand-weather .wx-pair img{display:block;max-width:100%;object-fit:contain}
+#brand-weather .wx-end{display:flex;gap:0 18px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:8px 20px 12px}
+@container wx (max-width:1000px){#brand-weather .wx-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#brand-weather>.unit{container:wx / inline-size}
+@media(max-width:1250px){#brand-weather .wx-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#brand-weather .wx-intro{padding:14px}#brand-weather .wx-grid{padding:10px 8px 0;gap:6px}#brand-weather .wx-end{padding:10px 12px}#brand-weather .wx-nav{gap:0 12px}}
+@media(max-width:385px){#brand-weather .wx-pair a{flex-basis:100%}#brand-weather .wx-pair span{height:36px}}
 #brand-ui-final{background:#fffefa;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:22px;font-size:14px;line-height:1.65}
 #brand-ui-final .u4-intro{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;background:#f7f0e2;padding:18px 20px}
 #brand-ui-final h2{font-size:20px;line-height:1.5;margin:0 0 5px;color:#304631}
@@ -5929,12 +5950,12 @@ for(const link of tabs)link.addEventListener('click',e=>{
 </div>
 </div>
 <div id="brand-ui" data-brand-panel="UI设计系统" aria-labelledby="brand-ui-title" hidden>
-<header class="brand-heading"><h1 id="brand-ui-title"><span>品牌</span>UI设计系统</h1><nav class="bm-jump" aria-label="UI设计系统页内目录"><a href="#brand-ui-final">第四章定稿</a><a href="#atlas">UI 图谱</a><a href="#themes">界面主题</a><a href="#theme-palette">界面配色</a></nav></header>
+<header class="brand-heading"><h1 id="brand-ui-title"><span>品牌</span>UI设计系统</h1><nav class="bm-jump" aria-label="UI设计系统页内目录"><a href="#brand-ui-final">第四章定稿</a><a href="#brand-weather">4.3.1 天气图标</a><a href="#atlas">UI 图谱</a><a href="#themes">界面主题</a><a href="#theme-palette">界面配色</a></nav></header>
 <section id="brand-ui-final" class="section" aria-labelledby="u4-title">
-<div class="unit" data-search="第四章 4.6 开发前必读 定稿 UI 验收 Codex 手帐 记账 收纳 图标 录音 动效 触感">
-<div class="u4-intro"><div><h2 id="u4-title">第四章 · UI 设计定稿</h2><p>2026 年 12 月 31 日确认。开发先读 4.6，按专项核对右版。</p></div>
-<div class="u4-cta"><a href="https://github.com/ashlandkrug878-wq/jiujiu/blob/main/品牌/UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md">Codex 开发前必读</a><a href="品牌/UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md" download>下载 MD</a><a href="https://github.com/ashlandkrug878-wq/jiujiu/blob/main/品牌/UI设计系统/README.md">定稿目录</a></div></div>
-<details><summary>4.6　在线阅读开发规范与验收清单</summary><div class="u4-guide"><p><strong>第四章 · UI 设计系统｜设计定稿 · 2026-12-31</strong>　4.1–4.6 已确认，适用于新增或修改界面。实现进度以目标分支为准，真机验收与发布状态单独记录。</p>
+<div class="unit" data-search="第四章 4.3.1 天气 图标 农历 4.6 开发前必读 定稿 UI 验收 Codex 手帐 记账 收纳 图标 录音 动效 触感">
+<div class="u4-intro"><div><h2 id="u4-title">第四章 · UI 设计定稿</h2><p>2026 年 12 月 31 日确认，2027 年 1 月 1 日增补 4.3.1。开发先读 4.6。</p></div>
+<div class="u4-cta"><a href="https://github.com/ashlandkrug878-wq/jiujiu/blob/main/品牌/UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md">Codex 开发前必读</a><a href="品牌/UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md" download>下载 MD</a><a href="https://github.com/ashlandkrug878-wq/jiujiu/blob/main/品牌/UI设计系统/README.md">定稿目录</a><a href="#brand-weather">天气图标</a></div></div>
+<details><summary>4.6　在线阅读开发规范与验收清单</summary><div class="u4-guide"><p><strong>第四章 · UI 设计系统｜设计定稿 · 2026-12-31｜2027-01-01 增补 4.3.1</strong>　4.1–4.6 已确认，适用于新增或修改界面。实现进度以目标分支为准，真机验收与发布状态单独记录。</p>
 <p><strong>开工前</strong>按 <code>AGENTS.md</code> 读项目总览、产品原则、当前状态和相关模块文档。先找同类页面，核对本次需求、确认稿与代码。复现现状看目标分支，落实设计看最新确认稿。发现冲突先说明差异，只改本次范围。</p>
 <h3>1　按用途引用设计参数</h3>
 <p>以下路径相对 <code>zidan/src/</code>。查 <code>styles/app.css</code>、<code>styles/themes.css</code> 和 <code>ui/reading.js</code>。组件引用变量，勿写死色值。下表按 3.41 候选版 <code>40d7479a</code> 核对，3.11 色表仅供历史对照。</p>
@@ -6112,15 +6133,65 @@ for(const link of tabs)link.addEventListener('click',e=>{
 <td>常用线性图标用 20 px 框、1.5 px 线宽，行首符号 16 px。海岛森林下，普通操作用暖棕，信箱和新增用苔绿。「已推迟」用时钟加箭头，「已转交」用右箭头。</td>
 </tr>
 <tr class="even">
+<td>4.3.1 天气</td>
+<td>使用 4.3.1 专用图形。日期旁用 12 或 14 px 的 SVG，早安卡用 36 px 的透明 PNG。日期旁只配当日最高温，点天气签打开问候卡。</td>
+</tr>
+<tr class="odd">
 <td>4.4 状态</td>
 <td>首次引导依次展示说明、示例和添加入口。录音用苔绿，滑入取消区时声波与取消区一起变砖红，松手才取消。失败时保留内容，笔记显示「未保存」和「重试」，手帐可重新发送。成功提示用深绿。</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>4.5 动效</td>
 <td>侧栏与遮罩同步，记录菜单与加号同步，开合均为 0.20 秒。专注开花保留 0.56 秒。喝水可撤回 4 秒，信箱一键全读可撤销 5 秒。</td>
 </tr>
 </tbody>
 </table>
+<h4 id="431-天气图标与日期栏">4.3.1 天气图标与日期栏</h4>
+<p><a href="https://github.com/ashlandkrug878-wq/jiujiu/blob/main/品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/README.md">定稿与分图</a> · <a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.json">天气代码</a> · <a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/overview.png">四档对照</a> · <a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/">交互预览</a> · <a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/Jotbird-4.3.1.zip">下载素材</a></p>
+<p>首页使用 home 目录的九枚 SVG，早安卡取 card 目录同名的 144 × 144 透明 PNG。直接按 weather.json 映射。首页雨天用单颗雨滴，雪天用六角雪花，禁用汉字和系统表情代替天气。以下单位均为 CSS px。</p>
+<table>
+<thead>
+<tr class="header">
+<th>阅读字号</th>
+<th>首页图标 / 签高</th>
+<th>温度 / 农历</th>
+<th>早安卡图框</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>16</td>
+<td>12 / 18</td>
+<td>11 / 12</td>
+<td>36</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>12 / 19</td>
+<td>12 / 13</td>
+<td>36</td>
+</tr>
+<tr class="odd">
+<td>20</td>
+<td>14 / 20</td>
+<td>13 / 14</td>
+<td>36</td>
+</tr>
+<tr class="even">
+<td>22</td>
+<td>14 / 21</td>
+<td>14 / 15</td>
+<td>36</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>日期与天气签</strong>　屏宽 ≤ 385 用 15，超过 385 用 17。图标与最高温间距 3，整组居中。两侧各留两个 44 宽的按钮位，外边距在屏宽小于 375 时为 4，其余为 8。各操作区至少 44 × 44，彼此独立。</li>
+<li><strong>农历与换行</strong>　默认显示农历，节日按需追加。关闭农历后日期与天气签仍居中，早安卡保留农历。先按实际字宽收紧分隔点两侧留白，仍放不下时将星期整组移到副行，日期与天气签相邻。隐藏农历时也可单独保留星期副行。清除多余分隔点。</li>
+<li><strong>标题栏</strong>　常规高 66，副行过长时单独占满一行，栏高增至 72，另计安全区。按同一天的完整内容预留高度，切换农历时下方建筑行位置保持稳定。</li>
+<li><strong>早安卡</strong>　图框等比居中。屏宽 ≤ 360 时天气行可用宽度为屏宽减 48，否则减 64。360 和 361 对应 312 和 297。空间不足时温度区间连同负号与度数整体换行，对齐天气文字起点。提示和昨日比较可各占一行，卡片高度随内容增加。</li>
+<li><strong>缺失状态</strong>　天气签用占位线。卡内隐藏天气图、温度和昨日比较，未设城市时保留设置入口。代码 0 仅对应晴，未知值不得映射为晴。</li>
+</ul>
 <h4>卡片排版（第二轮已确认）</h4>
 <p>四处均采用对比图右版，<strong>圆角和阴影沿用原组件</strong>。下列尺寸按 390 × 844 px、标准字号核对。小屏或大字号按可用空间重排，勿为凑行数或同屏数量缩字、挤图或截断原文。</p>
 <table>
@@ -6193,6 +6264,7 @@ for(const link of tabs)link.addEventListener('click',e=>{
 </ul>
 <h3>3　交付前按本次改动自查</h3>
 <ul class="task-list">
+<li><label><input type="checkbox" /><strong>天气图标与日期栏</strong>　检查农历开关、双位月日、长节日、负温、长城市名、未设城市与天气缺失。复核 360／361、385／386 px 两侧及 320、375、390、430、440 px，切换四档字号和两套主题。检查翻页与天气签点击范围、星期换行、温度完整性和建筑行位置。</label></li>
 <li><label><input type="checkbox" /><strong>联合检查</strong>　用同屏宽、同字号、同内容的前后截图，依次核对分组、间距、对齐和换行。换行后再量可见边缘间的总留白，检查有无重复留白或误缩文字、图标、插画。</label></li>
 <li><label><input type="checkbox" /><strong>胶囊与图标</strong>　先在原尺寸看整组是否平衡，再放大核对箭头、文字和容器中线。切换字号后复查留白、换行与点击范围。</label></li>
 <li><label><input type="checkbox" /><strong>长内容复查</strong>　手帐用长待办、含空行的日常和「时间未定」检查续行、时间线及图文间距。核对复制原文及「书影」「书房」的跳转。</label></li>
@@ -6207,6 +6279,7 @@ for(const link of tabs)link.addEventListener('click',e=>{
 <details><summary>4.1–4.5　页面、组件、图标与交互</summary><div class="u4-line"><strong>4.1 今日手帐</strong><div><p>采用 C 版纸面待办和轻量入口。「添加待办」「接着记」用 14 px 常规字。来源简称、时间线与小屏输入看 4.6。</p><div class="u4-links"><a href="品牌/UI设计系统/4.1_今日手帐/啾啾岛_4.1今日手帐_C版_确认稿.png">C 版确认图</a></div></div></div>
 <div class="u4-line"><strong>4.2 通用组件</strong><div><p>采用右栏。核对「回今日」、选中状态和操作色，保留原有点击范围。</p><div class="u4-links"><a href="品牌/UI设计系统/4.2_通用组件/啾啾岛_4.2通用组件_三处调整前后对比.png">三处对比</a></div></div></div>
 <div class="u4-line"><strong>4.3 图标体系</strong><div><p>采用右栏。核对线性图标、任务状态和应用图标。网页标签的小尺寸图标按背景明暗区分。</p><div class="u4-links"><a href="品牌/UI设计系统/4.3_图标体系/啾啾岛_4.3图标体系_三处调整前后对比.png">三处对比</a></div></div></div>
+<div class="u4-line"><strong>4.3.1 天气图标体系</strong><div><p>首页默认显示农历。日期旁的天气图标随阅读字号分为 12、14 px 两档，早安卡固定 36 px。雨用单颗雨滴，雪用六角雪花。</p><div class="u4-links"><a href="#brand-weather">查看与下载</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/">多屏预览</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/overview.png">字号对照</a></div></div></div>
 <div class="u4-line"><strong>4.4 交互状态与反馈</strong><div><p>核对首次引导顺序、示例带入、录音取消、保存与重试。小仓支持配置照片大小。首次记账和收纳的卡片布局以 4.6 卡片排版为准。</p><div class="u4-links"><a href="品牌/UI设计系统/4.4_交互状态与反馈/啾啾岛_4.4交互状态与反馈_确认稿.pdf">状态说明 PDF</a><a href="品牌/UI设计系统/4.4_交互状态与反馈/啾啾岛_4.4交互状态与反馈_三处调整前后对比.png">三处对比</a></div></div></div>
 <div class="u4-line"><strong>4.5 动效、声音与触感</strong><div><p>按右侧演示核对节奏与减动效。第 20 秒可听确认版提示音，静音、录音和轻振需真机验收。</p><div class="u4-links"><a href="品牌/UI设计系统/4.5_动效声音与触感/啾啾岛_4.5动效声音与触感_确认稿.pdf">动效说明 PDF</a><a href="品牌/UI设计系统/4.5_动效声音与触感/啾啾岛_4.5动效声音与触感_三处调整前后对比.mp4">对比视频 MP4</a></div></div></div></details>
 <details><summary>4.6　间距、换行、对齐、卡片与末轮对比图</summary><div class="u4-line"><strong>间距</strong><div><p>按右栏核对可见边缘间的总留白，勿叠加容器间隙。</p><div class="u4-links"><a href="品牌/UI设计系统/4.6_页面验收/01_间距/啾啾岛_三页局部_间距对比.png">三页局部</a><a href="品牌/UI设计系统/4.6_页面验收/01_间距/啾啾岛_今日手帐_间距对比.png">今日手帐</a><a href="品牌/UI设计系统/4.6_页面验收/01_间距/啾啾岛_铜板账房_间距对比.png">铜板账房</a><a href="品牌/UI设计系统/4.6_页面验收/01_间距/啾啾岛_橡果小仓_间距对比.png">橡果小仓</a></div></div></div>
@@ -6215,6 +6288,23 @@ for(const link of tabs)link.addEventListener('click',e=>{
 <div class="u4-line"><strong>第一轮 · 胶囊与图标</strong><div><p>第一轮 A–E 仅处理视觉对齐。已经对齐的组件勿重复偏移。月份点击范围另见末轮 E。</p><div class="u4-links"><a href="品牌/UI设计系统/4.6_页面验收/04_胶囊与图标/啾啾岛_三页局部_胶囊与图标对齐对比.png">三页局部</a><a href="品牌/UI设计系统/4.6_页面验收/04_胶囊与图标/啾啾岛_今日手帐_胶囊与图标对齐对比.png">今日手帐</a><a href="品牌/UI设计系统/4.6_页面验收/04_胶囊与图标/啾啾岛_铜板账房_胶囊与图标对齐对比.png">铜板账房</a><a href="品牌/UI设计系统/4.6_页面验收/04_胶囊与图标/啾啾岛_橡果小仓_胶囊与图标对齐对比.png">橡果小仓</a></div></div></div>
 <div class="u4-line"><strong>第二轮 · 卡片排版</strong><div><p>小仓图册用 B 版，首次收纳也用上图下文。位置只显示一行摘要。首次记账「示例」在右上角。书房保留插画和「继续写」。圆角与阴影沿用原样。</p><div class="u4-links"><a href="品牌/UI设计系统/4.6_页面验收/05_卡片排版/啾啾岛_橡果小仓_照片横排与上下排版对比.png">小仓图册 B 版</a><a href="品牌/UI设计系统/4.6_页面验收/05_卡片排版/啾啾岛_橡果小仓_首次收纳大图对比.png">首次收纳</a><a href="品牌/UI设计系统/4.6_页面验收/05_卡片排版/啾啾岛_铜板账房与林间书房_卡片排版前后对比.png">账房与书房</a></div></div></div>
 <div class="u4-line"><strong>末轮 · 小屏、大字号与操作</strong><div><p>A、D 看输入与空白复盘。B、E 看固定数字键盘、记下按钮、切月和金额。C、F 只看翻页件数与物品名超长提示。小仓照片仍以上一组为准。</p><div class="u4-links"><a href="品牌/UI设计系统/4.6_页面验收/06_末轮/啾啾岛_今日手帐_末轮调整前后对比.png">今日手帐 A、D</a><a href="品牌/UI设计系统/4.6_页面验收/06_末轮/啾啾岛_铜板账房_末轮调整前后对比.png">铜板账房 B、E</a><a href="品牌/UI设计系统/4.6_页面验收/06_末轮/啾啾岛_橡果小仓_末轮调整前后对比.png">橡果小仓 C、F</a></div></div></div></details>
+</div></section>
+<section id="brand-weather" class="section" aria-labelledby="wx431-title">
+<div class="unit" data-search="品牌 第四章 UI 设计系统 4.3 4.3.1 天气图标体系 定稿 首页 日期 最高温 农历 节日 早安卡 问候卡 温度 字号 SVG PNG 天气代码 雨滴 雪花 晴 少云 多云 阴 雾 阵雨 雨 雪 雷雨">
+<div class="wx-intro"><div><h2 id="wx431-title">4.3.1　天气图标体系</h2><p>2027 年 1 月 1 日定稿　·　首页标准、舒适用 12 px，大、特大用 14 px。早安卡统一用 36 px。</p></div>
+<div class="wx-nav"><a class="wx-zip" href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/Jotbird-4.3.1.zip" download>下载全套素材</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/">多屏交互预览</a><a href="https://github.com/ashlandkrug878-wq/jiujiu/blob/main/品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/README.md">定稿规范</a></div></div>
+<div class="wx-grid">
+<figure><figcaption>晴</figcaption><div class="wx-pair"><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/sunny.svg" download aria-label="下载首页 · 晴 SVG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/sunny.svg" width="14" height="14" loading="lazy" alt="首页 · 晴"></span>SVG</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/sunny.png" download aria-label="下载早安卡 · 晴 PNG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/sunny.png" width="36" height="36" loading="lazy" alt="早安卡 · 晴"></span>PNG</a></div></figure>
+<figure><figcaption>少云</figcaption><div class="wx-pair"><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/few-clouds.svg" download aria-label="下载首页 · 少云 SVG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/few-clouds.svg" width="14" height="14" loading="lazy" alt="首页 · 少云"></span>SVG</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/few-clouds.png" download aria-label="下载早安卡 · 少云 PNG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/few-clouds.png" width="36" height="36" loading="lazy" alt="早安卡 · 少云"></span>PNG</a></div></figure>
+<figure><figcaption>多云</figcaption><div class="wx-pair"><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/partly-cloudy.svg" download aria-label="下载首页 · 多云 SVG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/partly-cloudy.svg" width="14" height="14" loading="lazy" alt="首页 · 多云"></span>SVG</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/partly-cloudy.png" download aria-label="下载早安卡 · 多云 PNG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/partly-cloudy.png" width="36" height="36" loading="lazy" alt="早安卡 · 多云"></span>PNG</a></div></figure>
+<figure><figcaption>阴</figcaption><div class="wx-pair"><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/overcast.svg" download aria-label="下载首页 · 阴 SVG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/overcast.svg" width="14" height="14" loading="lazy" alt="首页 · 阴"></span>SVG</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/overcast.png" download aria-label="下载早安卡 · 阴 PNG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/overcast.png" width="36" height="36" loading="lazy" alt="早安卡 · 阴"></span>PNG</a></div></figure>
+<figure><figcaption>雾</figcaption><div class="wx-pair"><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/fog.svg" download aria-label="下载首页 · 雾 SVG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/fog.svg" width="14" height="14" loading="lazy" alt="首页 · 雾"></span>SVG</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/fog.png" download aria-label="下载早安卡 · 雾 PNG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/fog.png" width="36" height="36" loading="lazy" alt="早安卡 · 雾"></span>PNG</a></div></figure>
+<figure><figcaption>阵雨</figcaption><div class="wx-pair"><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/showers.svg" download aria-label="下载首页 · 阵雨 SVG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/showers.svg" width="14" height="14" loading="lazy" alt="首页 · 阵雨"></span>SVG</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/showers.png" download aria-label="下载早安卡 · 阵雨 PNG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/showers.png" width="36" height="36" loading="lazy" alt="早安卡 · 阵雨"></span>PNG</a></div></figure>
+<figure><figcaption>雨</figcaption><div class="wx-pair"><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/rain.svg" download aria-label="下载首页 · 雨 SVG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/rain.svg" width="14" height="14" loading="lazy" alt="首页 · 雨"></span>SVG</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/rain.png" download aria-label="下载早安卡 · 雨 PNG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/rain.png" width="36" height="36" loading="lazy" alt="早安卡 · 雨"></span>PNG</a></div></figure>
+<figure><figcaption>雪</figcaption><div class="wx-pair"><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/snow.svg" download aria-label="下载首页 · 雪 SVG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/snow.svg" width="14" height="14" loading="lazy" alt="首页 · 雪"></span>SVG</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/snow.png" download aria-label="下载早安卡 · 雪 PNG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/snow.png" width="36" height="36" loading="lazy" alt="早安卡 · 雪"></span>PNG</a></div></figure>
+<figure><figcaption>雷雨</figcaption><div class="wx-pair"><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/thunderstorm.svg" download aria-label="下载首页 · 雷雨 SVG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/home/thunderstorm.svg" width="14" height="14" loading="lazy" alt="首页 · 雷雨"></span>SVG</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/thunderstorm.png" download aria-label="下载早安卡 · 雷雨 PNG"><span><img src="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/card/thunderstorm.png" width="36" height="36" loading="lazy" alt="早安卡 · 雷雨"></span>PNG</a></div></figure>
+</div>
+<div class="wx-end"><p>点图下载单枚。首页 SVG 按 14 px 展示，早安卡使用透明 PNG（原图 144 × 144 px）。</p><div class="wx-nav" data-style-gallery><a class="picture" data-light data-style-title="4.3.1 跨屏与四档字号对照" href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/overview.png">放大字号对照</a><a href="品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.json" download>天气代码与尺寸</a><a href="#brand-ui-final">返回第四章</a></div></div>
 </div></section>
 <div class="bm-tiles"><a class="unit bm-tile" href="#atlas" data-search="全站 UI 图谱 切换 390 和 440 像素视口，对照两种主题和页面状态。"><div class="bm-picture screen"><img loading="lazy" src="board/ui340/home-bfffbfa6457c2e.webp" alt=""></div><div class="bm-caption"><strong>全站 UI 图谱</strong><p>切换 390 和 440 像素视口，对照两种主题和页面状态。</p></div></a>
 <a class="unit bm-tile" href="#theme-overview" data-search="海岛森林与咩咩迎春 在预览中切换小街的五段天色。"><div class="bm-picture "><img loading="lazy" src="board/live/ui/seaside-morning.webp" alt=""></div><div class="bm-caption"><strong>海岛森林与咩咩迎春</strong><p>在预览中切换小街的五段天色。</p></div></a>
