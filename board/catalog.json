@@ -21426,6 +21426,62 @@
       "bytes": 17020,
       "sha256": "ad00d8536d2489eb0760680b048e7148f1af226a1ad41665c8a596ba190b1f0d",
       "format": "MD"
+    },
+    {
+      "src": "品牌/初见信/README.md",
+      "source": "品牌/初见信/README.md",
+      "master": "品牌/初见信/README.md",
+      "title": "5.2 收到第一封信 · 初见信原文与寄出时机",
+      "category": "品牌",
+      "group": "品牌体验系统",
+      "use": "5.2 初见信",
+      "line": "",
+      "status": "定稿",
+      "bytes": 7865,
+      "sha256": "3ea1893804e163506f9c8a465fbbe44e4be6b57133cd3e537c1c6862d1b2b643",
+      "format": "MD"
+    },
+    {
+      "src": "品牌/初见信/index.html",
+      "source": "品牌/初见信/index.html",
+      "master": "品牌/初见信/index.html",
+      "title": "5.2 收到第一封信 · 12 封原信阅读页",
+      "category": "品牌",
+      "group": "品牌体验系统",
+      "use": "5.2 初见信",
+      "line": "",
+      "status": "定稿",
+      "bytes": 3391049,
+      "sha256": "36e1fce85f97037053490d069530eb4794ca46008e4b256cb11f8152b2ed5ee3",
+      "format": "HTML"
+    },
+    {
+      "src": "品牌/初见信/letters.json",
+      "source": "品牌/初见信/letters.json",
+      "master": "品牌/初见信/letters.json",
+      "title": "5.2 收到第一封信 · 初见信数据",
+      "category": "品牌",
+      "group": "品牌体验系统",
+      "use": "5.2 初见信",
+      "line": "",
+      "status": "定稿",
+      "bytes": 7350,
+      "sha256": "47c3d2af40a1a21e49b76264707b03234f39101ce1d6b6af0900d7a1e835b7f2",
+      "format": "JSON"
+    },
+    {
+      "src": "品牌/初见信/Jotbird-5.2.zip",
+      "source": "品牌/初见信/Jotbird-5.2.zip",
+      "master": "品牌/初见信/Jotbird-5.2.zip",
+      "title": "5.2 收到第一封信 · 初见信离线包",
+      "category": "品牌",
+      "group": "品牌体验系统",
+      "use": "5.2 初见信",
+      "line": "",
+      "status": "定稿",
+      "bytes": 2570503,
+      "sha256": "4ed40b5d96d3a59a9707e98e158046b814994631e6601ed0357d043474207cb5",
+      "format": "ZIP"
     }
   ],
   "screens": [
@@ -29677,8 +29733,8 @@
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2394041,
-      "sha256": "fa3cef855fb90f5d1dc1d19905004ac60b34e41426a8b1d917487a6b87ef4048",
+      "bytes": 2401157,
+      "sha256": "37193fef1b9172d32a3a3c21b5e678aec605a0e1a4b565c9531e7613b48198eb",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -37023,8 +37079,8 @@
       "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
     },
     "品牌/README.md": {
-      "bytes": 16561,
-      "sha256": "ec972143753c2dbb958f9af84997e239e16f40d8c092cd1254f0f0fc41d12f30",
+      "bytes": 17177,
+      "sha256": "eaf87a203e1bf03b8ab29b489a68383af66d136204b99dbc6fadcdef2c4f39f8",
       "format": "MD"
     },
     "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
@@ -44438,6 +44494,30 @@
       "sha256": "ef0fd1339ef5e009cd2dfb840ae98d63244f17736a5f133487f3b3e1584f5605",
       "format": "JSON",
       "master": "品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/weather.json"
+    },
+    "品牌/初见信/README.md": {
+      "master": "品牌/初见信/README.md",
+      "bytes": 7865,
+      "sha256": "3ea1893804e163506f9c8a465fbbe44e4be6b57133cd3e537c1c6862d1b2b643",
+      "format": "MD"
+    },
+    "品牌/初见信/index.html": {
+      "master": "品牌/初见信/index.html",
+      "bytes": 3391049,
+      "sha256": "36e1fce85f97037053490d069530eb4794ca46008e4b256cb11f8152b2ed5ee3",
+      "format": "HTML"
+    },
+    "品牌/初见信/letters.json": {
+      "master": "品牌/初见信/letters.json",
+      "bytes": 7350,
+      "sha256": "47c3d2af40a1a21e49b76264707b03234f39101ce1d6b6af0900d7a1e835b7f2",
+      "format": "JSON"
+    },
+    "品牌/初见信/Jotbird-5.2.zip": {
+      "master": "品牌/初见信/Jotbird-5.2.zip",
+      "bytes": 2570503,
+      "sha256": "4ed40b5d96d3a59a9707e98e158046b814994631e6601ed0357d043474207cb5",
+      "format": "ZIP"
     }
   },
   "screenSignature": "39be9049e558fa33392eed1bceb83f57ee30d9583d2aea0350c24634b3850557",
@@ -47483,5 +47563,103 @@
       }
     ],
     "updated": "2027-01-01"
+  },
+  "firstLetters": {
+    "chapter": "5.2 收到第一封信",
+    "anchor": "#brand-letters",
+    "status": "原版定稿",
+    "confirmed": "2027-01-01",
+    "files": [
+      "品牌/初见信/README.md",
+      "品牌/初见信/index.html",
+      "品牌/初见信/letters.json",
+      "品牌/初见信/Jotbird-5.2.zip"
+    ],
+    "entries": [
+      {
+        "key": "post",
+        "sender": "啾啾",
+        "title": "信风邮局的第一封信",
+        "reader": "品牌/初见信/index.html#post",
+        "image": "board/art/first-post-welcome.webp"
+      },
+      {
+        "key": "cycles",
+        "sender": "笃笃",
+        "title": "滴答钟楼的第一封信",
+        "reader": "品牌/初见信/index.html#cycles",
+        "image": "board/art/first-cycles-welcome.webp"
+      },
+      {
+        "key": "someday",
+        "sender": "阿兜",
+        "title": "守望灯塔的第一封信",
+        "reader": "品牌/初见信/index.html#someday",
+        "image": "board/art/first-someday-welcome.webp"
+      },
+      {
+        "key": "notes",
+        "sender": "墨墨",
+        "title": "林间书房的第一封信",
+        "reader": "品牌/初见信/index.html#notes",
+        "image": "board/art/first-notes-welcome.webp"
+      },
+      {
+        "key": "money",
+        "sender": "小铜板",
+        "title": "铜板账房的第一封信",
+        "reader": "品牌/初见信/index.html#money",
+        "image": "board/art/first-money-welcome.webp"
+      },
+      {
+        "key": "fun",
+        "sender": "小卡",
+        "title": "温泉旅舍的第一封信",
+        "reader": "品牌/初见信/index.html#fun",
+        "image": "board/art/first-fun-welcome.webp"
+      },
+      {
+        "key": "health",
+        "sender": "呦呦",
+        "title": "元气氧吧的第一封信",
+        "reader": "品牌/初见信/index.html#health",
+        "image": "board/art/first-health-welcome.webp"
+      },
+      {
+        "key": "movie",
+        "sender": "阿影",
+        "title": "晚风剧场的第一封信",
+        "reader": "品牌/初见信/index.html#movie",
+        "image": "board/art/first-movie-welcome.webp"
+      },
+      {
+        "key": "food",
+        "sender": "阿饱",
+        "title": "海边饭馆的第一封信",
+        "reader": "品牌/初见信/index.html#food",
+        "image": "board/art/first-food-welcome.webp"
+      },
+      {
+        "key": "abu",
+        "sender": "年年",
+        "title": "暖阳小院的第一封信",
+        "reader": "品牌/初见信/index.html#abu",
+        "image": "board/art/first-abu-welcome.webp"
+      },
+      {
+        "key": "vault",
+        "sender": "松松",
+        "title": "松林树洞的第一封信",
+        "reader": "品牌/初见信/index.html#vault",
+        "image": "board/art/first-vault-welcome.webp"
+      },
+      {
+        "key": "belongings",
+        "sender": "咔哒",
+        "title": "橡果小仓的第一封信",
+        "reader": "品牌/初见信/index.html#belongings",
+        "image": "board/art/first-belongings-welcome.webp"
+      }
+    ]
   }
 }

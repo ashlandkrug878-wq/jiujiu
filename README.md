@@ -6,6 +6,8 @@
 
 **第五章 品牌体验系统**　[5.1 上岛指引](https://ashlandkrug878-wq.github.io/jiujiu/#brand-onboarding) · [流程与设计说明](./品牌/上岛指引/README.md) · [实装素材](https://ashlandkrug878-wq.github.io/jiujiu/品牌/上岛指引/#materials) · [离线包](./品牌/上岛指引/Jotbird-5.1.zip)
 
+**5.2 收到第一封信**　[初见信原版定稿](./品牌/初见信/README.md) · [翻阅 12 封原信](https://ashlandkrug878-wq.github.io/jiujiu/品牌/初见信/) · [看板选信](https://ashlandkrug878-wq.github.io/jiujiu/#brand-letters) · [离线包](./品牌/初见信/Jotbird-5.2.zip)
+
 **第四章 UI 设计系统**　[Codex 开发前必读](./品牌/UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md) · [定稿目录和验收图](./品牌/UI设计系统/README.md) · [看板入口](https://ashlandkrug878-wq.github.io/jiujiu/#brand-ui-final)
 
 **4.3.1 天气图标体系**　[定稿规范](./品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/README.md) · [看板分图下载](https://ashlandkrug878-wq.github.io/jiujiu/#brand-weather) · [交互预览](https://ashlandkrug878-wq.github.io/jiujiu/品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/) · [素材包](https://ashlandkrug878-wq.github.io/jiujiu/品牌/UI设计系统/4.3_图标体系/4.3.1_天气图标体系/Jotbird-4.3.1.zip)

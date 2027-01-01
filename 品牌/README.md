@@ -1,6 +1,6 @@
 # 啾啾岛品牌素材
 
-[打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand) · [第四章 UI 设计系统](./UI设计系统/README.md) · [Codex 开发前必读](./UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md) · [5.1 上岛指引](./上岛指引/README.md)
+[打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand) · [第四章 UI 设计系统](./UI设计系统/README.md) · [Codex 开发前必读](./UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md) · [5.1 上岛指引](./上岛指引/README.md) · [5.2 收到第一封信](./初见信/README.md)
 
 **日常优先用标准彩色标志，横排首选 C1。** App、分享图、海报与全彩印刷均沿用定稿标准色。竖向空间优先选择彩色竖版。请直接使用定稿文件，保留字标配色和啾啾的水彩笔触。
 
@@ -187,3 +187,9 @@ A04、C04、C06 采用本次重绘定稿，其余六张沿用选定原图。九�
 首次登岛先看「岛上的一天」，点「开启我的今天」选择首页布局，确认后进入自己的今天。 2027 年 1 月 1 日收录 V4 本地实装的合成档画面。
 
 [看板进入 5.1](https://ashlandkrug878-wq.github.io/jiujiu/#brand-onboarding) · [四页与动效说明](./上岛指引/README.md) · [实装素材](https://ashlandkrug878-wq.github.io/jiujiu/品牌/上岛指引/#materials) · [资源索引](./上岛指引/资源索引.json) · [下载离线包](./上岛指引/Jotbird-5.1.zip)
+
+### 5.2 收到第一封信
+
+2027 年 1 月 1 日，12 封岛民初见信按原版定稿。啾啾的第一封信在打开早安卡时寄来，其余岛民根据岛主的使用情况分别寄信。原有称呼、正文、落款、配图和寄出时机全部保留。
+
+[看板选信](https://ashlandkrug878-wq.github.io/jiujiu/#brand-letters) · [在线读信](https://ashlandkrug878-wq.github.io/jiujiu/品牌/初见信/) · [原文与寄出时机](./初见信/README.md) · [信件数据](./初见信/letters.json) · [下载离线包](./初见信/Jotbird-5.2.zip)
