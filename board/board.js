@@ -64,8 +64,6 @@
       entry.querySelector('img').alt = '啾啾在码头招手';
       entry.querySelector('p').textContent = '回看 5.1 上岛指引与首次首页布局。';
     }
-    const count = document.querySelector('.tabs a[href="#brand"] b');
-    if (count?.textContent === '501') count.textContent = '521';
   }
 }
 const all=(s,root=document)=>Array.from(root.querySelectorAll(s));
@@ -77,7 +75,7 @@ const brandCopy=one('#brand-copy .unit');
 const brandPanels=all('#brand [data-brand-panel]');
 const brandNav=all('[data-brand-nav]');
 let activeBrand=brandPanels[0];
-const brandDocs=all('#brand .section').filter(section=>section.querySelector('.bc-sheet'));
+const brandDocs=all('#brand .section').filter(section=>section.querySelector('.bc-sheet, .bz-paper'));
 const units=all('.unit');
 const terms=new Map(units.map(el=>[el,text([el.dataset.search,el.closest('[data-owner]')?.dataset.owner,el.closest('.section')?.querySelector('h2,h3')?.textContent,el.closest('.block')?.querySelector('h4')?.textContent].join(' '))]));
 // Index each brand document separately, including notes inside collapsed sections.
@@ -249,7 +247,7 @@ document.addEventListener('click',async ev=>{
         selection.addRange(range);
       }
       one('#status').textContent='复制未完成，请手动复制。';
-    }else one('#status').textContent=key==='core'?'已复制 8 条核心文案':'已复制文案';
+    }else one('#status').textContent=key==='core'?'已复制 '+nodes.length+' 条核心文案':'已复制文案';
     copyButton.textContent=ok?'已复制':'请手动复制';
     clearTimeout(copyButton.restoreLabel);
     copyButton.restoreLabel=setTimeout(()=>{copyButton.textContent=copyButton.dataset.label},1600);

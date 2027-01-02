@@ -4,6 +4,10 @@
 
 啾啾的角色介绍、小岛场景与插画档案。纯静态站点，可直接部署到 GitHub Pages。
 
+**第一章　品牌战略**　[1.1 品牌定位](https://ashlandkrug878-wq.github.io/jiujiu/#brand-positioning) · [1.2 品牌文案](https://ashlandkrug878-wq.github.io/jiujiu/#brand-copy) · [1.3 品牌人格](https://ashlandkrug878-wq.github.io/jiujiu/#brand-personality) · [3.1 世界观](https://ashlandkrug878-wq.github.io/jiujiu/#brand-worldview)
+
+**啾啾岛，你的第二记忆。** 替你记住生活里的细节，在你用得上的时候递回来。　[品牌定位单页 PDF](./品牌/啾啾岛_品牌定位_你的第二记忆.pdf)
+
 **第五章 品牌体验系统**　[5.1 上岛指引](https://ashlandkrug878-wq.github.io/jiujiu/#brand-onboarding) · [流程与设计说明](./品牌/上岛指引/README.md) · [实装素材](https://ashlandkrug878-wq.github.io/jiujiu/品牌/上岛指引/#materials) · [离线包](./品牌/上岛指引/Jotbird-5.1.zip)
 
 **5.2 收到第一封信**　[初见信原版定稿](./品牌/初见信/README.md) · [翻阅 12 封原信](https://ashlandkrug878-wq.github.io/jiujiu/品牌/初见信/) · [看板选信](https://ashlandkrug878-wq.github.io/jiujiu/#brand-letters) · [离线包](./品牌/初见信/Jotbird-5.2.zip)

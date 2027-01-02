@@ -190,7 +190,54 @@ h1{font-size:19px}
 #brand .brand-priority{margin:12px 0 16px;border-left:3px solid #526B43;background:#F7F0E2;color:#382D24;padding:11px 15px;font-size:14px;line-height:1.7;border-radius:0 6px 6px 0}
 #brand .brand-priority strong{color:#526B43;margin-right:.35em}
 
-/* Brand wording – one searchable document, with the eight lines always visible. */
+/* Brand strategy opens with the positioning sheet. */
+#brand-positioning{container-type:inline-size;line-height:1.7;overflow-wrap:anywhere}
+#brand-strategy .bc-tools{flex-wrap:wrap}
+.bz-paper{--pad:clamp(18px,3.3cqi,48px);color:#453529;border:1px solid #e0d5c1;background:#fdf9f0;border-radius:12px;padding:0 var(--pad)}
+.bz-lead,.bz-questions>div,.bz-events>div{display:grid;gap:12px;align-items:baseline}
+.bz-lead{grid-template-columns:minmax(0,1fr) minmax(125px,20%);padding:clamp(18px,2.2cqi,34px) 0}
+.bz-lead img{width:100%;height:auto;align-self:center}
+.bz-lead h3,.bz-questions dt{font-weight:650;font-size:16px;color:#326b60}
+.bz-lead h3 span,.bz-questions dt span{font:bold 17px Georgia,serif;color:#a95b37;letter-spacing:1px;display:inline-block;min-width:2.25em}
+#bz-name,.bz-scene h3{font:700 clamp(23px,3.45cqi,43px)/1.55 'Songti SC','STSong','Noto Serif CJK SC',serif;color:#2e655a;text-wrap:balance;margin:6px 0}
+.bz-claim{font-size:clamp(16px,1.66cqi,21px);text-wrap:pretty}
+.bz-questions>div{grid-template-columns:clamp(180px,23%,270px) minmax(0,1fr);padding:clamp(12px,1.5cqi,23px) 0;border-top:1px solid #decfb9}
+.bz-paper dd{margin:0;text-wrap:pretty;max-width:54em}
+.bz-scene{background:#f6eedc;border-top:2px solid #bc8f64;padding:18px clamp(16px,2cqi,32px);margin:8px 0 18px;display:flow-root}
+.bz-faces{float:right;display:flex;gap:4px;margin:-6px 0 4px 12px}
+.bz-faces img{width:clamp(54px,6.5cqi,84px);height:auto;object-fit:contain}
+.bz-caption,.bz-events dt{color:#8b4c2e;font-size:14px;font-weight:600}
+.bz-scene h3{font-size:clamp(19px,2.05cqi,26px)}
+.bz-events{clear:both;font-size:15px}
+.bz-events>div{grid-template-columns:6em 1fr;margin-top:8px}
+.bz-events>div:last-child,.bz-events>div:last-child dt{color:#2e655a;font-weight:650}
+.bz-note,.bz-limit{font-size:13px;color:#6b5a43;margin-top:10px}
+.bz-paper .bz-limit{border-top:1px solid #decfb9;padding:12px 0;margin:0}
+.bz-paper .bc-more summary{padding-left:0}
+.bz-trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;font-size:14px;padding:0 0 16px}
+#bc-story p+p{margin-top:8px}
+@container (max-width:720px){
+  .bz-lead{display:block}
+  .bz-lead img{display:none}
+  .bz-questions>div,.bz-trust{grid-template-columns:1fr;gap:5px}
+  .bz-paper dd{font-size:15px}
+  .bz-events>div{grid-template-columns:1fr;gap:2px}
+  .bz-faces img{width:44px}
+  .bz-scene h3{clear:both}
+  .bz-caption{padding-top:4px}
+  .bz-claim{font-size:15px}
+}
+@container (max-width:450px){
+  #brand #brand-positioning .bc-tools h2{flex-basis:100%}
+  #brand #brand-positioning .bc-tools h2 span{display:inline;font-size:11px}
+  .bz-caption{font-size:12px}
+  .bz-faces{gap:0;margin-left:0}
+  .bz-faces img{width:36px}
+  #bz-name{font-size:clamp(18px,6.3cqi,23px)}
+}
+.bp-rule-intro{font-size:13px;color:var(--muted);line-height:1.65;margin:5px 0 0}
+
+/* Brand wording – one searchable document, with the core lines always visible. */
 #brand-copy,#brand-personality{container-type:inline-size;line-height:1.65;overflow-wrap:anywhere}
 .bc-tools,.bc-slogan{display:flex;align-items:center;gap:8px}
 .bc-tools{margin-bottom:12px}
@@ -205,9 +252,9 @@ h1{font-size:19px}
 .bc-cover{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 24px;background:#f7f0e2;border-radius:11px 0 0 0;color:#433b2f;text-align:center;gap:10px}
 .bc-cover img{width:clamp(106px,11cqi,144px);height:auto}
 .bc-slogan{justify-content:center;color:#645846;font-size:12px}
-#bc-0{font:700 clamp(22px,2.35cqi,32px)/1.55 'Songti SC','STSong','Noto Serif CJK SC',serif;color:var(--green);text-wrap:balance}
+#bc-position{font:700 clamp(22px,2.35cqi,32px)/1.55 'Songti SC','STSong','Noto Serif CJK SC',serif;color:var(--green);text-wrap:balance}
 #bc-intro{font-size:14px;margin:10px auto 0;max-width:23em;line-height:1.85;text-align:left;text-wrap:pretty}
-.bc-list{display:grid;grid-template-rows:repeat(7,auto);padding:4px clamp(14px,2cqi,28px)}
+.bc-list{display:grid;grid-auto-rows:auto;padding:4px clamp(14px,2cqi,28px)}
 .bc-row{display:grid;grid-template-columns:7em minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 0;font-size:14px}
 .bc-row+.bc-row{border-top:1px solid #e7e9df}
 .bc-sheet dt{color:var(--muted);font-size:13px}
@@ -239,7 +286,7 @@ h1{font-size:19px}
   .bc-tools a,.bc-tools button{font-size:12px;padding:7px 9px}
   .bc-cover{display:block;padding:12px 15px 14px}
   .bc-cover img{float:right;width:64px;margin:0 0 5px 6px}
-  #bc-0{font-size:clamp(17px,5.5cqi,23px)}
+  #bc-position{font-size:clamp(17px,5.5cqi,23px)}
   #bc-intro{clear:both;font-size:13px;line-height:1.7}
   .bc-row{grid-template-columns:1fr auto;gap:0 8px;padding:5px 0 10px}
   .bc-row [data-core]{grid-column:1/-1;font-size:15px}

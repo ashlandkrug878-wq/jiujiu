@@ -13296,17 +13296,45 @@
       "preview": "board/art/brand/guide-04.webp"
     },
     {
+      "title": "啾啾岛品牌定位",
+      "src": "品牌/啾啾岛_品牌定位_确认版.md",
+      "source": "品牌/啾啾岛_品牌定位_确认版.md",
+      "category": "品牌",
+      "group": "品牌定位",
+      "use": "替你记住生活里的细节，在你用得上的时候递回来。",
+      "line": "啾啾岛，你的第二记忆。",
+      "status": "定稿",
+      "master": "品牌/啾啾岛_品牌定位_确认版.md",
+      "bytes": 2337,
+      "sha256": "7587b81777eec4cba405a87c9c53655814bbcb0cbe64081e50d4b3bc05daea1b",
+      "format": "MD"
+    },
+    {
+      "title": "啾啾岛品牌定位单页",
+      "src": "品牌/啾啾岛_品牌定位_你的第二记忆.pdf",
+      "source": "品牌/啾啾岛_品牌定位_你的第二记忆.pdf",
+      "category": "品牌",
+      "group": "品牌定位",
+      "use": "替你记住生活里的细节，在你用得上的时候递回来。",
+      "line": "啾啾岛，你的第二记忆。",
+      "status": "定稿",
+      "master": "品牌/啾啾岛_品牌定位_你的第二记忆.pdf",
+      "bytes": 1930910,
+      "sha256": "594197690894645fd8ff9ce937d7a4ffd6a705d418423975b02253c1a10df94c",
+      "format": "PDF"
+    },
+    {
       "title": "啾啾岛品牌文案",
       "src": "品牌/啾啾岛_品牌文案_确认版.md",
       "source": "品牌/啾啾岛_品牌文案_确认版.md",
       "category": "品牌",
       "group": "品牌文案",
-      "use": "一款由小动物们分工打理的治愈系生活手帐。像发消息一样随手记，自动整理成多类生活档案。",
-      "line": "把日子，记成一座岛。",
+      "use": "像发消息一样随手记，岛民帮你分头整理。想不起哪件事，问问啾啾。",
+      "line": "替你记住生活里的细节，在你用得上的时候递回来。",
       "status": "定稿",
       "master": "品牌/啾啾岛_品牌文案_确认版.md",
-      "bytes": 2863,
-      "sha256": "010fe69d803b9a103512162ce254fdc502ae461098c2717427f09853aa2bf2e8",
+      "bytes": 3539,
+      "sha256": "77480877730193d933229ec72bfd33746a3659c2f41094f2c8eefec3837c75be",
       "format": "MD"
     },
     {
@@ -13315,12 +13343,12 @@
       "source": "品牌/啾啾岛_品牌人格_确认版.md",
       "category": "品牌",
       "group": "品牌人格",
-      "use": "日常相处，话少、自然、不矫情。平时的一笔账、一条待办，记清楚就好。等到第 10 次见面、一周年或跨年明信片，再从真实记录里翻出一个值得重读的小细节。",
+      "use": "平时你记下一笔账、一件待办，它点点头，记清楚就好。你正挑地方和朋友吃饭，它才想起上次那张靠窗的桌子。说完这一句，就把选择留给你。",
       "line": "一个有自己的生活、记性很好、心思细腻、相处起来很舒服，偶尔还有点可爱的老朋友。",
       "status": "定稿",
       "master": "品牌/啾啾岛_品牌人格_确认版.md",
-      "bytes": 3485,
-      "sha256": "f77dc75ab1c476f8d9da6770ab0c9226c91753527c754cd21d3edfb39a427cfc",
+      "bytes": 3606,
+      "sha256": "8b16e9cb0b19b03b3355ea59dde2a2c430f5aa7a0bc3472bbf3321d95647bdb0",
       "format": "MD"
     },
     {
@@ -13479,12 +13507,12 @@
       "source": "品牌/啾啾岛_世界观_确认版.md",
       "category": "品牌",
       "group": "IP与美术体系",
-      "use": "3.1 世界观。小岛故事、岛主与岛民、记录流转、生活轻痕迹与创作边界。",
+      "use": "3.1 世界观。每位岛民，都是你第二记忆的一部分。岛民使命、生活记忆与递回的分寸。",
       "line": "一座替人保管日子的小岛，住着一群也在认真过日子的小动物。",
       "status": "定稿",
       "master": "品牌/啾啾岛_世界观_确认版.md",
-      "bytes": 8602,
-      "sha256": "5f4b34f34ee907a9cdc8747b0c57ad95cd4d5f6dd96e933e4f501ab2203c800b",
+      "bytes": 11731,
+      "sha256": "3c0d8eba9d114e02aede5dff1da822c7468ce1c61b7c1ae71989a14a815b2ee0",
       "format": "MD"
     },
     {
@@ -13497,8 +13525,8 @@
       "line": "每位岛民都替岛主保管一部分生活，也有一本只属于自己的手帐。",
       "status": "定稿",
       "master": "品牌/啾啾岛_岛民角色设定体系_确认版.md",
-      "bytes": 101409,
-      "sha256": "31ef873ae2999d8cd46663961ae6317b426aee33d3642acc6e0169342db90a46",
+      "bytes": 101466,
+      "sha256": "7e2ac252b73d311bf738afeca2784c66e7064d5bb80d63c15accad93b7fe48f7",
       "format": "MD"
     },
     {
@@ -29061,8 +29089,8 @@
       "height": 320
     },
     "board/board.js": {
-      "bytes": 16704,
-      "sha256": "580d92d9e330033609aaec2c63c9e8e4da449178db764440b8c7c36c2f339435",
+      "bytes": 28063,
+      "sha256": "bac2e8bd998befe7c83ba631b3eae6441c51a4c3ea2689ed8d3f90ae20024240",
       "format": "JS"
     },
     "board/originals/abu-2.png": {
@@ -29728,13 +29756,13 @@
       "height": 1254
     },
     "board/style.css": {
-      "bytes": 66566,
-      "sha256": "9412bce39e138a9327138e3502e8436334ba7c97be0c02ec5c2ddab616e39367",
+      "bytes": 72191,
+      "sha256": "4a1af99b64f1bfb980796352ede2a11a2962446ecf194efc519c5dd0b7f58f12",
       "format": "CSS"
     },
     "index.html": {
-      "bytes": 2401157,
-      "sha256": "37193fef1b9172d32a3a3c21b5e678aec605a0e1a4b565c9531e7613b48198eb",
+      "bytes": 2411652,
+      "sha256": "9fabbfe84dc3abc35cb440e333c5b6a0a2e655efd3674988545da8d7536b7679",
       "format": "HTML"
     },
     "screens/agg-ask-390-0.png": {
@@ -36936,13 +36964,13 @@
       "derivedFrom": "品牌/规范/啾啾岛_04_品牌色彩使用规范.png"
     },
     "品牌/啾啾岛_品牌文案_确认版.md": {
-      "bytes": 2863,
-      "sha256": "010fe69d803b9a103512162ce254fdc502ae461098c2717427f09853aa2bf2e8",
+      "bytes": 3539,
+      "sha256": "77480877730193d933229ec72bfd33746a3659c2f41094f2c8eefec3837c75be",
       "format": "MD"
     },
     "品牌/啾啾岛_品牌人格_确认版.md": {
-      "bytes": 3485,
-      "sha256": "f77dc75ab1c476f8d9da6770ab0c9226c91753527c754cd21d3edfb39a427cfc",
+      "bytes": 3606,
+      "sha256": "8b16e9cb0b19b03b3355ea59dde2a2c430f5aa7a0bc3472bbf3321d95647bdb0",
       "format": "MD"
     },
     "品牌/规范/啾啾岛_05_品牌字体使用规范.png": {
@@ -37079,8 +37107,8 @@
       "derivedFrom": "品牌/辅助图形/啾啾岛_辅助图形应用示例.png"
     },
     "品牌/README.md": {
-      "bytes": 17177,
-      "sha256": "eaf87a203e1bf03b8ab29b489a68383af66d136204b99dbc6fadcdef2c4f39f8",
+      "bytes": 18239,
+      "sha256": "cf9f10a1c9c812c712402a560e2b271a26e843a4bf605a3baae7cd4e4da04eb8",
       "format": "MD"
     },
     "品牌/啾啾岛_辅助图形使用规范_确认版.md": {
@@ -37150,13 +37178,13 @@
       "height": 3684
     },
     "品牌/啾啾岛_世界观_确认版.md": {
-      "bytes": 8602,
-      "sha256": "5f4b34f34ee907a9cdc8747b0c57ad95cd4d5f6dd96e933e4f501ab2203c800b",
+      "bytes": 11731,
+      "sha256": "3c0d8eba9d114e02aede5dff1da822c7468ce1c61b7c1ae71989a14a815b2ee0",
       "format": "MD"
     },
     "品牌/啾啾岛_岛民角色设定体系_确认版.md": {
-      "bytes": 101409,
-      "sha256": "31ef873ae2999d8cd46663961ae6317b426aee33d3642acc6e0169342db90a46",
+      "bytes": 101466,
+      "sha256": "7e2ac252b73d311bf738afeca2784c66e7064d5bb80d63c15accad93b7fe48f7",
       "format": "MD"
     },
     "board/art/kada-acorn-avatar.webp": {
@@ -44518,6 +44546,16 @@
       "bytes": 2570503,
       "sha256": "4ed40b5d96d3a59a9707e98e158046b814994631e6601ed0357d043474207cb5",
       "format": "ZIP"
+    },
+    "品牌/啾啾岛_品牌定位_确认版.md": {
+      "bytes": 2337,
+      "sha256": "7587b81777eec4cba405a87c9c53655814bbcb0cbe64081e50d4b3bc05daea1b",
+      "format": "MD"
+    },
+    "品牌/啾啾岛_品牌定位_你的第二记忆.pdf": {
+      "bytes": 1930910,
+      "sha256": "594197690894645fd8ff9ce937d7a4ffd6a705d418423975b02253c1a10df94c",
+      "format": "PDF"
     }
   },
   "screenSignature": "39be9049e558fa33392eed1bceb83f57ee30d9583d2aea0350c24634b3850557",

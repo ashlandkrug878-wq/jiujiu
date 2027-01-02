@@ -2,6 +2,21 @@
 
 [打开素材看板的品牌类目](https://ashlandkrug878-wq.github.io/jiujiu/#brand) · [第四章 UI 设计系统](./UI设计系统/README.md) · [Codex 开发前必读](./UI设计系统/啾啾岛_4.6_Codex开发前必读_简明规范.md) · [5.1 上岛指引](./上岛指引/README.md) · [5.2 收到第一封信](./初见信/README.md)
 
+## 第一章　品牌战略
+
+**啾啾岛，你的第二记忆。**　替你记住生活里的细节，在你用得上的时候递回来。
+
+2027 年 1 月 2 日 · 确认版　「主动递回」是产品体验目标。对外介绍只写已经实现并验证的能力。
+
+| 章节 | 素材看板 | 确认稿 |
+| --- | --- | --- |
+| 1.1 品牌定位 | [在线阅读](https://ashlandkrug878-wq.github.io/jiujiu/#brand-positioning) | [Markdown](./啾啾岛_品牌定位_确认版.md) · [单页 PDF](./啾啾岛_品牌定位_你的第二记忆.pdf) |
+| 1.2 品牌文案 | [在线阅读](https://ashlandkrug878-wq.github.io/jiujiu/#brand-copy) | [Markdown](./啾啾岛_品牌文案_确认版.md) |
+| 1.3 品牌人格 | [在线阅读](https://ashlandkrug878-wq.github.io/jiujiu/#brand-personality) | [Markdown](./啾啾岛_品牌人格_确认版.md) |
+| 3.1 世界观 | [在线阅读](https://ashlandkrug878-wq.github.io/jiujiu/#brand-worldview) | [Markdown](./啾啾岛_世界观_确认版.md) |
+
+## 基础 VI
+
 **日常优先用标准彩色标志，横排首选 C1。** App、分享图、海报与全彩印刷均沿用定稿标准色。竖向空间优先选择彩色竖版。请直接使用定稿文件，保留字标配色和啾啾的水彩笔触。
 
 尽量少用单色 B 和深色 D。规范图中的这两个版本仅作特殊场景示例。
@@ -104,7 +119,7 @@
 
 [在素材看板阅读全文](https://ashlandkrug878-wq.github.io/jiujiu/#brand-worldview) · [世界观确认版 Markdown](./啾啾岛_世界观_确认版.md) · [岛民名册](https://ashlandkrug878-wq.github.io/jiujiu/#bw-residents)
 
-延伸阅读见[品牌文案](./啾啾岛_品牌文案_确认版.md)与[品牌人格](./啾啾岛_品牌人格_确认版.md)。
+延伸阅读见[品牌定位](./啾啾岛_品牌定位_确认版.md)、[品牌文案](./啾啾岛_品牌文案_确认版.md)与[品牌人格](./啾啾岛_品牌人格_确认版.md)。
 
 ### 3.2 岛民角色设定体系
 
